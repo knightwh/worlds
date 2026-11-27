@@ -45,7 +45,7 @@ def url(slug, preview=False, prefix=''):
     return f'#chapter-{slug}' if preview else f'{prefix}chapters/{slug}/'
 
 
-def chapter_navigation(index, preview):
+def chapter_navigation(index, preview, *, top=False):
     links = []
     if index:
         links.append(f'<a rel="prev" href="{url(SLUGS[index - 1], preview, "../../")}">上一章</a>')
@@ -53,7 +53,41 @@ def chapter_navigation(index, preview):
     links.append(f'<a href="{toc}">目录</a>')
     if index + 1 < len(SLUGS):
         links.append(f'<a rel="next" href="{url(SLUGS[index + 1], preview, "../../")}">下一章</a>')
-    return '<nav class="navigation" aria-label="章节导航">' + ''.join(links) + '</nav>'
+    css_class = 'navigation navigation-top' if top else 'navigation'
+    label = '页首章节导航' if top else '章末章节导航'
+    return f'<nav class="{css_class}" aria-label="{label}">' + ''.join(links) + '</nav>'
+
+
+def chapter_discussion(slug):
+    return f'''<section class="chapter-discussion" aria-labelledby="discussion-title">
+      <h2 id="discussion-title">本章讨论</h2>
+      <p>含本章剧透。使用 GitHub 账号评论或点赞。</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="knightwh/worlds"
+        data-repo-id="R_kgDOV9yxnA"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOV9yxnM4DMIx5"
+        data-mapping="specific"
+        data-term="worlds-{slug}"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous" async></script>
+    </section>'''
+
+
+def download_link(prefix=''):
+    return f'<a class="download-link" href="{prefix}assets/worlds-full.txt" download="世界之外.txt">下载全文 TXT</a>'
+
+
+def epilogue_appendix():
+    return f'''<aside class="book-appendix" aria-labelledby="appendix-title">
+      <h2 id="appendix-title">附录</h2>
+      <p><a href="../../assets/beyond-replacement.pdf"><cite lang="en">Beyond Replacement: An Expansion Economy for Human–AI Co-evolution</cite>（英文 PDF）</a></p>
+      <p>{download_link('../../')}</p>
+    </aside>'''
 
 
 def embedded_image(filename):
@@ -79,7 +113,9 @@ def chapter(index, preview=False):
       <header>{label}<h1 tabindex="-1">{escape(title or number)}</h1></header>
       {illustration}
       <div class="prose">{''.join(paragraphs)}</div>
+      {epilogue_appendix() if slug == 'epilogue' and not preview else ''}
       {chapter_navigation(index, preview)}
+      {'' if preview else chapter_discussion(slug)}
     </article>'''
 
 
@@ -101,11 +137,13 @@ def homepage(cover, preview=False):
       <section class="contents" id="contents">
         <h2>目录</h2>
         <ol>{''.join(entries)}</ol>
+        {'' if preview else download_link()}
       </section>
     </div>'''
 
 
-def document(title, body, styles, home='./', toc='#contents', tail=''):
+def document(title, body, styles, home='./', tail='', header_navigation=''):
+    navigation = header_navigation or '<a href="#contents">目录</a>'
     return f'''<!doctype html>
 <html lang="zh-Hans">
 <head>
@@ -118,7 +156,7 @@ def document(title, body, styles, home='./', toc='#contents', tail=''):
 <body>
 <header class="top">
   <a class="brand" href="{home}">世界之外</a>
-  <a href="{toc}">目录</a>
+  {navigation}
 </header>
 <main>{body}</main>
 {tail}
@@ -128,6 +166,11 @@ def document(title, body, styles, home='./', toc='#contents', tail=''):
 
 
 def build_site():
+    full_text = '\n\n'.join(
+        (ROOT / 'manuscript' / f'{slug}.txt').read_text(encoding='utf-8-sig').strip()
+        for slug in SLUGS
+    )
+    (ROOT / 'assets' / 'worlds-full.txt').write_text(full_text + '\n', encoding='utf-8')
     home = document('世界之外 · Worlds', homepage('assets/cover.webp'),
                     '<link rel="stylesheet" href="assets/style.css">')
     (ROOT / 'index.html').write_text(home, encoding='utf-8')
@@ -136,7 +179,7 @@ def build_site():
         directory.mkdir(parents=True, exist_ok=True)
         page = document(f'{title or number} · 世界之外', chapter(index),
                         '<link rel="stylesheet" href="../../assets/style.css">',
-                        '../../', '../../#contents')
+                        '../../', header_navigation=chapter_navigation(index, False, top=True))
         (directory / 'index.html').write_text(page, encoding='utf-8')
 
 
@@ -168,7 +211,7 @@ window.addEventListener('hashchange', () => showPage(true));
 showPage(false);
 </script>'''
     path.write_text(document('世界之外 · Worlds', body, f'<style>{css}</style>',
-                             '#home', '#contents', script), encoding='utf-8')
+                             '#home', tail=script), encoding='utf-8')
 
 
 if __name__ == '__main__':

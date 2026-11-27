@@ -68,3 +68,20 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 
 .chapter-illustration { margin: 0 0 2rem; }
 .chapter-illustration img { display: block; width: 100%; height: auto; }
+
+.navigation-top {
+  border: 0;
+  margin: 0;
+  padding: .8rem 0;
+  justify-content: flex-end;
+  gap: .4rem clamp(.6rem, 2vw, 1.5rem);
+}
+.navigation-top a { white-space: nowrap; }
+.top { flex-wrap: wrap; column-gap: 1.15rem; }
+.chapter-discussion { margin-top: 2rem; }
+.chapter-discussion h2 { font: 600 1.45rem var(--serif); margin-bottom: .4rem; }
+.chapter-discussion p { color: var(--muted); }
+
+.book-appendix { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.book-appendix h2 { font: 600 1.45rem var(--serif); }
+.download-link { display: inline-block; margin-top: .75rem; }
