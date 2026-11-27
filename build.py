@@ -39,6 +39,11 @@ def chapter_navigation(index, preview):
     return '<nav class="navigation" aria-label="章节导航">' + ''.join(links) + '</nav>'
 
 
+def embedded_image(filename):
+    data = b64encode((ROOT / 'assets' / filename).read_bytes()).decode('ascii')
+    return f'data:image/webp;base64,{data}'
+
+
 def chapter(index, preview=False):
     slug, number, title, body = CHAPTERS[index]
     label = f'<div class="chapter-number">{escape(number)}</div>' if title else ''
@@ -46,9 +51,18 @@ def chapter(index, preview=False):
     for paragraph in re.split(r'\n[ \t]*\n(?:[ \t]*\n)*', body):
         separator = ' class="break"' if re.fullmatch(r'[⸻—–＊*·\-\s]+', paragraph) else ''
         paragraphs.append(f'<p{separator}>{escape(paragraph)}</p>')
+    illustration = ''
+    if slug == '01':
+        filename = 'chapter-01.webp'
+        image = embedded_image(filename) if preview else f'../../assets/{filename}'
+        illustration = (
+            f'<figure class="chapter-illustration"><img src="{image}" width="1536" height="1024" '
+            'alt="丹尼尔的眼睛映在破裂的车窗上，窗外的火焰从浓烟中腾起。"></figure>'
+        )
     visibility = ' hidden' if preview else ''
     return f'''<article class="reader" id="chapter-{slug}"{visibility}>
       <header>{label}<h1 tabindex="-1">{escape(title or number)}</h1></header>
+      {illustration}
       <div class="prose">{''.join(paragraphs)}</div>
       {chapter_navigation(index, preview)}
     </article>'''
@@ -112,9 +126,9 @@ def build_site():
 
 
 def build_preview(path):
-    cover = b64encode((ROOT / 'assets/cover.webp').read_bytes()).decode('ascii')
+    cover = embedded_image('cover.webp')
     css = (ROOT / 'assets/style.css').read_text(encoding='utf-8')
-    body = homepage(f'data:image/webp;base64,{cover}', preview=True)
+    body = homepage(cover, preview=True)
     body += ''.join(chapter(index, preview=True) for index in range(len(CHAPTERS)))
     script = '''<script>
 const home = document.querySelector('#home');
