@@ -12,6 +12,23 @@ SUMMARY = (
     '各自寻找重新开始的可能。'
 )
 SLUGS = [f'{number:02}' for number in range(1, 15)] + ['epilogue']
+ILLUSTRATION_DESCRIPTIONS = {
+    '01': '丹尼尔的眼睛映在破裂的车窗上，窗外的火焰从浓烟中腾起。',
+    '02': '陈远抱着装有私人物品的纸箱走出公司。',
+    '03': '艾米莉双手抱头，另一半画面里空间站在轨道上爆炸。',
+    '04': '丹尼尔坐在屏幕前，重新玩起多年前的模拟游戏。',
+    '05': '神情憔悴的陈远望着屏幕，画面另一侧是一则招聘启事。',
+    '06': '艾米莉在昏暗的房间里接起电话。',
+    '07': '陈远沿路走向阳光下的城堡。',
+    '08': '火星基地里，人们面带笑容，舷窗外是开阔的火星地表。',
+    '09': '陈远在铁砧旁锻打，朋友们围在铁匠铺里。',
+    '10': '董事们隔着长桌争论，有人站起身来发言。',
+    '11': '穿着航天服的艾米莉冲进密闭舱。',
+    '12': '画面一侧是刻有符文的剑，另一侧是陈远和朋友们围桌讨论。',
+    '13': '艾米莉研究密闭舱改造方案，前景是重新设计的控制面板。',
+    '14': '丹尼尔激动地发表演说。',
+    'epilogue': '画面一侧是城堡世界，另一侧是腾空而起的航天飞机。',
+}
 
 
 def load_chapter(slug):
@@ -51,14 +68,12 @@ def chapter(index, preview=False):
     for paragraph in re.split(r'\n[ \t]*\n(?:[ \t]*\n)*', body):
         separator = ' class="break"' if re.fullmatch(r'[⸻—–＊*·\-\s]+', paragraph) else ''
         paragraphs.append(f'<p{separator}>{escape(paragraph)}</p>')
-    illustration = ''
-    if slug == '01':
-        filename = 'chapter-01.webp'
-        image = embedded_image(filename) if preview else f'../../assets/{filename}'
-        illustration = (
-            f'<figure class="chapter-illustration"><img src="{image}" width="1536" height="1024" '
-            'alt="丹尼尔的眼睛映在破裂的车窗上，窗外的火焰从浓烟中腾起。"></figure>'
-        )
+    filename = f'chapter-{slug}.webp'
+    image = embedded_image(filename) if preview else f'../../assets/{filename}'
+    illustration = (
+        f'<figure class="chapter-illustration"><img src="{image}" width="1536" height="1024" '
+        f'alt="{escape(ILLUSTRATION_DESCRIPTIONS[slug])}"></figure>'
+    )
     visibility = ' hidden' if preview else ''
     return f'''<article class="reader" id="chapter-{slug}"{visibility}>
       <header>{label}<h1 tabindex="-1">{escape(title or number)}</h1></header>
