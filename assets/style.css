@@ -40,8 +40,10 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .hero h1 { margin: .16em 0; font: 600 clamp(3rem, 7vw, 7.2rem)/1.15 var(--serif); letter-spacing: .07em; }
 .english { letter-spacing: .31em; text-transform: uppercase; color: #eac896; }
 .summary { max-width: 25rem; margin: 1.4rem 0 1.8rem; font: 1.08rem/1.95 var(--serif); }
+.start-links { display: flex; flex-wrap: wrap; gap: .75rem; }
 .start { display: inline-block; padding: .75rem 1.25rem; background: #f5e9ce; color: #182628; text-decoration: none; }
 .contents { max-width: 65rem; margin: auto; padding: clamp(2.5rem, 7vw, 6rem) 1.5rem; }
+.contents + .contents { padding-top: 0; }
 .contents h2 { margin: 0 0 1.7rem; font: 600 2rem var(--serif); }
 .contents ol { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; }
 .contents li { border-top: 1px solid var(--line); }

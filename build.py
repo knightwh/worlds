@@ -175,17 +175,35 @@ def chapter(entry, index, preview=False, english=False):
     </article>'''
 
 
-def homepage(cover, chapters, preview=False, english=False):
+def contents_section(chapters, preview, english, asset_prefix='', chapter_prefix='',
+                     section_id='contents'):
+    label = 'Contents' if english else '目录'
+    language = ' lang="en"' if english else ''
+    entries = []
+    for slug, number, title, _ in chapters:
+        chapter_label = f'<span>{escape(number)}</span>{escape(title)}' if title else escape(number)
+        entries.append(f'<li><a href="{url(slug, preview, chapter_prefix)}">{chapter_label}</a></li>')
+    return f'''<section class="contents" id="{section_id}"{language}>
+        <h2>{label}</h2>
+        <ol>{''.join(entries)}</ol>
+        {'' if preview else download_link(asset_prefix, english)}
+      </section>'''
+
+
+def homepage(cover, chapters, preview=False, english=False, english_chapters=None):
     summary = ENGLISH_SUMMARY if english else SUMMARY
     title = 'Worlds' if english else '世界之外'
     subtitle = '<div class="english" lang="en">Worlds</div>' if not english else ''
     start = 'Start reading' if english else '开始阅读'
-    contents = 'Contents' if english else '目录'
     asset_prefix = '../' if english else ''
-    entries = []
-    for slug, number, chapter_title, _ in chapters:
-        chapter_label = f'<span>{escape(number)}</span>{escape(chapter_title)}' if chapter_title else escape(number)
-        entries.append(f'<li><a href="{url(slug, preview)}">{chapter_label}</a></li>')
+    english_summary = ''
+    english_start = ''
+    english_contents = ''
+    if english_chapters:
+        english_summary = f'<p class="summary" lang="en">{ENGLISH_SUMMARY}</p>'
+        english_start = f'<a class="start" lang="en" href="{url(SLUGS[0], prefix="en/")}">Start reading in English</a>'
+        english_contents = contents_section(english_chapters, False, True,
+                                            chapter_prefix='en/', section_id='english-contents')
     return f'''<div id="home">
       <section class="hero">
         <img src="{cover}" alt="" width="1672" height="941">
@@ -193,14 +211,15 @@ def homepage(cover, chapters, preview=False, english=False):
           {subtitle}
           <h1>{title}</h1>
           <p class="summary">{summary}</p>
-          <a class="start" href="{url(SLUGS[0], preview)}">{start}</a>
+          {english_summary}
+          <div class="start-links">
+            <a class="start" href="{url(SLUGS[0], preview)}">{start}</a>
+            {english_start}
+          </div>
         </div>
       </section>
-      <section class="contents" id="contents">
-        <h2>{contents}</h2>
-        <ol>{''.join(entries)}</ol>
-        {'' if preview else download_link(asset_prefix, english)}
-      </section>
+      {contents_section(chapters, preview, english, asset_prefix)}
+      {english_contents}
     </div>'''
 
 
@@ -251,7 +270,9 @@ def build_edition(english, bilingual):
     if bilingual:
         navigation += language_link(english)
     navigation += '</nav>'
-    home = document(home_title, homepage(f'{asset_prefix}assets/cover.webp', chapters, english=english),
+    english_chapters = [load_chapter(slug, True) for slug in SLUGS] if bilingual and not english else None
+    home = document(home_title, homepage(f'{asset_prefix}assets/cover.webp', chapters, english=english,
+                                       english_chapters=english_chapters),
                     f'<link rel="stylesheet" href="{asset_prefix}assets/style.css">',
                     header_navigation=navigation, english=english)
     (directory / 'index.html').write_text(home, encoding='utf-8')
