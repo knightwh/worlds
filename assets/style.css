@@ -10,7 +10,11 @@
   background: var(--paper);
 }
 * { box-sizing: border-box; }
-body { margin: 0; }
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+}
 a { color: inherit; text-underline-offset: .24em; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .top {
@@ -54,6 +58,10 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .contents a:hover, .navigation a:hover { text-decoration: underline; }
 .contents span { min-width: 5em; color: var(--muted); font-size: .9rem; }
 .reader { max-width: 47rem; margin: auto; padding: clamp(3.4rem, 8vw, 7rem) 1.5rem 3rem; }
+.reader {
+  background-color: var(--paper);
+  color: var(--ink);
+}
 .reader header { margin-bottom: 2.6rem; }
 .reader h1 { margin: .25em 0 0; font: 600 clamp(1.9rem, 5vw, 3.2rem)/1.4 var(--serif); }
 .chapter-number { color: var(--muted); letter-spacing: .15em; }

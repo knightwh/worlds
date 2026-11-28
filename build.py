@@ -1,5 +1,6 @@
 """Rebuild the GitHub Pages files from the Chinese and English manuscripts."""
 from base64 import b64encode
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import re
@@ -310,7 +311,7 @@ def document(title, body, styles, home='./', tail='', header_navigation='', engl
 '''
 
 
-def build_edition(english, bilingual):
+def build_edition(english, bilingual, stylesheet):
     directory = ROOT / 'en' if english else ROOT
     directory.mkdir(exist_ok=True)
     chapters = [load_chapter(slug, english) for slug in SLUGS]
@@ -333,7 +334,7 @@ def build_edition(english, bilingual):
     english_chapters = [load_chapter(slug, True) for slug in SLUGS] if bilingual and not english else None
     home = document(home_title, homepage(f'{asset_prefix}assets/cover.webp', chapters, english=english,
                                        english_chapters=english_chapters),
-                    f'<link rel="stylesheet" href="{asset_prefix}assets/style.css">',
+                    f'<link rel="stylesheet" href="{asset_prefix}{stylesheet}">',
                     header_navigation=navigation, english=english)
     (directory / 'index.html').write_text(home, encoding='utf-8')
     for index, entry in enumerate(chapters):
@@ -341,7 +342,7 @@ def build_edition(english, bilingual):
         chapter_dir = directory / 'chapters' / slug
         chapter_dir.mkdir(parents=True, exist_ok=True)
         page = document(f'{title or number} · {site_title}', chapter(entry, index, english=english),
-                        f'<link rel="stylesheet" href="../../{asset_prefix}assets/style.css">',
+                        f'<link rel="stylesheet" href="../../{asset_prefix}{stylesheet}">',
                         '../../', english=english,
                         header_navigation=chapter_navigation(index, False, top=True,
                                                              english=english, bilingual=bilingual))
@@ -351,9 +352,12 @@ def build_edition(english, bilingual):
 def build_site():
     english_dir = ROOT / 'manuscript' / 'en'
     bilingual = english_dir.is_dir()
-    build_edition(False, bilingual)
+    css = (ROOT / 'assets' / 'style.css').read_bytes()
+    version = sha256(css).hexdigest()[:12]
+    stylesheet = f'assets/style.css?v={version}'
+    build_edition(False, bilingual, stylesheet)
     if bilingual:
-        build_edition(True, bilingual)
+        build_edition(True, bilingual, stylesheet)
 
 
 def build_preview(path):
