@@ -223,6 +223,62 @@ def homepage(cover, chapters, preview=False, english=False, english_chapters=Non
     </div>'''
 
 
+THEME_SCRIPT = """<script>
+(() => {
+  const key = 'worlds-theme';
+  const root = document.documentElement;
+  let theme = 'system';
+  try {
+    const saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark') theme = saved;
+  } catch {}
+
+  function apply() {
+    if (theme === 'system') root.removeAttribute('data-theme');
+    else root.dataset.theme = theme;
+  }
+
+  function syncDiscussion(frame) {
+    if (!frame || !frame.contentWindow) return;
+    const setting = theme === 'system' ? 'preferred_color_scheme' : theme;
+    frame.contentWindow.postMessage({ giscus: { setConfig: { theme: setting } } },
+                                    'https://giscus.app');
+  }
+
+  apply();
+  document.addEventListener('load', event => {
+    if (event.target.matches?.('iframe.giscus-frame')) syncDiscussion(event.target);
+  }, true);
+  document.addEventListener('DOMContentLoaded', () => {
+    const select = document.querySelector('#theme-select');
+    select.value = theme;
+    select.parentElement.hidden = false;
+    syncDiscussion(document.querySelector('iframe.giscus-frame'));
+    select.addEventListener('change', () => {
+      theme = select.value;
+      apply();
+      try { localStorage.setItem(key, theme); } catch {}
+      syncDiscussion(document.querySelector('iframe.giscus-frame'));
+    });
+  });
+})();
+</script>"""
+
+
+def theme_control(english):
+    label, system, light, dark = (
+        ('Theme', 'System', 'Light', 'Dark') if english else ('主题', '跟随系统', '浅色', '深色')
+    )
+    return f'''<label class="theme-control" hidden>{label}
+      <select id="theme-select">
+        <option value="system">{system}</option>
+        <option value="light">{light}</option>
+        <option value="dark">{dark}</option>
+      </select>
+    </label>'''
+
+
+
 def document(title, body, styles, home='./', tail='', header_navigation='', english=False):
     contents = 'Contents' if english else '目录'
     navigation = header_navigation or f'<a href="#contents">{contents}</a>'
@@ -236,12 +292,16 @@ def document(title, body, styles, home='./', tail='', header_navigation='', engl
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{summary}">
 <title>{escape(title)}</title>
+{THEME_SCRIPT}
 {styles}
 </head>
 <body>
 <header class="top">
   <a class="brand" href="{home}">{brand}</a>
-  {navigation}
+  <div class="top-controls">
+    {navigation}
+    {theme_control(english)}
+  </div>
 </header>
 <main>{body}</main>
 {tail}
