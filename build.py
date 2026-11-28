@@ -317,7 +317,8 @@ def build_edition(english, bilingual, stylesheet):
     chapters = [load_chapter(slug, english) for slug in SLUGS]
     manuscript_dir = ROOT / 'manuscript' / 'en' if english else ROOT / 'manuscript'
     full_text = '\n\n'.join(
-        (manuscript_dir / f'{slug}.txt').read_text(encoding='utf-8-sig').strip()
+        '\n'.join(line for line in (manuscript_dir / f'{slug}.txt')
+                  .read_text(encoding='utf-8-sig').splitlines() if line.strip())
         for slug in SLUGS
     )
     filename = 'worlds-full-en.txt' if english else 'worlds-full.txt'
