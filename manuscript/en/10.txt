@@ -1,0 +1,329 @@
+# Chapter Ten: The Board
+
+“Over the past two years, we’ve built five worlds.”
+
+Daniel Walker stood by the screen in the boardroom, taking the board through Worlds’ operations report.
+
+“They’ve far exceeded our expectations.”
+
+A photograph of a newly completed pyramid appeared on the screen.
+
+With the support of the Egyptian government, the Ancient Egyptian World had become the largest center for experimental archaeology in the world. Archaeologists from several countries were reconstructing ancient building techniques, farming methods, and crafts. Large-scale physical experiments could finally test ideas that scholars had been arguing about for decades.
+
+The residents on the project had just wanted to build a pyramid with their own hands.
+
+The Mars World was expanding its partnership with NASA. NASA used to study how a crew of astronauts could carry out a mission on Mars. Now it had a chance to study how ordinary people might build a society there.
+
+Needs the residents had identified were already influencing NASA’s designs for future Mars settlements.
+
+The Medieval World’s residents had proved remarkably inventive. Residents started craft guilds and adventuring groups, created occupations, goods, and techniques, and designed whole buildings that hadn’t been in the plans.
+
+Daniel put up two aerial views of the town, a year apart.
+
+“If you asked me to design this world again today, I doubt I could have designed the things they’ve created.”
+
+The Mathematics World had drawn math enthusiasts from a number of countries. Even now that AI had overtaken human mathematicians in every respect, plenty of people still wanted to spend months or years investigating problems that fascinated them.
+
+The Ocean World had partnered with several marine research institutions. With AI and robots, ordinary residents could take part in marine observation and deep-sea exploration that had once been open only to a few specialists.
+
+Daniel showed them the resident survey results.
+
+In every world, residents’ satisfaction with their lives and sense of belonging were well above what the team had projected. The vast majority had found something they wanted to spend time on, though there was no obligation to work. Applications for long-term residency were still rising fast.
+
+“What surprised us most was how governments responded.”
+
+A world map appeared, with markers in more than a dozen places.
+
+“These are the countries and regions that have approached us in the past year about building new worlds.”
+
+With global unemployment above fifty percent, governments almost everywhere were struggling with jobs and tax revenues. Spending on the social safety net was rising while the tax bases for personal income and consumption kept shrinking.
+
+Conventional investment incentives did less and less for employment. An automated factory that cost over ten billion dollars to build might need only a few dozen human employees.
+
+Worlds brought orders to local businesses and tax revenue to governments. It also made room for large numbers of unemployed people to take part in social and economic life again.
+
+Some governments offered land free of charge and were prepared to pay to build roads and provide power and water. Others proposed turning a portion of their unemployment budget into living stipends for Worlds residents.
+
+Governments had even started competing to host the next world.
+
+“I’ve put over thirty billion dollars of my own money into the project over the past two years.”
+
+Daniel went to the last slide.
+
+“I think we’ve shown that a society like this can work.
+
+“I’d now like Deepence AI to invest five hundred billion dollars to expand the first five worlds and build at least ten more.”
+
+A director set down his coffee.
+
+“Five hundred billion?”
+
+“Yes.”
+
+“Dollars?”
+
+Daniel nodded.
+
+---
+
+The CFO went through the investment plan for a while.
+
+“Daniel, does Worlds bring in enough to cover its operating costs at the moment?”
+
+“No.”
+
+“What’s the gap?”
+
+“Quite a lot.”
+
+The CFO flipped through the report until he got to the breakdown of visitor revenue.
+
+“You charge ten thousand dollars for a ticket?”
+
+“Per person per day.”
+
+Several directors looked up.
+
+To make up some of its enormous operating deficit, Worlds had had to open to visitors on a limited basis. In addition to admission, visitors could buy extra gold coins for a hundred dollars apiece. A wealthy family might spend two or three hundred thousand dollars on a vacation there.
+
+Even so, demand far outstripped the number of tickets available.
+
+“But you only open five or six days a month and cap it at two hundred visitors a day?”
+
+“Yes.”
+
+“Why?”
+
+“The residents are already complaining about how many people we let in.”
+
+On open days there were often no seats left in the tavern. The arena got crowded, and the artisans kept getting orders from visitors. Some residents had started making a point of staying away on open days.
+
+“Then let in more people and build more shops and attractions,” a director suggested. “If we still can’t meet demand, we can raise ticket prices.”
+
+“It’s more than a question of facilities.”
+
+Daniel brought up an operating report.
+
+“Last month a visitor complained that he’d made a special trip to the Medieval World to have a well-known blacksmith make him a sword. The smithy was closed that day.”
+
+“Why?”
+
+“He’d gone fishing with his friends.”
+
+Several directors laughed.
+
+“That’s easy to fix. Take appointments, set opening hours, or offer residents extra pay.”
+
+“We have no right to set business hours for the residents. They don’t work for us. Gold coins are just part of the game and can’t be exchanged for real currency. No matter how many a visitor buys, a resident has every right to turn down an order.”
+
+“Daniel, if I pay ten thousand dollars for a ticket, I expect service to match.”
+
+“I understand. The blacksmith still has the right to go fishing.”
+
+---
+
+Another director had an idea.
+
+“If that many people are applying to live there, why not sell long-term residency? It ought to give us a steadier income than tourism.”
+
+Daniel shook his head.
+
+“We don’t want to choose residents based on their money.”
+
+“You could set aside some places for people who can’t pay.”
+
+“We currently have university professors, autoworkers, unemployed programmers, retirees, and people who never went to college. We’ve made a point of keeping that mix.
+
+“I don’t want people there having to keep track of who’s paid and who’s there on a subsidy.”
+
+The director wasn’t convinced.
+
+“You can design a system that’s fair. I still don’t see why paying a fee would get in the way of living there.”
+
+“Because you’d start doing the math on whether it was worth what you paid.”
+
+Daniel brought back the image of the Ancient Egyptian World.
+
+“Say you spend a hundred thousand dollars to live in Ancient Egypt for a month. Would you help build the pyramid?”
+
+“I might.”
+
+“Haul stone every day for thirty days?”
+
+“Probably not. I expect there’d be other interesting things to do.”
+
+“Exactly. Our residents can spend more than three hundred days building a pyramid. They can spend months learning to make a sword or a year working on a math problem and come away with nothing.
+
+“Do you ever work out what an idle Sunday at home was worth?”
+
+The director said nothing.
+
+“I want people to live there. I don’t want them there as consumers.”
+
+---
+
+“Then keep the residency system and add some packages for high-end customers.”
+
+It was another director.
+
+“In the Medieval World, for example, customers could have a castle of their own, lands, even an army.”
+
+“What if they want to be king?”
+
+“Why not?”
+
+“Where do their subjects come from?”
+
+“Robots.”
+
+“What if they lose a war?”
+
+“That depends on what kind of experience the customer wants.”
+
+Daniel looked at him for a while.
+
+“Have you seen Westworld?”
+
+Someone laughed.
+
+“Daniel, we’re not planning to let customers kill people there.”
+
+“I’m not talking about killing.
+
+“If someone can buy a crown, what does that mean for the people who’ve spent years learning swordsmanship, starting an order of knights, and earning the respect of other residents?
+
+“If you can buy a pyramid builder’s badge, what are the people who spent more than three hundred days hauling stone supposed to think about theirs?”
+
+“We can keep visitor activities separate from what the residents do.”
+
+“Once tourism is our main source of revenue, we’ll start tending to what visitors want. We’ll ask the knights to schedule matches around their trips, ask blacksmiths to take more orders in peak season, maybe even recruit new residents based on what the visitors like.”
+
+“Daniel, that’s what the service industry is.”
+
+“I know.”
+
+Daniel raised his voice.
+
+“But I didn’t spend more than thirty billion dollars so people who’ve already lost their jobs could go back to work serving the rich.
+
+“These worlds belong to the residents. I don’t want them becoming NPCs in a rich person’s game.”
+
+The director put down his papers.
+
+“You’re losing me, Daniel. The market’s already telling us what people will pay for. Why can’t we develop the worlds to meet the demand?”
+
+“Because that’s not why I built them.”
+
+Daniel pointed to the pyramid on the screen.
+
+“These people didn’t need to build a pyramid. Robots could have done it faster and better. They wanted to spend almost a year working on it, and it made them happy and proud.
+
+“How should people live when AI can do almost all the work? That’s what I want to explore with Worlds.
+
+“I want to find a new kind of society where people can live full, meaningful lives even when their labor no longer has any market value.
+
+“You’ve been talking all this time, and you’re still trying to maximize profit.”
+
+The CFO looked up.
+
+“Daniel, this is a business after all.”
+
+---
+
+A director at the far end of the long table took off his glasses.
+
+“Daniel, did you know Dream Park is one of my favorite games?”
+
+Daniel turned toward him.
+
+“I started playing it in college and kept coming back to it for more than ten years. Last year I took my daughter to the Medieval World. She loved it. She’s been asking when I’ll take her back ever since.
+
+“I understand exactly why you want to do this. Liking something and thinking it’ll make the company money are two very different things.”
+
+He turned to the CFO.
+
+“Let’s look at the company’s financials.”
+
+Financial statements went up on the screen, one after another.
+
+Over the past two years Deepence’s business had gradually deteriorated. More companies had finished automating their operations. There was less new demand for AI services. Some customers had even had to scale back as the consumer market contracted.
+
+At the same time, research costs kept rising.
+
+To get new training data, Deepence had to build more and more data centers where millions of AI agents could run simulations and experiments and learn on their own.
+
+The company had also built enormous physical test sites around the world to train embodied AI.
+
+They contained factories, farms, warehouses, even whole city blocks. Robots practiced manufacturing, shipping, and construction over and over. A house might be torn down the moment it was built. A factory might spend months making products with no commercial use.
+
+All of it was to get more training data.
+
+“Remember the shareholders’ meeting two years ago?” the CFO said. “Training costs tripled, and our overall evaluation score went up by five percent. We haven’t made much headway on that in two years.
+
+“Over the next few years we still need to spend hundreds of billions of dollars on new data centers and physical test sites. Our competitors are investing on the same scale.
+
+“And you’re asking the company for another five hundred billion for a project that can’t cover its operating costs.”
+
+The CFO turned to Daniel.
+
+“I understand why governments are so keen on Worlds. You put money in, and they get tax revenue, jobs, and social stability. Of course it’s a good deal for them.
+
+“What’s good for those governments doesn’t automatically pay off for Deepence AI.”
+
+Daniel looked at the figures on the screen.
+
+“So we’ll spend hundreds of billions on proving grounds where robots can build and tear down the same house again and again, but we won’t pay for a few worlds people actually live in?”
+
+“We need those test sites to develop the next generation of models,” a director said.
+
+“We don’t need your worlds.”
+
+“You saw what’s happening in those worlds. Do you really think none of it is worth anything to Deepence?”
+
+“No one said that.”
+
+“Then why can’t we even try?”
+
+“Five hundred billion dollars isn’t a test run, Daniel.”
+
+---
+
+The meeting went on a long time.
+
+Daniel talked about partnerships with governments, scientific research, and the things residents had made. The discussion always came back to the same question.
+
+How much profit would Deepence AI make?
+
+Finally one of the directors cut him off.
+
+“Worlds has commercial potential. If you were willing to run it the way we’ve been discussing, I’d even be willing to support the investment.
+
+“But you’ve turned down just about every idea that could get it close to making a profit.”
+
+“Because those ideas would ruin it.”
+
+The director shook his head.
+
+“Daniel, you helped make Dream Park when you were young. Now you have the money and the technology to make that game real, and you’ve done it.
+
+“You’ve spent over thirty billion dollars on it. I have no objection. It’s your money.
+
+“You can’t ask us for five hundred billion dollars of our shareholders’ money to keep playing it with you.”
+
+Daniel stared at him.
+
+“You think this is a game?”
+
+“So far you haven’t shown us otherwise.”
+
+Daniel looked around the room.
+
+No one contradicted him.
+
+He closed his laptop and stood.
+
+“I don’t think there’s anything more to discuss.”
+
+The door slammed behind him.
+
+Deepence AI’s capital expenditure plans for the next several years were still up on the screen.

@@ -1,0 +1,917 @@
+# Chapter Eight: An Observer on Mars
+
+Emily first saw the Mars base on a clear morning.
+
+Her car crossed the Nevada desert and climbed slowly along a mountain road. Until they reached the ridge, she saw little from the window but bare rock and low scrub.
+
+Then a silver-white city came into view.
+
+Emily sat up straight.
+
+Dozens of modules of different sizes stood in a basin ringed by mountains, joined by enclosed passageways. Several huge transparent domes shone in the sun. East of the base, banks of solar panels ran all the way to the foot of the hills. Two communication antennas towered over the site, and a few construction robots were fitting the outer walls of a new building.
+
+A six-wheeled rover traveled along the perimeter road. Farther away, a few people in white spacesuits were climbing a reddish-brown hill.
+
+Without thinking, Emily looked for the power facilities and emergency escape routes. She noticed that several groups of living modules had more than one connecting passageway and that a wide buffer separated the central power facilities from the main residential area.
+
+Whoever designed the base clearly had a background in aerospace engineering.
+
+The car stopped briefly at the ridge.
+
+Emily held up her phone and took a picture.
+
+When she was a child, there had been an illustration of a future city on Mars in her father’s study. It had silver-white buildings and transparent domes too, and rovers driving over a red wasteland.
+
+She’d spent countless afternoons imagining what those buildings would look like inside.
+
+The car started again and went down the road on the other side of the ridge. The base gradually dropped out of sight.
+
+A few minutes later she reached a white building standing on its own.
+
+The Worlds logo was printed on the outside.
+
+Mars Ground Control Center.
+
+Michael was already waiting by the door.
+
+“Welcome to Mars.”
+
+He spread his arms and gave her a hug.
+
+“Those pictures you sent me didn’t show how big it was.”
+
+“The housing on the east side hadn’t gone up when we took those.”
+
+Michael took her luggage.
+
+“We’ve got a hundred and forty-seven long-term residents now, plus a few families waiting for the new housing to be finished.”
+
+“Families?”
+
+“Yeah. Come on, I’ll show you.”
+
+The control center was on the second floor. Rows of consoles faced a wall of screens showing the base in three dimensions, its energy reserves and life support systems, and the status of each area.
+
+Emily counted only five staff members in the whole room.
+
+“Do you have this many people on nights, too?”
+
+“Fewer. The AI does almost everything. If it weren’t for research and safety assessment, we wouldn’t need a control center this big.”
+
+Michael poured her a coffee and gave her temporary observer access.
+
+Emily rotated the model of the base on her screen.
+
+“Can the people inside see us?”
+
+“No. All the external facilities are hidden on this side of the ridge. The base and a few square kilometers of desert around it make up a separate simulation area. They won’t see ordinary cars or highways or anything else that shouldn’t be on Mars.”
+
+Staff used a dedicated passage between the control center and the base. Residents came and went through a separate set of transfer rooms.
+
+“What if somebody lives here a while and decides they don’t like it?”
+
+“They can leave whenever they want. They just tell the AI, and we arrange for them to return to Earth.”
+
+Michael gave those last two words a particular weight.
+
+“How many have left early?”
+
+“None.”
+
+Emily looked up.
+
+“Nobody?”
+
+“Quite a few have asked to stay longer, though.”
+
+Michael brought up a view of the construction on the east side.
+
+Robots were installing prefabricated sections of the new housing. Outside the construction area, a man and two children were looking at a 3D model of the building.
+
+One child pointed at a round window that hadn’t gone in yet and gestured excitedly to his father.
+
+“That’s why we keep building.”
+
+---
+
+Inside the base it was 10:27 in the morning.
+
+They kept time by the Martian day, which ran about thirty-nine minutes longer than an Earth day. Every so often, the residents would be sitting down to lunch when the control staff had dinner.
+
+Michael opened a live feed from one of the public domes.
+
+There were tables and chairs inside, and trees in the middle. Along one side was a café where a robot made coffee behind the counter. A few residents were having breakfast by the window. A white-haired man leaned back in his chair with a book open on his lap.
+
+Through the huge transparent dome, Emily could see the reddish-brown wastes outside.
+
+A few children ran between the tables.
+
+Emily noticed the way they moved right away.
+
+Every time they pushed off, they rose lightly, stayed in the air for quite a while, and came down slowly.
+
+“Active gravity compensation?”
+
+“Yes.”
+
+Michael brought up a diagram.
+
+A system in the ceiling tracked residents’ movements and took about sixty-two percent of their weight through lightweight harnesses, adjusting the support in real time as they moved. The residents wore magnetic shoes to help control the way their feet made contact with the floor.
+
+The equipment couldn’t really change gravity or duplicate everything that happened to the body on Mars, but it came fairly close to the experience of moving in Martian gravity.
+
+Emily looked at the fail-safes.
+
+“What if the power cuts out?”
+
+“There’s a separate mechanical safety system and backup power. You can look at the full test logs.”
+
+Michael switched feeds.
+
+“They’ve already found ways to use it that we never thought of when we designed it.”
+
+A gym appeared on the screen.
+
+A dozen or so young people were playing basketball.
+
+Emily thought it was an ordinary court until she saw the hoop.
+
+“How high is that?”
+
+“Almost five meters.”
+
+A player dribbled past half court and jumped well short of the basket. In the air, he passed to a teammate who’d jumped at the same time. The other player caught the ball, turned, and sank the shot.
+
+Cheers went up from the stands.
+
+“Nice!” Michael shouted.
+
+Emily turned to look at him.
+
+“You know them?”
+
+“The one in red is on my team.”
+
+“Your team?”
+
+“I play basketball, too.”
+
+It had started with a few residents who wanted to play at the base. They soon realized the usual court dimensions, hoop height, and rules didn’t make much sense in low gravity.
+
+They worked with the AI to design new equipment, give the players more room to move above the court, and make rules for midair collisions and how long a player could hold the ball.
+
+Moves that were all but impossible on Earth were standard here.
+
+They called it Mars basketball.
+
+There were four teams now, with games every week. Almost half the base had turned out for the last league final.
+
+As Emily watched, one player bumped an opponent in midair.
+
+The referee blew the whistle.
+
+The two players landed and immediately began arguing about who’d touched whom first.
+
+“We haven’t settled that rule yet,” Michael said. “We’ve been fighting about it for two weeks.”
+
+Emily watched a while longer.
+
+She’d done plenty of training in simulated low gravity. In training, there was a prescribed way to make each movement. Every loss of balance had to be recorded and corrected.
+
+It had never occurred to her that low gravity might be so much fun.
+
+---
+
+The base had six agricultural modules.
+
+The largest grew the food residents needed every day. The robots did almost everything from sowing and irrigation to harvesting.
+
+The others were more like gardens and labs the residents shared.
+
+Some residents tried to grow vegetables with less water. Some studied fruit trees suited to enclosed environments. An old man was tending a few rosebushes. A girl crouched beside him with a tomato she’d just picked.
+
+On the other side of the module, a few residents were discussing how different colors of light could affect the way the plants grew.
+
+Emily noticed they’d even made quite a bit of room for plants they couldn’t eat.
+
+The school was next to the engineering shop.
+
+Some children were gathered around a rover less than half a meter long. They’d taken the body off, exposing the battery, motors, and wiring.
+
+One girl was describing the shape she wanted for the wheels to a robot. A robot projected several designs onto the workbench while two other children used rulers to measure the gap between the wheels and the chassis.
+
+A few minutes later a machine began making new parts.
+
+“How old are they?” Emily asked.
+
+“Eight to twelve.”
+
+“Is this a class?”
+
+“Sort of. They decide what kind of rover they want to build.”
+
+Many families had moved to the base for their children’s education.
+
+The school still taught basics like math, language, and history, and had professional educators. The children also had plenty of time to do whatever interested them on the base.
+
+A child who liked rovers would naturally get curious about mechanics, electronics, and programming. A child who wanted to grow strawberries in their room would start learning about plants, lighting, and how water circulated.
+
+A few children who loved stargazing had even asked at a residents’ meeting to build a small observatory.
+
+They could ask engineers for advice, work alongside scientists, and build things with help from the AI and robots.
+
+Of course, some children didn’t care for science or engineering.
+
+Michael brought up a view of a common room.
+
+A few children were rehearsing for a concert. A girl held a guitar, and others crowded around a keyboard. The walls were covered in their own drawings.
+
+One showed the Martian wastes covered in flowers.
+
+“Some parents only meant to bring the kids for one summer,” Michael said. “Then the kids wouldn’t leave, and the parents didn’t want to either.”
+
+Emily would probably have been the same if she’d had a chance to come here as a child.
+
+---
+
+Michael opened the base’s public project board.
+
+The screen listed dozens of projects in progress.
+
+A new rover design, the expansion of the agricultural modules, geological surveys, construction of an observatory, preparations for the next Mars basketball season.
+
+Each entry showed the progress so far and the names of the residents who’d signed up.
+
+“Residents pick these projects themselves?”
+
+“Yes. They can propose their own, too. If they want to do something more specialized, they get the training for it. Anything involving safety requires certification.”
+
+“How many residents does it take to maintain the base each day?”
+
+“None.”
+
+Emily turned to him.
+
+“Not one?”
+
+“If every resident decided to take the day off tomorrow, the robots could keep the whole base running.”
+
+“What if somebody never signs up for anything?”
+
+“Then they don’t sign up.”
+
+“It won’t affect their benefits?”
+
+“No.”
+
+Emily looked through the projects.
+
+Eleven residents had signed up to study a rover power system. Twenty-seven had joined the project to build a public garden.
+
+Quite a few were on more than one project at a time.
+
+“There are a lot of people who want to work.”
+
+“The AI has to remind a few of them to go to bed.”
+
+Michael switched back to the central dome.
+
+The white-haired man who’d been reading by the window that morning was still there. There was lunch in front of him now, and he was down to the last few pages of the book.
+
+“See that man?”
+
+Emily nodded.
+
+“He’s been here over four months. Never signed up for a single project.”
+
+“What does he do all day?”
+
+“Reads, drinks coffee. Sometimes he takes a walk. When the weather’s good he goes out to look at the stars with a few friends.”
+
+The old man closed his book, stretched, and waved to the robot at the café.
+
+The robot came over and refilled his cup.
+
+At the next table a few young people were discussing the design of a new rover. One projected a 3D model onto the middle of the table while the others suggested changes.
+
+The old man didn’t seem the least bit interested.
+
+He picked up his book again.
+
+---
+
+The Mars World hadn’t had nearly this many buildings to begin with.
+
+The designers had assumed that on the real Mars, robots would arrive long before people came in numbers.
+
+They would mine minerals, make building materials, lay out a power grid, set up agricultural facilities, and put up the first housing.
+
+By the time the first residents arrived, they’d have everything they needed for everyday life.
+
+The team hadn’t drawn up detailed plans for what to build next.
+
+Michael opened a map of the base from a few months earlier and put it beside the current one.
+
+Emily picked out the additions right away: the gym, the education center, the engineering shop, and the housing.
+
+“What’s this big empty area for?”
+
+“Our garden.”
+
+Michael opened the latest design.
+
+It was a sizable transparent dome. Inside was a lawn, with paths running among trees and flowers. There was even a pond in the middle.
+
+Emily zoomed in.
+
+“You’re going to build a pond on Mars?”
+
+“They’re going to build a pond on Mars.”
+
+“What about evaporation losses?”
+
+“Closed-loop water system.”
+
+“Temperature control?”
+
+“They’ve designed a system for that.”
+
+“It’s going to use a lot of power.”
+
+“Congratulations, Emily. You’ve got the opposition’s main talking points.”
+
+People at the base had been arguing about the garden for weeks.
+
+Supporters said that after a long spell on a barren plain where nothing grew, people needed somewhere to see green plants and hear running water.
+
+Opponents wanted to put the same resources into expanding the labs and power facilities.
+
+The two sides went back and forth on the base’s internal network.
+
+One garden supporter even calculated how many square meters of lawn each resident would be allotted per day and used that to argue for a still larger dome.
+
+Other residents tore into the proposal almost at once.
+
+Then a few engineers volunteered to help. They worked with the AI on a different approach to heat management and water circulation that cut the garden’s energy demand considerably.
+
+After a few rounds of changes, the residents approved construction.
+
+The pond, though, was half the size it had been in the original design.
+
+Michael opened the community forum.
+
+The thread about the pond was still pinned at the top.
+
+Below it were signups for a rover race, a book club a few residents had started, and a complaint about the quality of the bread in the public dining hall.
+
+The bread complaint had the most replies, Emily noticed.
+
+“They have their own internet?”
+
+“Of course. A city on Mars can’t depend on servers back on Earth.”
+
+The base had its own data center. Residents could use local AI services in real time and get books, movies, music, and other digital media stored on the internal network.
+
+All ordinary internet communication with the outside world had an eight-minute delay each way.
+
+“If I send someone inside a message?”
+
+“They’ll get it in eight minutes.”
+
+“And eight minutes for the reply?”
+
+“Right.”
+
+“So they can’t have a normal video call?”
+
+“Mostly they send video messages. Some families record a video every night to send to relatives and friends back on Earth.”
+
+“Doesn’t it get to be a nuisance?”
+
+“At first. A few people complained about the slow connection every day when they got here.”
+
+Michael scrolled down the home page.
+
+A resident had uploaded a photo of the previous day’s desert sunset. Someone was looking for people to go camping with over the weekend. Someone else was asking for menu suggestions for a birthday party.
+
+When the base had been open a hundred Mars days, the residents held a party.
+
+Someone made a cake, someone put together a concert, and a few children designed a commemorative badge.
+
+The date didn’t mark a milestone in the history of spaceflight.
+
+They just wanted to celebrate their hundred days on Mars.
+
+Michael was going through the records when several feeds disappeared from the wall of screens.
+
+Emily checked the system status beside them without thinking.
+
+Communications normal.
+
+Power normal.
+
+Life support in the affected areas showed no problems either.
+
+“What happened to those cameras?”
+
+“They switched them off.”
+
+“Who did?”
+
+“The people inside.”
+
+Michael opened a map of the base. The feeds had come from a common room.
+
+“Unless there’s a safety concern, residents can pause outside observation. And by default, we don’t have audio or video surveillance inside private homes.”
+
+“What if there’s a real emergency?”
+
+“The essential safety checks are still running. The emergency system can restore the feeds temporarily under rules we agreed on in advance. Every time it does, there’s a record the residents can look at.”
+
+Emily clicked on one of the feeds that had gone out.
+
+A message came up on the screen.
+
+Outside observation has been paused.
+
+She couldn’t find a way to turn the camera back on.
+
+“Even you can’t turn it on?”
+
+“No.”
+
+Participants in the simulations Emily had worked on before had had virtually no privacy. Researchers recorded what they ate, how they slept, what they said, and how their moods changed to study the effects of long-term isolation.
+
+She’d long since gotten used to it.
+
+“They know they’re in a research project, though, right?”
+
+“They know. But first and foremost, they live here.”
+
+This hadn’t been part of the original design.
+
+The first residents had only just moved in when some began to object to the surveillance. Some didn’t want strangers watching footage of their families at dinner. Others objected to researchers analyzing private conversations.
+
+And some had begun asking whether Deepence would eventually use the data to train AI.
+
+After several residents’ meetings and negotiations with the operations team, the two sides had drawn up a new agreement on data use.
+
+Residents could choose to share data from their research, engineering, or other activities. Beyond what was necessary for safety, collecting and using any data required their permission. Refusing to share didn’t affect anyone’s right to live there.
+
+Emily opened the agreement.
+
+There were still NASA logos on some of the pages.
+
+“The old guard at NASA agreed to this?”
+
+Michael gave her a funny look.
+
+“I wondered when you’d get to that.”
+
+---
+
+NASA had backed the Mars World from the planning stage.
+
+When Worlds first proposed working together, some of the senior researchers at NASA had been beside themselves with excitement.
+
+A long-term Mars simulation with room for over a hundred people. A full life support system, low-gravity equipment on a large scale, and a construction budget far beyond what a conventional research project could get.
+
+For decades they’d had to spend an enormous amount of time applying for funding just to have a few people spend a year together in a sealed module.
+
+And now a private company wanted to build a simulated city on Mars out in the Nevada desert.
+
+NASA soon supplied technical documentation, equipment, and some of the research funding, and sent several advisers with extensive spaceflight experience.
+
+Michael was one of them.
+
+“At first they wanted us to make the base even bigger. The bigger it was, they said, the more valuable it would be for research.”
+
+“What about now?”
+
+“Now they get a headache as soon as someone mentions it.”
+
+“What happened?”
+
+“They wanted to study how efficiently people worked on Mars. We told them residents could choose not to work. They wanted to study the psychological effects of long-term isolation. The residents could leave whenever they wanted. They wanted a full set of behavioral observations. The residents asked to turn off the cameras.”
+
+Emily couldn’t help laughing.
+
+“Last month they wanted a report on human movement in low gravity.”
+
+“What did you give them?”
+
+“Two seasons of Mars basketball footage and a proposal to change the foul rules.”
+
+Emily laughed out loud.
+
+She could picture the old researchers sitting in a conference room, staring at the research materials.
+
+“So that’s why you quit?”
+
+“More or less.”
+
+“NASA just let you go?”
+
+“They’re trying to get me back now, along with the equipment.”
+
+Michael went on.
+
+“At the last meeting they asked me why the expansion of the geology lab had been put off again.”
+
+“Why?”
+
+“The residents wanted a second basketball gym first.”
+
+“And you agreed?”
+
+“I play basketball, too.”
+
+Emily could hardly speak for laughing.
+
+Michael opened the engineering files for the garden dome.
+
+There were two names she recognized on the design team for the water circulation system.
+
+“Aren’t they at NASA?”
+
+“Yes. For all the complaining, they helped design the system in the end.”
+
+“Didn’t they work on water recovery for the space station?”
+
+“That’s why they wanted to find out exactly how much water it would take to keep a pond on Mars.”
+
+Michael brought up the records from the last few technical meetings.
+
+“The other day they asked me when we were going to start building the next base.”
+
+“I thought they’d had enough of you.”
+
+“So did I.”
+
+---
+
+That afternoon a few residents gathered in the airlock on the north side of the base.
+
+Robots were helping the residents check their outdoor gear. A woman held an armful of blankets. A man slipped a bottle of wine into his backpack.
+
+“What are they doing?”
+
+“Going camping.”
+
+“Camping on Mars?”
+
+“It’s one of the most popular things to do here on weekends.”
+
+The base was surrounded by a wide stretch of red desert. Residents could hike and collect rocks in areas that had been cleared for safety, or camp in the nearby hills.
+
+Robots helped carry supplies, put up airtight tents, and check the power reserves and life support equipment.
+
+Part of each tent was transparent. You could lie inside and look up at the stars.
+
+In their augmented reality glasses the residents saw the Martian sky as it would look on the date in the simulation.
+
+By day the sun was smaller than it looked from Earth. At night Phobos and Deimos appeared in their respective orbits. At the right time you could even see Earth.
+
+Michael opened the simulated sky chart for that evening.
+
+“You can see Earth and the Moon tonight.”
+
+Emily leaned closer to the screen.
+
+“After sunset?”
+
+“Yes. Low in the west.”
+
+She noticed an older man in a wheelchair among those getting ready to go.
+
+His spacesuit had been specially designed. The chair had its own power supply and communications gear, and a power assist for rough ground.
+
+“He’s going too?”
+
+“Of course.”
+
+“What if the power assist fails out there?”
+
+Michael opened the safety assessment for the outing.
+
+The system had checked the chair’s power reserves, how long the air supply in the suit would last, the locations of nearby rescue robots, and the evacuation plans for different scenarios.
+
+The nearest rescue equipment could be at the campsite in minutes.
+
+Emily checked a few figures closely.
+
+“How many people here have limited mobility?”
+
+“A few. We’ve got residents with visual or hearing impairments, too. The oldest is eighty-two. The youngest child isn’t five yet.”
+
+“You don’t screen residents the way you do astronauts?”
+
+“There’s a basic health assessment and safety training. But a city on Mars can’t be just for people who pass a NASA physical, can it?”
+
+The outer hatch of the airlock opened slowly.
+
+A few people in spacesuits followed a path toward the hills north of the base. Robots followed behind with their tents and food.
+
+The old man rode alongside his friends.
+
+Emily watched them.
+
+“They’re not making any observations out there?”
+
+“No.”
+
+Michael said it simply.
+
+“They just want to look at the stars.”
+
+---
+
+“Now, let’s talk about your job.”
+
+Michael brought up the base’s safety system on the main screen.
+
+In earlier space missions, safety design generally started from a clear set of assumptions. Astronauts had been carefully selected and extensively trained. They knew their equipment, understood the alarms, and would follow procedure in an emergency.
+
+Many of those assumptions didn’t hold in the Mars World.
+
+All the residents had basic safety training, but there was no guarantee that a five-year-old child, an older person who moved slowly, and a trained astronaut would react in the same way to the same danger.
+
+Michael brought up footage of a safety drill from a few days earlier.
+
+“We simulated a loss of pressure in the residential area. The residents knew there’d be a drill soon, but not when.”
+
+Emily put on her headset.
+
+On the screen, a few residents were going through a passage that connected two modules.
+
+It was a narrow cylinder. Silver-gray pipes ran along the walls to a heavy round pressure hatch at the far end.
+
+Emily’s hand stopped on the mouse.
+
+The alarm went off.
+
+The lights along the walls turned red.
+
+She yanked off the headset.
+
+The footage again.
+
+Those last few seconds the station had sent to mission control.
+
+Her father at the far end of a narrow passage, turning to look back. Beside him, the man she was meant to marry in a few months.
+
+Then the fire swallowed them.
+
+Emily gripped the edge of the table. Her fingertips felt cold.
+
+Michael reached over and paused the video.
+
+After a moment she let go.
+
+“Turn off the sound.”
+
+Michael did.
+
+“Do you want to keep going?”
+
+She nodded.
+
+The video resumed.
+
+The residents were evacuating as the AI directed.
+
+One man had almost reached the safe area when he turned and ran back toward the residential modules.
+
+Emily paused the video.
+
+“What’s he doing?”
+
+“Looking for his daughter.”
+
+“The system didn’t tell him where she was?”
+
+“It told him. His daughter was already in another safe area with her teacher. He insisted on seeing for himself.”
+
+Michael brought up the next part of the footage.
+
+The AI contacted the teacher where the girl was and set up a temporary video link. Only after the man saw his daughter on screen did he go on to the safe area.
+
+They’d lost a lot of time.
+
+“He needs more safety training,” Emily said.
+
+“We thought so too. But do you really think a father in that situation would feel safe leaving just because he’d been through a few training sessions?”
+
+Emily watched the man turn and run for the residential area again.
+
+“Then when he gets the evacuation order, show him where his child is and whether she’s safe. Put them in touch directly if you have to.”
+
+“We’ve put that into the next version of the emergency system.”
+
+In another video, an older man was walking so slowly that he fell behind the other evacuees. Two young people stopped to help him. The residents behind them had to go around.
+
+A robot quickly arrived and took the man to the nearest safe module. The AI rerouted the others based on where they actually were.
+
+Emily put the base diagram and the locations of the people in the video side by side on the screen.
+
+“Wait.”
+
+She zoomed in on a passageway.
+
+“These two evacuation routes both go through this same pressure hatch.”
+
+“Yes.”
+
+“What if that hatch won’t open?”
+
+Michael brought up the backup route.
+
+Emily traced it all the way through.
+
+“Most people could take this route. But how long would it take a robot to get that man here?”
+
+The AI gave her an estimate.
+
+Emily added a few conditions.
+
+Local power outage.
+
+Not all robots immediately available for rescue.
+
+Residents don’t follow evacuation procedures.
+
+The simulation results changed.
+
+In some scenarios, people could still get out safely, but they had much less time to spare.
+
+“How many tests have you run with more than one failure at a time?”
+
+“Quite a few. Mostly on the equipment and life support systems.”
+
+“Did you model how the residents actually behaved?”
+
+Michael had the AI search the earlier test records.
+
+The two of them soon began talking through ways to improve the tests.
+
+A power failure could affect the pressure hatches and communications equipment. It could also change which rescue robots were available. What people did in turn affected evacuation routes and where the equipment had to go.
+
+Emily wanted a single test that would show how those failures and decisions played out together. The separate calculations wouldn’t tell her that.
+
+Working from their questions, the AI generated a series of new test scenarios and began evaluating the existing safety system.
+
+The system handled almost all of them well. A few still needed a closer look.
+
+Michael made a note of those.
+
+“Looks like you’ve started work already.”
+
+Only then did Emily notice the time.
+
+It had been more than two hours since they’d started watching the drill footage.
+
+The coffee on her desk was stone cold.
+
+---
+
+Toward evening the lights came on around the base.
+
+Emily brought up the feed from the north side.
+
+The residents who’d gone camping that afternoon had set up their tent.
+
+It was a hemispherical airtight tent, opaque and insulated below, with a transparent composite upper half.
+
+They were sitting around a table with food, wineglasses, and a little lamp giving off a warm yellow light.
+
+The robot had finished its last safety check and was packing up the equipment outside.
+
+Emily switched on the augmented reality sky preview.
+
+The sky on the screen changed.
+
+Pale blue twilight lay over the distant mountains. Stars began to appear one by one.
+
+Phobos was low in the sky.
+
+Near the western horizon there was a faint blue point of light.
+
+Emily clicked on it.
+
+Earth.
+
+She zoomed in a little.
+
+There was a still smaller point of light beside Earth.
+
+The Moon.
+
+She thought of her eighth birthday.
+
+Her father had given her a telescope. They’d spent a long time looking for Saturn in the backyard before finally getting the ringed planet in the center of the eyepiece.
+
+She’d been too excited to give up her spot until her father reminded her he’d like a look too.
+
+In the tent one of the residents pointed up.
+
+His friends looked where he pointed.
+
+Emily knew what they were looking for.
+
+If her father were still alive, she’d bring him here.
+
+He’d probably have plenty to say about the life support system. He’d spend a whole afternoon examining the rover design and complain that the spacesuits weren’t up to professional standards.
+
+But in the evening he’d sit with her in a tent like that, have a glass of wine, and see how Earth looked from Mars.
+
+The screen went dark.
+
+Outside observation has been paused.
+
+Emily glanced at the safety status alongside it.
+
+Tent seal intact.
+
+Power reserves sufficient.
+
+All occupants’ status normal.
+
+She closed the monitoring window.
+
+“Well?”
+
+Michael came over.
+
+“Still want the job?”
+
+Emily turned to him.
+
+“I can do the whole job from here?”
+
+“Of course.”
+
+“I don’t have to go into the base?”
+
+“No. We have a separate rescue system. The real safety control network doesn’t have that eight-minute delay, either.”
+
+Michael paused.
+
+“Emily, nobody’s going to ask you to go in on a rescue.”
+
+She nodded.
+
+“I’d like to try.”
+
+Michael held out his hand.
+
+“Welcome aboard.”
+
+Emily shook his hand.
+
+As she packed up, Michael told her there were still a few guest rooms free at the base. If she ever wanted to go in for a look, or even just have a meal, it could be arranged anytime.
+
+“The coffee’s better inside.”
+
+“I’ll stick with the coffee here for now.”
+
+“That works.”
+
+On her way downstairs, Emily passed a hallway that led to the back of the building.
+
+On one side was the emergency equipment room.
+
+Through the glass she could see several spacesuits hanging in a neat row. Helmets, gloves, and portable air supplies were laid out next to them.
+
+At the far end of the room, a sign pointed the way to the staff airlock.
+
+Emily stopped.
+
+She could enter the Mars base by going down this hall.
+
+She took a step.
+
+Farther down the hall she could hear the ventilation running.
+
+She stopped.
+
+A moment later she turned and went back toward the exit.
+
+The air outside was dry and cool.
+
+The sun had gone down behind the mountains.
+
+From the parking lot she couldn’t see the Mars base or any of the bright domes.
+
+Emily looked up.
+
+A few bright stars were already out in the Nevada sky.
+
+On the other side of the ridge, other people were watching the stars too.
+
+They were looking for Earth.
+
+Emily stood by her car and looked at the distant ridge for a while.
+
+At last she opened the door.
+
+Tomorrow morning she’d be back.

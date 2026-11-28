@@ -1,0 +1,257 @@
+# Chapter Five: Help Wanted
+
+Chen Yuan had been out of work for almost two years.
+
+For the first few months he kept something like a work schedule. He got up at seven every morning, drank his coffee, looked through job listings, edited his résumé, and prepared for interviews. He even made a detailed study plan. He hoped to use this rare stretch of free time to get up to speed on the latest AI technology.
+
+He thought he’d fallen behind, but he’d catch up.
+
+But the technology was moving much faster than he could learn. He spent three months mastering a development framework that was obsolete by the fourth. He spent weeks studying model optimization techniques that became pointless as soon as the next model came out.
+
+Worse, every time he checked the job sites, there were fewer openings. The few left often drew thousands of applicants.
+
+He interviewed at a small tech company once. The interviewer was nearly ten years younger than him, spoke highly of his experience, and even asked for his advice on a few technical questions.
+
+Two days later, he got a rejection email.
+
+A month later the company announced a hiring freeze and laid off most of its remaining engineers.
+
+In time Chen Yuan stopped expecting much from an interview invitation.
+
+He widened his search from senior engineering jobs to midlevel ones, from full-time work to short-term contracts, from software development to tech support, and finally to jobs that had nothing to do with computers.
+
+He applied to stock supermarket shelves, work as a warehouse clerk, and work a hotel front desk.
+
+He didn’t get a single offer.
+
+Jobs once thought safe from AI were disappearing quickly now that robots could do them too. The vast numbers of people out of work were competing for every position left.
+
+One restaurant advertised for a dishwasher and got hundreds of résumés.
+
+Chen Yuan wondered how many of those people had PhDs too.
+
+---
+
+After a year out of work, he finally decided to sell his house.
+
+The Silicon Valley housing market was nowhere near what it had been a few years before. The house sat on the market for months and sold after several price cuts. Once he paid off the rest of his mortgage, he came away with far less than he’d expected.
+
+He sold his car and moved into a cheap apartment.
+
+He canceled almost all his paid subscriptions, stopped eating out, and rarely got together with friends. At first he wanted to save money. Later he just didn’t know what to talk about with anyone.
+
+His former colleagues started a group chat to share job listings. At first dozens of messages came in every day. They compared notes on interviews and referred one another for jobs.
+
+Then people started forwarding information about unemployment benefits and where to find cheap food, along with all sorts of AI news.
+
+After a while almost nobody said anything.
+
+Chen Yuan gradually lost track of time.
+
+Sometimes he went to bed at four in the morning, woke up at noon, cooked whatever was handy, and spent the rest of the day at his computer. He played games, watched movies, and read the news. Sometimes he couldn’t even remember what he’d done the day before.
+
+Every few days he’d get a video call from his mother in China.
+
+“Busy at work lately?”
+
+“It’s all right.”
+
+“Don’t wear yourself out. You have to take care of yourself.”
+
+“I know.”
+
+He still hadn’t told his parents he’d lost his job.
+
+They were getting old and knew nothing about AI. All they knew was that their son had gone to America for a PhD, joined a big company, and made a life for himself they couldn’t have imagined when they were young.
+
+After every call, Chen Yuan sat in his chair for a long time.
+
+He didn’t know how much longer he could keep up the lie.
+
+---
+
+That afternoon Chen Yuan checked his bank account.
+
+At the rate he was spending, he had enough money left for about three months.
+
+He opened the job site and went through the day’s new listings out of habit.
+
+One posting caught his attention.
+
+**Worlds — Now Recruiting Residents for the Medieval World**
+
+**Position: Resident**
+
+No relevant work experience required.
+
+No specialized degree required.
+
+Free housing and meals, plus a basic living stipend.
+
+Residents are free to choose the occupations and activities that interest them.
+
+Applicants must pass an interview and be willing to live in the park long-term.
+
+Chen Yuan read the posting twice from beginning to end.
+
+He wasn’t even sure it counted as a job.
+
+He clicked through to the official website. There was none of the usual company background or product information. The front page showed a video of a medieval town in a valley. Stone houses, a wooden waterwheel, a castle in the distance, and a horse-drawn carriage making its way slowly down the street.
+
+It was a beautiful video.
+
+These days anyone could make one like it with AI.
+
+His first thought was that it was probably some new kind of scam. Free room and board, no particular skills required, and applicants had to go live in a strange place for an extended period. A few years ago it would have sounded exactly like the kind of ad traffickers used to lure people into scam compounds.
+
+Then something about that struck him as funny.
+
+By now AI was already much better at scamming people than almost any human was. It could talk to tens of thousands of victims at once, speak any language fluently, imitate any accent, and choose its approach based on each person’s personality and life story.
+
+It didn’t get tired, feel sorry for anyone, or ask for a cut.
+
+Why would a scam operation pay to keep a bunch of actual people around?
+
+Even scammers were probably out of a job by now.
+
+Chen Yuan sent in an application.
+
+---
+
+Two days later he had a video interview.
+
+On the other side of the screen was a woman of about forty.
+
+“Hello, Mr. Chen. Thank you for applying to be one of our residents.”
+
+“Hello.”
+
+“Before we begin, I’d like to tell you a little about today’s interview …”
+
+“Sorry to interrupt. Are you a real person?”
+
+She looked taken aback for a moment.
+
+“Yes.”
+
+Chen Yuan didn’t believe her.
+
+Over the past two years he’d done dozens of video interviews, and almost all the interviewers had been AI. Some recruiting systems even simulated human hesitations, pauses for thought, and changes in mood throughout the interview.
+
+He asked pointless questions, made up requests on the spot, and studied what he could see of her surroundings. It took almost ten minutes before he was halfway convinced there really was a person on the other side of the screen.
+
+He still couldn’t be sure, of course.
+
+“Sorry,” Chen Yuan said. “Force of habit.”
+
+“That’s all right. You’re not the first applicant to do that.”
+
+The interview began in earnest.
+
+The questions that followed were even less like what he’d expected.
+
+“Can you tell me about a time when you had a serious disagreement with someone? How did you handle it in the end?”
+
+“What would you do if your neighbor kept making noise and you couldn’t get any rest?”
+
+“Have you ever worked with someone you didn’t like to get something done?”
+
+“What would you do if you noticed a resident breaking a community rule, but it didn’t affect you directly?”
+
+“How do you usually react when you’ve put a lot of effort into something and it doesn’t pay off the way you expected?”
+
+The interview lasted more than an hour.
+
+It slowly dawned on him that she didn’t seem to care at all about his professional skills. She hadn’t asked him a single technical question or even mentioned his PhD.
+
+She cared about how he handled disagreements and setbacks, whether he respected the way people chose to live, and whether he could get along over the long term with people of different temperaments and backgrounds.
+
+It reminded him of the behavioral interviews at tech companies.
+
+Except this time the behavioral interview was the whole thing.
+
+Near the end he finally asked.
+
+“Don’t you want to know what I can do?”
+
+“What do you mean?”
+
+“My field, my work experience. Or, I guess, what are you planning to have me do once I’m there?”
+
+“That’s up to you.”
+
+“How do you mean?”
+
+“You could learn a trade, run a shop, grow crops, or explore the world with other residents. We’ll help where you need it, but we won’t assign you an occupation.”
+
+“What if I don’t want to do anything?”
+
+“Then you don’t have to do anything.”
+
+Chen Yuan looked at the screen. For a moment he didn’t know what to say.
+
+“Why would you pay me, then?”
+
+“We don’t want residents to have to do things they dislike just to cover basic living expenses.”
+
+“So who exactly are you hiring?”
+
+“Residents, Mr. Chen.”
+
+She smiled.
+
+“We just hope you’ll be a good neighbor.”
+
+---
+
+A week later Chen Yuan got a formal offer.
+
+He opened the contract. Under Position there was just one word.
+
+Resident.
+
+He read it closely and looked up the company’s registration. They didn’t ask him to pay anything, put no restrictions on his right to leave the park, and were even willing to pay for his trip there.
+
+He couldn’t find anything obviously wrong.
+
+He still didn’t understand their business model.
+
+For two years he’d done everything he could to prove his worth to other people. He’d rewritten his résumé countless times, learned all sorts of new technologies, and had even been willing to work for far less than he used to make.
+
+Nobody needed him.
+
+Now at last a company was willing to take him, and it didn’t seem to care what he could do.
+
+Chen Yuan looked at his bank balance again.
+
+He had no idea what kind of place he was going to or what would be waiting for him when he got there.
+
+At least there was free room and board.
+
+He signed his name.
+
+The day before he left, just to be safe, Chen Yuan called a friend and sent him the company name, the contract, and the park address.
+
+“I got a job.”
+
+“Congratulations! Where?”
+
+“A theme park company, I think.”
+
+“Still doing software?”
+
+“No.”
+
+“What are you going to do there, then?”
+
+“Be a resident.”
+
+There was silence on the other end for a few seconds.
+
+“You sure it isn’t a scam?”
+
+“I’m not sure it isn’t.”
+
+Chen Yuan thought for a moment.
+
+“If you still can’t get hold of me after three days, call the police.”

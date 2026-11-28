@@ -1,0 +1,633 @@
+# Chapter Thirteen: Starting Again
+
+After the accident Emily began going into the Mars base regularly.
+
+At first she only went in for lunch. Then Frank asked her to help redesign the heat exchange system. She found an empty office beside the agricultural module and moved some of her work there.
+
+Within a few months she was spending more time in the base than at ground control.
+
+The contest between Lily and the cook finally ended. The cook had failed to prove tomatoes produced more food per unit of energy, but he’d won most of the residents to his side in the vote on how to allocate the next quarter’s growing resources.
+
+Lily had a few things to say about that.
+
+She still gave Emily some of the first ripe tomatoes.
+
+One day a few residents asked Emily to play basketball. It took her half an afternoon to get used to the gravity compensation system, but she soon learned how to take advantage of the extra time in the air to shoot.
+
+Frank insisted that letting someone with professional astronaut training play was unfair.
+
+Emily reminded him that her team had just lost by fourteen points.
+
+That evening she stayed up late talking with friends in the dining hall. On her way out she checked the time and thought that maybe she didn’t need to go back to ground control every day.
+
+The next day she asked Michael for a room in the living quarters.
+
+It was less than twenty square meters, with a bed, a desk, a private bathroom, and a round window overlooking the Martian desert.
+
+From home she brought some clothes, a few books, and a picture of her father.
+
+In the picture Robert Carter wore a blue flight suit and stood beside a training aircraft. He was younger then than Emily was now.
+
+She put it on the desk.
+
+Every Friday afternoon Emily taught a class at the school. She showed the children how to calculate a planet’s orbit, find their position from the stars, and keep a closed ecosystem going with limited resources.
+
+Sometimes she told them about life on the space station.
+
+The children didn’t seem very interested in the grand achievements of spaceflight. They wanted to know how astronauts washed their hair, how they used the bathroom, and whether they could play Ping-Pong in zero gravity.
+
+Once Oliver asked her why people still had to go to Mars themselves.
+
+“Can’t AI do everything there already?”
+
+Emily thought for a moment.
+
+“Your rover can drive over to the other side of the hill by itself now, right?”
+
+Oliver nodded.
+
+“Do you still want to go over and see it for yourself?”
+
+“Of course!”
+
+“Why?”
+
+The boy seemed to think it was a very odd question.
+
+“Because I’ve never been there.”
+
+Emily smiled.
+
+“Neither have I.”
+
+She grew fond of Friday afternoons.
+
+Some things hadn’t gone away with time.
+
+She still checked the pressure gauge without thinking every time she went through a sealed compartment. The sound of a hatch shutting still made her heart beat faster.
+
+She started taking part in the base’s regular safety drills.
+
+She lasted seven minutes the first time.
+
+Twelve the second.
+
+The third time she got through the whole procedure and threw up as soon as she came out of the sealed compartment.
+
+Sometimes she did as well as she used to. Sometimes one unexpected alarm was enough to make her stop.
+
+After each failure she booked another session.
+
+---
+
+Once they’d redesigned the heat exchange system in the agricultural module, they finally got it running again.
+
+Frank had added several independent isolation devices and redesigned the cooling loop. Even if there was another internal leak, abnormal pressure wouldn’t affect the cooling system for the power equipment.
+
+The redesigned system passed every test.
+
+At the final review meeting Emily raised a question.
+
+“What if we add new equipment later?”
+
+Frank looked at the diagram on the screen.
+
+“Then we’d have to run the tests again.”
+
+“What if somebody makes changes to the central water loop or reroutes a module’s power?”
+
+“We’d have to test again.”
+
+He paused.
+
+“I see what you mean.”
+
+Equipment at the base changed every day. Residents proposed new projects, added facilities, and connected systems that used to be independent.
+
+Every change could introduce dependencies between different pieces of equipment.
+
+Frank spent an afternoon going back over the equipment in the agricultural module with the AI. Some pieces that looked unrelated turned out to rely on the same power line or cooling loop.
+
+Emily put the findings in her safety report.
+
+Then she began reading records of accidents in other enclosed environments.
+
+Submarines, offshore drilling platforms, underground mines, chemical plants, and spacecraft that had suffered accidents.
+
+A few days later she opened her personal files.
+
+There were hundreds of documents in a folder she hadn’t opened in a long time. Space station designs, communications logs from the accident, the inquiry board’s technical report, and two death notifications.
+
+She read the accident report again.
+
+Late that night Emily opened the base’s research application system.
+
+She’d helped review plenty of proposals from other residents over the past few months. This was the first time she’d sent in one of her own as a researcher.
+
+“I need a separate airtight test module.”
+
+“Please describe the primary purpose of the module.”
+
+“To study occupant safety in enclosed environments and emergency response to complex failures.”
+
+A preliminary equipment list came up on the screen.
+
+“What kinds of failure do you wish to study?”
+
+“Module leaks, pressure hatch failures, pressure control faults, loss of power, loss of communications, and the ways those failures affect one another.”
+
+“Do you need to simulate a complete spacecraft environment?”
+
+“Yes.”
+
+“Is there a specific reference design?”
+
+Emily selected a few files and uploaded them to the research system.
+
+“Build it to match this space station.”
+
+The AI took a few seconds to process the files.
+
+“Reference design confirmed. The accident report indicates that some original operating data are missing. The test environment can only be reconstructed from the evidence available. It cannot be guaranteed to reproduce the actual conditions at the time of the accident.”
+
+“I know.”
+
+“Use the accident as the first case study?”
+
+“Yes.”
+
+“Please confirm a project title.”
+
+Emily looked at the picture on her desk.
+
+“Survival in Enclosed Environments.”
+
+---
+
+The request to build the test module was approved quickly.
+
+Michael saw the application the next morning.
+
+He read the proposal carefully, then opened the accident report Emily had uploaded.
+
+That afternoon he came to her office.
+
+“Do you really want to do this?”
+
+“Yes.”
+
+“There are plenty of safety issues worth looking into right here at the base.”
+
+“I know.”
+
+“You don’t have to start with this.”
+
+Emily looked up.
+
+“This is the one I know best.”
+
+Michael looked at her for a while.
+
+In the end he said nothing more.
+
+Two weeks later construction robots began building the new test facility on the north side of the base.
+
+Meanwhile the AI posted the project to the base’s public research platform.
+
+Frank was the first to ask to join.
+
+The second was George, a retired power grid protection engineer who’d helped investigate several large blackouts.
+
+A man named Andrei had served on submarines as a young man. After he left the service, he’d spent more than twenty years in marine engineering.
+
+A materials researcher, an engineer who’d run automated control systems at a chemical plant, and a few young people interested in mechanical and electronic equipment also joined.
+
+The first time Emily got everyone together, she realized she was the only one in the room who’d worked in spaceflight.
+
+She showed them the layout of the station and the links between its main systems.
+
+George took an interest in one part straight away.
+
+“What happens if there’s a fault on this line?”
+
+“The protection equipment cuts the power.”
+
+“What about the other lines?”
+
+“They stay in service or shut down depending on the load on each one.”
+
+George shook his head.
+
+“We dealt with something like that once. After one transmission line went down, the load shifted to the other lines and tripped the protection equipment on those in turn.”
+
+He drew a few lines on the screen.
+
+“Every protective device did the right thing. We still ended up with a widespread blackout.”
+
+Frank leaned in.
+
+“That’s a little like our heat exchange system.”
+
+Andrei was more interested in the station’s pressure hatches.
+
+“On a submarine you sometimes can’t seal off a compartment as soon as there’s trouble.”
+
+“Why not?” one of the younger people asked.
+
+“Because there might still be people in it. Or another group might need to come through to get out.”
+
+He pointed at the plan of the station.
+
+“Sometimes you have to open one hatch before you can close another.”
+
+The meeting had been scheduled for an hour. It lasted all afternoon.
+
+As they talked, the AI kept bringing up technical documents from different industries and tracing new paths a failure might take on the station model.
+
+A few times Emily had to stop to explain the unusual constraints on a spacecraft’s power supply to George. More often she was the one asking questions about engineering problems she’d never encountered.
+
+By the end of the meeting there were dozens of new connections on the station diagram.
+
+---
+
+A month later the test module was ready.
+
+It consisted of three interconnected sealed compartments with independent power, air supplies, and pressure control. The equipment in each compartment could be swapped out, and software could simulate different types of spacecraft.
+
+The entire facility sat inside a separate safety enclosure. The experimental systems and external safeguards were isolated from each other. In tests with people on board, any dangerous faults were simulated.
+
+In the middle of the facility was a control panel almost identical to the one on the space station.
+
+Emily stood at the observation window and watched the robots finish installing it.
+
+She recognized the position of every display, the buttons, even the handhold astronauts used to brace themselves beside the seat.
+
+She’d seen this place so many times in pictures her father had sent.
+
+Now it was in front of her.
+
+No one went inside for the first experiment.
+
+Two robots played the astronauts who’d been on the station at the time of the accident. The AI reconstructed the state of the systems before the accident from the inquiry report and simulated how the failures had unfolded as far as the evidence allowed.
+
+Emily and the other researchers sat at ground control.
+
+“Start the test.”
+
+The timer on the screen began counting.
+
+At first everything was normal.
+
+Then came the first fault alarm.
+
+Then the second.
+
+The third.
+
+Inside, the robots carried out the emergency procedures according to the record of what the astronauts had done.
+
+Emily knew what would happen next.
+
+She knew which module would lose pressure first, which equipment would stop working, even when she’d hear the last transmission.
+
+But when the two crew status indicators went from green to red, she couldn’t help looking away.
+
+“Test complete,” the AI said.
+
+Nobody in the room spoke.
+
+Frank lowered his head to go through the test log. Andrei went over to the observation window and looked at the robots, now motionless.
+
+George broke the silence.
+
+“Let’s run it again.”
+
+In the next few tests they tried different ways of isolating faults, added backup air supplies, and tried letting the AI take direct control of the whole experimental system.
+
+With complete operating data the AI performed exceptionally well. When they simulated damaged sensors and disrupted communications, though, some of the equipment could no longer take commands from the central system.
+
+The team had to rethink how the equipment should operate when it lost central control.
+
+Over the next few weeks they ran hundreds of computer simulations and dozens of physical experiments.
+
+Some approaches needed so much extra equipment that the spacecraft would weigh too much and use too much power. Others handled only certain combinations of faults and stopped working when the failures came in a different order.
+
+If they knew in advance which failures would happen and in what order, they could shut down the relevant equipment early and prevent the accident entirely.
+
+On a real mission no one got the accident report in advance.
+
+One evening Emily was alone at ground control, watching the test recordings again.
+
+Michael came in.
+
+“How many today?”
+
+“Seventeen.”
+
+“How’d it go?”
+
+Emily shook her head.
+
+Michael sat beside her.
+
+On the screen the two robots were carrying out the last emergency procedures.
+
+“Emily, you know finding a solution won’t change what happened back then.”
+
+“I know.”
+
+“You aren’t responsible for that accident.”
+
+“I know.”
+
+She closed the recording.
+
+“But what about next time?”
+
+Michael didn’t answer.
+
+---
+
+The first time Emily took part in an experiment herself, she used the same control panel the station had had.
+
+When the alarm went off she quickly identified where the leak was and began the emergency procedures.
+
+She had to isolate the leaking module.
+
+Before she closed the hatch, she had to find out where everyone on the other side was and whether the module had its own air supply.
+
+She switched to the life support screen.
+
+Backup air was coming online.
+
+Then the second alarm came in.
+
+A fault in the electrical equipment had disrupted part of the power supply to an adjacent module.
+
+She switched to the power management screen, checked which equipment was affected, and rerouted the power.
+
+The third alarm sounded.
+
+The backup air supply that had just come online lost power.
+
+Emily had to switch back to life support.
+
+Her breathing grew louder in her helmet.
+
+She knew exactly what she meant to do and how to operate each system. The accident was always a step ahead of her.
+
+While she was reconfiguring the power lines, she hit the wrong button.
+
+The test failed.
+
+Emily came out of the module and read through the log of her actions.
+
+She’d spent a great deal of time checking the state of the equipment, waiting for each action to finish, then switching screens for the next step.
+
+Many of those decisions didn’t even need her expertise.
+
+She just couldn’t do that many things at once.
+
+“I don’t want to keep controlling each piece of equipment separately.”
+
+“Should I increase the level of automation?” the AI asked.
+
+“Not exactly.”
+
+She lined up several control screens side by side.
+
+“Say I want to isolate this module.”
+
+She pointed to the plan of the station.
+
+“To do that, I need to operate the air supply, pressure controls, electrical system, and hatches. Some steps have to happen at the same time. Some have to wait until another step is finished.
+
+“And in the middle of all that, any piece of equipment could fail.”
+
+“Yes.”
+
+“I know what I want to do. I don’t have time to do everything it takes.”
+
+She played the recording of the test again.
+
+“I want to start one operation and have the related steps happen automatically when they need to. If the conditions change, the sequence should change with them.
+
+“By the time an accident starts, it’s too late to start thinking about how the equipment’s connected.”
+
+The AI was silent for a few seconds.
+
+“I have a design proposal.”
+
+---
+
+An unusual geometric pattern appeared on the screen.
+
+Rings of different sizes nested inside one another. Fine traces ran between them, branching and joining up again elsewhere.
+
+The AI had mapped the station’s functions onto these shapes.
+
+Some rings stood for air supply, some for power, and others for functions that took several pieces of equipment working together. The traces connecting them marked trigger conditions and dependencies between functions.
+
+The AI began the demonstration.
+
+Emily touched one of the nodes.
+
+Pale blue light spread quickly along the traces. Several shapes lit up in turn.
+
+Backup air supply activated.
+
+Air supply confirmed.
+
+Pressure hatch closed.
+
+Power to damaged area cut.
+
+The display showed that in the simulation the sequence had taken less than two seconds.
+
+Emily watched it several times.
+
+“What if the backup air supply fails?”
+
+The AI changed the conditions.
+
+This time the blue light stopped just before one of the rings.
+
+The trace leading to the pressure hatch stayed dark. Another trace lit up along the edge of the ring and led to the air supply in the adjacent module.
+
+The system began setting up a new air supply route.
+
+Once the necessary conditions had been met, the blue light rejoined the original trace and completed the remaining steps.
+
+Emily suggested several more complicated combinations of faults.
+
+Every time the light took a different route. Some functions were suspended and some started early. Others ran on wholly different equipment.
+
+“Does the central AI have to execute this control logic?” she asked.
+
+“No. Once verified, the logic can run on independent control devices.”
+
+“What if the central system loses communications?”
+
+“Each local controller can still operate within its safety constraints, based on whatever equipment status it can obtain. Some functions that depend on system-wide information will be limited.”
+
+Emily nodded.
+
+She watched the demonstration again.
+
+“Let’s try it.”
+
+Over the next few months the team refined the design with the AI.
+
+George helped set the order in which the protective devices would act. Frank reexamined how air supply, pressure, and temperature controls interacted. Andrei proposed constraints for evacuation and isolating modules.
+
+Emily designed the functions astronauts could call up directly.
+
+Isolate damaged module.
+
+Maintain life support in designated area.
+
+Restore power to critical equipment.
+
+Establish safe evacuation route.
+
+Behind each function was a set of control rules that had been tested over and over.
+
+They changed the links between functions, tested different combinations of faults, and kept independent low-level controls. No automatic operation could go beyond the preset safety limits.
+
+Eventually they took the old control panel out of the test module.
+
+In its place was a single sheet of dark glass.
+
+When they switched it on, pale blue light ran along the fine geometric traces.
+
+---
+
+Emily decided to run the first experiment again.
+
+They’d already run a great many tests with randomized failures. The AI would randomize the timing and sequence of the failures and the state of the equipment within the limits of the accident report. That way Emily couldn’t act on what she remembered before the failures occurred.
+
+Michael stood outside the test module.
+
+“Are you ready?”
+
+“Not yet.”
+
+Emily looked at the pressure hatch in front of her.
+
+Her hands were still shaking.
+
+Michael didn’t hurry her.
+
+After a while she took a deep breath and walked in with her eyes open.
+
+The hatch closed behind her.
+
+“Control, this is Carter.”
+
+“Comms normal.”
+
+“Start the test.”
+
+A few minutes later the alarm sounded.
+
+A ring on the control panel turned red.
+
+Module Two is losing pressure.
+
+Emily confirmed the location of the leak. The two simulated crew members were in Modules Two and Three, one in each.
+
+She touched a node on the panel.
+
+“Establish an evacuation route. Prepare to isolate Module Two.”
+
+Blue light ran quickly along the traces.
+
+Life support in the adjacent module began to adjust and the backup air supply came online. The pressure hatch between the modules stayed open. The robot in Module Two started moving into Module Three.
+
+The second alarm went off.
+
+The backup air supply had lost power.
+
+Several lit traces went dark at once.
+
+Emily held her finger still on the panel.
+
+She could hear her quick breathing inside the helmet.
+
+The blue trace that led to the pressure hatch stopped just before a ring that hadn’t lit up.
+
+The isolation procedure was waiting.
+
+The system marked another possible air supply route on the screen. It needed power that was already going to other equipment.
+
+Emily checked the status of Module Three quickly.
+
+“Suspend nonessential equipment. Prioritize life support in Module Three.”
+
+She touched another node.
+
+A light came on at the far end of the pattern.
+
+Several sets of equipment shut down in sequence, and backup power was redistributed. Another air supply came online.
+
+Air supply in Module Three returned to normal.
+
+Crew transfer complete.
+
+Blue light flowed back into the central ring and continued down the trace it had stopped short of.
+
+From deep inside the facility came the sound of a pressure hatch closing.
+
+Power to the damaged area was cut.
+
+Pressure was still dropping in Module Two, but the readings from the other modules gradually stabilized.
+
+Emily stared at the control panel.
+
+Her heart was still racing.
+
+A few minutes later the last red trace stopped flashing.
+
+“Test complete.”
+
+Emily sat in front of the panel.
+
+“Report crew status.”
+
+“Both simulated crew members alive.”
+
+She said nothing.
+
+“Life support stable.”
+
+Cheers broke out at ground control.
+
+Emily took her helmet off slowly and looked at the two green indicators on the screen.
+
+Tears ran down her cheeks.
+
+---
+
+That evening Emily posted all the design documents and test results to the public research platform.
+
+Dozens of names were listed under project contributors.
+
+Astronauts, retired engineers, navy veterans who’d served on submarines, unemployed technicians, and a few young people who hadn’t finished college yet.
+
+She went back to her quarters.
+
+Outside the window the Martian desert was dark. A few rovers were coming back to the base in the distance, their headlights cutting across the desert road.
+
+On her desk the young Robert Carter still stood beside the training aircraft.
+
+Emily sat down and opened the astronaut qualification portal.
+
+Her flight status was still suspended.
+
+She read through the medical and psychological evaluations and the training she’d need to qualify again. Then she filled out a new application.
+
+Under Reason for Application, she wrote:
+
+I wish to return to crewed spaceflight.
+
+She pressed Submit.

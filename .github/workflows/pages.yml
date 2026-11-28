@@ -28,6 +28,7 @@ jobs:
           python3 build.py
           mkdir _site
           cp -r index.html assets chapters _site/
+          if [ -d en ]; then cp -r en _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

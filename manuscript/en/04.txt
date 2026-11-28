@@ -1,0 +1,187 @@
+# Chapter Four: The Old World
+
+It was still light when Daniel got home.
+
+The car had already been sent in for inspection. His head of security insisted on tightening security around the house and recommended canceling all public appearances for the next few days. Daniel didn’t object.
+
+It wasn’t until he walked into the living room that he noticed his shirt was soaked through with sweat.
+
+He took a shower, changed into loose clothes, and poured himself a whiskey. New messages kept popping up on his phone. Board members, government officials, company executives, and friends he hadn’t spoken to in years all wanted to know how he was. The public relations team had drafted a statement and was waiting for his approval.
+
+He sent a few quick replies, then silenced his phone.
+
+He really didn’t want to do any more work that day.
+
+Daniel lived on a hillside on the east side of San Francisco Bay. The huge floor-to-ceiling windows in his living room looked out over all of Silicon Valley. On a clear day he could see the bridges out across the bay. The house had a heated pool, a private movie theater, a gym, and a wine cellar with thousands of bottles.
+
+He couldn’t remember the last time he’d used any of them.
+
+For more than a decade he had worked twelve hours a day or more. Even on vacation he read the company’s operating reports before breakfast and joined calls with colleagues in other time zones after dinner.
+
+He sat in the living room for a while, turned the TV on, then turned it off again.
+
+Eventually he went into his study and turned on his personal computer.
+
+He only meant to find something to play for a while. In an old folder he came across a game he’d just about forgotten.
+
+Dream Park.
+
+Daniel couldn’t help laughing.
+
+---
+
+In his sophomore year of college, Daniel worked at a small game company. There were only a dozen or so of them, in the cheapest rooms they could rent in an office building. The air conditioning went out so often that in summer the programmers had to work with the windows open.
+
+It was his first real programming job.
+
+The company was making a theme park management game. Players could buy land and build roads, restaurants, roller coasters, water parks, and all sorts of other attractions, then put the money they made back into expanding the park.
+
+Daniel wrote the system that controlled how the visitors behaved.
+
+In the first version, they were little figures who wandered randomly along the paths. They looked for restaurants when hungry and benches when tired, and left the park when they couldn’t find enough to do.
+
+Daniel thought this was boring.
+
+He gave them different personalities, ages, interests, and spending habits. Some visitors liked fast roller coasters, others quiet gardens. Families with children were sometimes willing to stand in line for ages just so their kids could ride the carousel once.
+
+He even gave them a simple memory system. Visitors who had a good time at a particular restaurant were more likely to go back the next time they came to the park.
+
+None of this had been in the original development plan, and no one was paying him extra to do it.
+
+He loved doing it anyway.
+
+Back then he shared a cramped apartment with two classmates, drove a used car, and often had pizza or instant noodles for dinner. He couldn’t afford the latest graphics card. Sometimes he had to wait for the others to go home before borrowing one of their computers to see how the game ran.
+
+He often worked until the early hours without feeling particularly tired.
+
+As soon as he got a new feature working, he’d call his coworkers over to show them what the little people could do now. Sometimes all it took to put him in a good mood for hours was watching a virtual family have a nice day in a park he’d designed.
+
+The game sold reasonably well.
+
+What fascinated Daniel was what the players made with it.
+
+One built a park modeled on ancient Rome, with arenas, temples, and public baths. Another gave up almost all the attractions that made money and turned the whole park into a vast botanical garden. A third spent months using the few building pieces in the game to recreate the town where they’d grown up.
+
+That player posted dozens of screenshots on the forum. They had even rebuilt the streets they used to walk along on the way to school and the grocery store their grandfather had once run.
+
+The town itself had long since been changed beyond recognition by urban expansion.
+
+Daniel remembered a coworker downloading that save and trying to run the park. He went bankrupt in under half an hour.
+
+They laughed about it for a long time.
+
+Later, at the players’ request, the team added a mode that gave them unlimited money. They didn’t have to worry about revenue, and there were no objectives to meet.
+
+To the team’s surprise it was a huge hit.
+
+Players spent hundreds of hours on their creations. Some organized building contests on their own and made new building pieces for one another’s parks.
+
+Every day players posted new creations on the forum.
+
+Daniel’s favorite thing to do after work was go through those posts.
+
+The team had never designed Roman public baths. They had never imagined anyone using a theme park game to rebuild their hometown.
+
+Players kept doing things the developers hadn’t thought of.
+
+And every time it happened, Daniel was thrilled.
+
+---
+
+To his surprise, the game still ran.
+
+The familiar music came out of the speakers. The low-resolution graphics, the rough-looking buildings, and the stiff little people all looked almost comical now.
+
+Daniel started a new park.
+
+He built the entrance, laid out paths, put a restaurant beside the lake, and built a small roller coaster nearby.
+
+Soon the first visitors came in.
+
+The restaurant was badly placed, so he rerouted the paths and added a few benches. More visitors arrived. A long line formed at the roller coaster. He had to expand the park, hire more staff, and keep a close eye on the money he had left.
+
+Two hours went by without his noticing.
+
+He had even forgotten what happened that afternoon.
+
+It took an insufficient-funds warning for him to realize he was genuinely worried about a few thousand in game money.
+
+He leaned back in his chair and laughed out loud.
+
+At the latest share price, he was the richest person on the planet. He could have bought the old game company hundreds of thousands of times over.
+
+When he was young, he’d imagined that if he ever had enough money, he could stop worrying about rent and tuition and living expenses and make whatever he wanted.
+
+He now had more money than he’d ever imagined.
+
+And every day he still thought about money. What it would cost to train the next model, how much to budget for data centers, the company’s profits, how fast investors expected it to grow.
+
+He couldn’t even remember how many years it had been since he’d written a whole program himself.
+
+If he could go back to college, live in that cramped apartment again, and spend his days making games with a few other young people, would he do it?
+
+Daniel gave it some thought.
+
+Maybe he really would.
+
+---
+
+He looked back at the screen.
+
+The park was taking shape. Visitors came and went along the paths, the restaurant was full, and the carousel turned slowly by the lake.
+
+What would this game look like if they made it today?
+
+With present-day AI, each visitor could have a personality, memories, and a voice of their own. They could talk, make friends, even start families and form communities.
+
+The developers wouldn’t have to design buildings in advance, either. Players could describe what they wanted and let AI generate almost any kind of building, landscape, or attraction.
+
+Then it occurred to him to ask something else.
+
+Why did it have to be on a computer?
+
+Construction robots running Deepence’s control systems could already do almost all the work on a construction site. They could move materials, lay roads, install equipment, even carry out complicated projects on their own. Augmented reality, by now, could make almost any computer-generated scene appear in the real world.
+
+Building a major theme park used to take tens of thousands of workers and years of construction, and once built, the park cost a fortune to run.
+
+All of that had changed.
+
+What if he took the park out of the game and built it in the real world?
+
+He wasn’t thinking of putting visitors on roller coasters, giving them a show, and having them buy a souvenir on the way home.
+
+He wanted them to step into another world.
+
+They could live in a medieval castle, build houses on the banks of the Nile in ancient Egypt, run experiments at a simulated Mars base.
+
+They could be knights, blacksmiths, architects, explorers, whoever they’d once wanted to be.
+
+AI and robots could give them almost all the infrastructure they needed.
+
+As for what they might want to do in those worlds, perhaps there was no need to decide that in advance.
+
+The players had worked it out for themselves back then.
+
+Daniel got up and went to the window.
+
+The city below had lit up.
+
+He thought of the angry faces that afternoon. There had been programmers, teachers, and designers, factory workers and people who used to drive trucks.
+
+Maybe a lot of them had been like him when he was young. They’d had things they liked doing and something to look forward to the next day.
+
+Now they were out of work.
+
+Deepence was trying to make AI capable of more and more. Daniel didn’t think he’d ever seriously considered what human beings would do when AI could do it all.
+
+He had no answer yet.
+
+But he suddenly wanted very much to build that park.
+
+Even if it was only for himself.
+
+Daniel went back to the computer, closed the game, and opened a blank document.
+
+He thought for a moment, then typed a name on the first line.
+
+**Worlds**

@@ -1,0 +1,115 @@
+# Chapter Two: The Last Programmer
+
+Ten years ago, when Daniel Walker and several other computer scientists founded Deepence AI, they were interested in just one old scientific question. Could a circuit made of transistors think the way a brain made of neurons did?
+
+They came up with a new neural network architecture that allowed computers to learn from vast quantities of data how one piece of information related to another, without rules written in advance by people. For the first time, computers could genuinely understand human writing and images.
+
+What happened next went far beyond anything the founders had imagined.
+
+AI’s capabilities multiplied every year, even as the cost of using it fell rapidly. Within a few years, machines had surpassed the best human experts in a growing number of fields. Problems that had baffled mathematicians for decades fell one after another. Drugs that used to take years to develop now took months. One breakthrough followed another in new materials, new energy technologies, and biotechnology.
+
+In less than a decade, Deepence had gone from an obscure startup to the most successful company in the world. The young people who used to crowd into a single office to talk about neural networks were now all among the richest people alive.
+
+For the vast majority of people, the revolution meant something quite different.
+
+When an AI agent could do the same work at a few percent of the cost of a human employee, needed no breaks or social insurance contributions, and would never ask for a raise or go on strike, companies had little choice.
+
+The first companies to lay off workers in large numbers gained an astonishing cost advantage. Their competitors had to follow to survive. Companies put the money they saved on layoffs into more computing power and better models. It was the beginning of a global corporate arms race.
+
+Programmers, accountants, translators, designers, financial analysts: one enviable profession after another went into rapid decline. Universities had to rethink admissions, and governments spent heavily on retraining laid-off white-collar workers.
+
+For a while, people believed jobs in the physical world would be their last refuge. Career counselors recommended plumbing, electrical work, and machinery repair above all else. Young people with master’s degrees and even PhDs began enrolling in trade schools to learn how to fit pipes and fix cars.
+
+Then Deepence made a breakthrough in world models.
+
+Earlier AI had learned to make sense of human writing and images. The new generation could make sense of the physical world people lived in. It understood how things moved, what properties materials had, and how its own actions affected its surroundings. It could carry out complicated tasks on its own in places it had never been.
+
+It used to take years to develop a robot for a particular job. Now robots of different shapes could run the same model, and what one learned on the job the others could pick up quickly.
+
+Embodied AI took off. Automakers converted their production lines into factories for robots. Robots poured out by the millions, bound for warehouses, ports, farms, and construction sites.
+
+Automated factories ran day and night. On farms, robots worked on their own from sowing to harvest. Construction projects that had taken thousands of workers years could now be finished in a few months by a modest crew of robots. As productivity rose and costs fell, projects that had once been too expensive to undertake became practical.
+
+What had happened to white-collar workers a few years earlier happened again to blue-collar workers.
+
+This time even the career counselors didn’t know what to tell people to learn.
+
+The world had never been so productive or so wealthy. Inequality had reached levels rarely seen since the dawn of modern industrial society. Every breakthrough brought cheers from the markets and put millions out of work.
+
+By the time global unemployment crossed fifty percent, a week without street protests had become rare in many countries.
+
+Chen Yuan had once thought he would never be one of the unemployed.
+
+He had a computer science PhD from a top university, nearly ten years’ experience in software engineering, and a practically spotless work record. He had been one of the first engineers at his company to adopt AI development tools. While other people were still wondering whether AI would replace programmers, he already knew how to use it to get several times as much done.
+
+He’d survived every round of layoffs over the last few years.
+
+He watched his team shrink from almost a hundred people to a little over forty, then to a dozen or so. By then they hardly ever wrote code themselves. Most of their work was reviewing designs the AI came up with and handling the occasional complicated technical problem.
+
+Chen Yuan figured that however good AI got, there would still be a need for a few people who really understood the technology.
+
+Then the company shut down his entire department.
+
+He got his layoff notice along with the dozen or so colleagues who were left, including his manager.
+
+The company gave him a generous severance package. As they were leaving, a few of his colleagues traded personal contact information and said they should get dinner sometime.
+
+That evening, Chen Yuan picked up his phone several times to call his parents. He never dialed.
+
+He didn’t know how to explain it to them.
+
+As far as his parents were concerned, someone who was smart enough, willing to work hard, and well educated shouldn’t have trouble finding a job. For more than thirty years, his life had borne them out.
+
+He was born in a remote mountain village in southwestern China. His parents farmed. His grandfather was the last blacksmith in the village.
+
+As a boy he liked playing in his grandfather’s shop, watching a piece of red-hot iron slowly take the shape of a hoe or a sickle under the hammer. Sometimes his grandfather taught him a few things about smithing. More often he told him to go inside and study.
+
+By then the shops in town were already selling factory-made farm tools for less than his grandfather charged for the ones he made by hand. Fewer people came to the smithy each year. Eventually his grandfather was lucky to get a few jobs a month. He spent most of his time mending old farm tools.
+
+His grandfather had been a blacksmith his whole life and had never thought of passing the trade on to his grandson. He wanted Chen Yuan to get out of the mountains and one day make a living with his head, so he could spare himself a lifetime of that kind of work.
+
+Chen Yuan didn’t let him down.
+
+From the township elementary school he tested into a middle school in the county seat, then into the best high school in the city. To save money, he seldom ate off campus and almost never went out with his classmates. For three years he got up early every morning to memorize English vocabulary and stayed up late working through problems.
+
+The day the national college entrance exam results came out, his father set off a long string of firecrackers in the courtyard. Chen Yuan was the first child from the village to get into one of the country’s top universities.
+
+When it came time to choose a major, he didn’t know what he liked. He asked a few teachers and relatives who were already working in the city. Their advice was remarkably consistent. Study computer science. You’ll find work easily and make good money.
+
+So he studied computer science.
+
+It turned out he was good at it. He had a strong grounding in math and grasped abstract concepts faster than most of his classmates. He didn’t mind programming, and sometimes solving a hard technical problem made him happy. He had rarely given much thought to whether he actually liked the subject.
+
+Four years later he received a full scholarship to a computer science PhD program at a prestigious American university. His parents went all the way to the international airport in the provincial capital to see him off.
+
+It was his first time on a plane.
+
+During his PhD years in America, experiments failed, papers came back rejected, and he spent countless nights alone in the lab. For several years running, he could only watch his family eat Lunar New Year’s Eve dinner over a video call. When the call ended, he went back to work at his computer.
+
+He rarely felt sorry for himself. When he thought of his parents working in the fields, or his grandfather swinging a hammer by the forge in the height of summer, he knew how lucky he was.
+
+Besides, he knew it would all pay off eventually.
+
+After his PhD he landed a job with a big Silicon Valley tech company. In his first year he made more than his parents had saved in a lifetime.
+
+He paid to renovate the old house, took his parents traveling, and was promoted several times in just a few years. Whenever he came home to visit, relatives in the village asked him to give their children advice about studying. His father wasn’t quite sure what his son did all day at the company, but he remembered when every promotion had come.
+
+A few years earlier, Chen Yuan had bought a house in Silicon Valley worth several million dollars. He had sold a good chunk of his company stock to make the down payment. The monthly mortgage was substantial, but at the time, given his income and prospects, it hadn’t seemed like much of a risk.
+
+He had even started planning his life past forty.
+
+He wanted to meet a woman he liked, marry her, have two children, and bring his parents over to live in America for a while. He hoped one day he’d have enough time and money to take them to the places in the world they’d only ever seen on television.
+
+All his life, he’d almost never lost when it mattered. Every so often something went wrong, but if he worked a little harder he always found a way.
+
+He figured this time would be the same.
+
+In the end, Chen Yuan didn’t call his parents. Silicon Valley engineers changed jobs all the time. He had a generous severance package and the savings he’d built up over the last few years. There was no point in worrying his parents all the way back in China.
+
+He opened his laptop and updated his résumé.
+
+Degrees, papers, patents, and projects were neatly laid out over a few pages. He checked it twice and added the work he’d done over the last few years developing complex systems with AI.
+
+That night, he sent it out to more than a dozen companies.
+
+He could tell his parents once he had another offer, he thought. By then it would just be a little bump along the way.

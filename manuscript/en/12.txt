@@ -1,0 +1,659 @@
+# Chapter Twelve: Magic in the Blade
+
+The next afternoon Sofia came to the smithy carrying two heavy wooden crates.
+
+“Thomas just came by my shop.”
+
+“What did he want?”
+
+“To know if his flaming sword was ready.”
+
+Chen Yuan looked at the empty workbench.
+
+“Does he think it’s a piece of Bella’s Dragon’s Breath Candy?”
+
+“I wish it were that simple.”
+
+Sofia opened the crates and laid out her grinding tools, crystals, and more than a dozen glass bottles of stardust.
+
+“I looked into it last night. Getting the sword to catch fire is easy enough. Getting the enchantment material to stay on it is the hard part.”
+
+She took out an unfinished staff and showed Chen Yuan the fine lines on the surface of the wood. Specially treated wood could absorb the enchantment material and hold the stardust in place. A steel blade had to stand up to repeated impacts.
+
+They tried a few materials, none with much success. Chen Yuan picked up a piece of steel they’d just enchanted and struck it a few times with another piece. The silver material flaked off.
+
+“Why does it have to go on the surface?”
+
+Chen Yuan took an unfinished longsword down from the wall.
+
+“We could cut a groove along the blade and fill it with the material. That would protect it without getting in the way of the edge.”
+
+Sofia took the sword and ran a finger down the center of the blade.
+
+“And I could conduct the magical power along the groove.”
+
+They started a new set of experiments right away. The tools in the smithy couldn’t cut grooves as fine as Sofia needed, though. They ruined several pieces of steel in a row.
+
+“We need a more precise engraving machine,” Chen Yuan said.
+
+“Put in a request for one, then.”
+
+“A request?”
+
+“Sure. I didn’t have all that equipment in my staff shop when I opened, either. Tell them what you’re trying to do and what you need.”
+
+With Sofia’s help, Chen Yuan sent in an equipment request. They described the weapon enchantment technique they were working on and attached drawings and records of the failed experiments.
+
+Three days later a delivery cart stopped at the smithy.
+
+They got all three things they’d asked for: a precision engraver, an enchantment bench, and a magical power meter.
+
+Sofia walked around the new equipment a few times, delighted.
+
+“Now I won’t have to lug all this stuff back and forth every day.”
+
+---
+
+They finished the first flaming sword a week later.
+
+A red crystal was set into the pommel. A groove filled with enchantment material ran from the guard to the tip.
+
+Thomas activated the crystal as Sofia had shown him. A little flame rose from the middle of the blade and quickly spread along the whole edge.
+
+He gave it a careful swing.
+
+An orange-red arc cut through the air.
+
+“My God.”
+
+He swung it again.
+
+“My God!”
+
+Chen Yuan and Sofia looked at each other and smiled.
+
+Thomas took off his glasses and looked at the longsword in his hand, then put them back on.
+
+“That is so cool!”
+
+The next afternoon he drew the flaming sword in the middle of the arena. The whole crowd went wild.
+
+The object of a duel in this world was never to injure another knight. Contestants were covered head to toe in sturdy protective gear. Sensors on their weapons and armor recorded the location, speed, and force of each impact. From that information the system determined which attacks counted and how much damage each fighter had taken.
+
+The magic was entirely augmented reality.
+
+Fireballs gave off no heat. Lightning couldn’t hurt anyone. A magic shield couldn’t physically stop a swinging sword.
+
+Under the existing rules of combat, though, every spell had a defined effect. Fireballs did damage. Frost could hinder an opponent’s movements. A magic barrier raised in time could cancel out a hit that would otherwise count.
+
+They’d used those rules for a long time in duels between mages and when mages and knights went on adventures together.
+
+All Chen Yuan and Sofia had done was put a spell meant for a staff onto a knight’s weapon.
+
+Thomas’s opponent clearly hadn’t come prepared for a flaming sword. He managed to block the blade several times, but his parries didn’t cancel all the extra damage from the fire.
+
+Unfortunately, Thomas still lost.
+
+Halfway through the match the fire on his sword went out altogether.
+
+That did nothing to quiet the excitement.
+
+After the match, a crowd of knights surrounded Thomas at the exit. They vied to get a look at the sword as it went from hand to hand, asking where it had come from.
+
+The next morning there was already a line outside the smithy.
+
+Someone wanted a flaming sword, someone wanted a frost sword, and someone turned up with a huge battle-axe and asked if it could throw lightning.
+
+Sofia stood in the doorway and looked at the excited knights, then at Chen Yuan.
+
+“Looks like we’ve got work.”
+
+---
+
+One problem showed up in the first batch of enchanted weapons.
+
+They ran out of magical power.
+
+Thomas put a crystal that had lost its shine on the bench.
+
+“Do you know how long this thing lasts?”
+
+“How long?”
+
+“I can’t even get through a match.”
+
+Sofia laughed.
+
+“Have you ever seen a mage walk into the arena and start firing off fireballs without stopping?”
+
+“I can’t exactly stop halfway through a fight to say a spell.”
+
+Chen Yuan picked up the sword and looked at the groove connecting crystal and blade.
+
+“We could add a switch.”
+
+Control runes for releasing magical power were common in staves. Sofia found a few that would suit, and they made a short groove near the hilt to control whether the channel was open or closed.
+
+Now a knight could touch one spot by the guard with a thumb and activate the enchantment only when it was needed.
+
+A crystal the same size could last for several matches.
+
+The knights who’d already ordered enchanted weapons came back for the upgrade. New customers took it for granted that a magic weapon ought to work that way.
+
+Thomas kept his first sword.
+
+He hung it on the wall at home and solemnly told every guest it was the first flaming sword in the whole kingdom.
+
+He didn’t usually bring up that it hadn’t lasted through its first match.
+
+---
+
+As the orders came in, Sofia spent more and more time at the smithy.
+
+Her tools gradually took up the whole workbench, and a cabinet for stardust appeared beside it. Chen Yuan used to eat lunch alone. Now, every day when he went to the bakery across the street, he brought back enough for two.
+
+The knights’ requests grew more complicated.
+
+Someone wanted a sword that could switch between fire and frost. Someone wanted to cast a magic barrier when blocking. Someone else wanted to strengthen a weapon before attacking and let off lightning on impact.
+
+All of those spells already existed in staves.
+
+Putting them all on one sword was harder than it looked.
+
+Spells required different levels of magical power and had different durations. Some took preparation, while others could be released in an instant. When several drew power from the same crystal at once, they could interfere with one another.
+
+Nearly every new spell meant Sofia had to redesign the entire enchantment on the sword.
+
+One evening Chen Yuan was looking at the drawings covered in runes spread out in front of her when a very familiar idea occurred to him.
+
+“Why don’t we design each spell separately?”
+
+He took a sheet of paper and drew a few boxes.
+
+“Say your fire spell goes in here. I don’t need to know how many runes are in it or what stardust you used. I just need to know where to supply power, how much it takes, and how to turn it on and off.”
+
+He pointed to the other boxes.
+
+“Same for frost, same for a barrier. Keep the way they connect the same, and if you design a better fire spell tomorrow, I don’t have to redesign the sword.”
+
+Sofia studied the drawing.
+
+“What if the crystal doesn’t have enough power?”
+
+“Then it needs to report that the spell didn’t start.”
+
+“Some spells have to be prepared in advance.”
+
+“Then we add a preparation state.”
+
+“What if I want to know when the barrier goes away?”
+
+“We can give it an output.”
+
+Sofia looked up.
+
+“Is this how you used to work?”
+
+“More or less. We called it an API.”
+
+He hadn’t said the word in a long time.
+
+Sofia drew the paper toward her and added a few lines beside one of the boxes.
+
+“I think your API is missing something.”
+
+“What?”
+
+“Where does the leftover power go if a spell gets cut off?”
+
+Chen Yuan paused, then moved his chair closer.
+
+“You’re right.”
+
+They stayed at the smithy until the tavern closed that night.
+
+Over the next few weeks Sofia made a series of spell modules with a common interface. Chen Yuan designed the grooves that held them and how they’d connect to the power crystals and control runes.
+
+Once a module had been tested, it could go into all sorts of different weapons. Other staff makers began designing new modules for the same interface.
+
+The range of enchanted weapons grew quickly.
+
+Then new problems came up.
+
+One knight commissioned a longsword with seven spells. He insisted he had to be ready for anything, and Chen Yuan had to arrange seven different trigger points on the hilt.
+
+Three days later he brought it back.
+
+“I want to take five of them off.”
+
+“Why?”
+
+“I can’t remember which is which.”
+
+The knight looked fairly miserable.
+
+“Yesterday somebody charged me. I meant to cast a barrier and turned the lights on instead.”
+
+Sofia laughed so hard she nearly fell out of her chair.
+
+---
+
+One Saturday afternoon Chen Yuan and Sofia closed the shop for the afternoon and went to the arena together.
+
+Chen Yuan brought a notebook, Sofia two cups of juice. They sat in the stands and watched one match after another.
+
+Chen Yuan had spent plenty of time watching the knights train. This time he paid more attention to when they used their spells.
+
+Some knights liked to go on the attack. Some waited patiently for a chance to counter. Others were good in a team and spent most of their power protecting their teammates.
+
+Two knights could put the same spell to quite different uses.
+
+Thomas liked to parry and counterattack. He often changed the angle of his blade as his opponent attacked, turning the other weapon aside and striking quickly.
+
+The whole thing usually took less than a second.
+
+He did it several times that afternoon but only managed to activate the fire on his sword in time once.
+
+Chen Yuan found him after the match.
+
+“Do you want the barrier every time you block?”
+
+“Of course not. If I can stop somebody’s sword, why waste the power?”
+
+“When do you want the fire, then?”
+
+“When I hit them.”
+
+“And if you don’t?”
+
+“Save it for next time.”
+
+Chen Yuan wrote a few lines in his notebook and drew some boxes.
+
+Sofia leaned over to look.
+
+“You’re drawing those things again.”
+
+Back at the smithy, Chen Yuan set an unfinished longsword on the bench.
+
+There were already three parallel grooves in the blade, one for each of three spells.
+
+“What happens if two grooves meet here?”
+
+Sofia picked up a pen.
+
+“Depends what rune you put at the junction.”
+
+“Can we make the power go down just one of them?”
+
+“Of course.”
+
+“Choose which one based on a condition?”
+
+“We can do that too.”
+
+“What if we join them back up here?”
+
+Sofia turned the sword and drew a line at the spot Chen Yuan had pointed to.
+
+They began to rethink the grooves they’d been using just to hold the enchantment material.
+
+Making staves had taught Sofia a number of useful basic runes. Some could detect vibration or direction. Others could delay a release of power. Some could open or block a channel depending on the state of another rune.
+
+The runes had been there all along. Hardly anyone had tried putting them together in such complicated ways.
+
+Chen Yuan began planning the geometry of the grooves in earnest.
+
+If a spell couldn’t start until another was finished, the modules needed a path to pass their status along. If two spells had to start preparing at the same time, the path could branch at a node. If a spell could only go off under several different conditions, paths from different directions had to meet at the appropriate rune.
+
+And if a movement wasn’t completed, the system needed another path to cancel the spells that would follow and reset the relevant runes.
+
+They also had to think about how they apportioned power.
+
+A longsword with several spells couldn’t use everything up after a few attacks and leave a knight without a barrier exactly when they needed it.
+
+Chen Yuan designed a set of runes to manage how power was spent. Knights could set priorities for different spells and keep some power in reserve for anything unexpected.
+
+They began cutting grooves in different widths. The wider grooves carried magical power. The finer ones carried control signals. In places the paths needed to cross without joining. Sofia designed a layered structure of different materials for the crossings.
+
+The blade itself was only so big.
+
+Sometimes moving a few runes could make a complicated network half as long. Sometimes a seemingly simple addition meant rearranging most of the traces on the blade.
+
+Chen Yuan put in another request for equipment.
+
+This time he wanted to simulate the whole rune network before he cut into the blade.
+
+The new equipment arrived quickly. They could draw grooves and runes on it and see how power flowed under different conditions and the moment each node activated.
+
+More and more knights joined in the design work.
+
+They brought match recordings to the smithy and went through different situations with Chen Yuan and Sofia. Some wanted consecutive attacks to build up power. Some wanted the follow-up spell to cancel immediately when an attack missed. Others wanted to raise a barrier to protect their teammates as well as themselves.
+
+Each tactic called for different geometry.
+
+The walls of the smithy gradually filled up with drawings. Lines branched at nodes and joined up again farther off. Some formed closed circuits, while others ran around whole sections of the blade to connect distant runes.
+
+Late one night Sofia came over with two cups of hot tea and found Chen Yuan still changing a drawing.
+
+“Did you used to draw things like that?”
+
+“Yeah.”
+
+“No wonder you like this so much.”
+
+“Is it that obvious?”
+
+“You forgot to eat dinner yesterday.”
+
+“So did you.”
+
+“That’s why I brought enough for two today.”
+
+She produced a paper bag of bread and cheese from behind her back and sat down beside him.
+
+It was raining outside. The fire had gone out, and the only lights still on in the smithy were over the workbench.
+
+Chen Yuan thought of nights he’d spent in the lab during his PhD, when he and a few classmates would argue over an interesting problem at the whiteboard until the early hours.
+
+Later he made more and more money and spent fewer and fewer nights like that.
+
+“I’ve got it.”
+
+Sofia suddenly reached for his pen and crossed out two lines.
+
+“What if we move this node over here?”
+
+Chen Yuan studied the drawing for a while and set down his bread.
+
+“Wait. Let me see.”
+
+---
+
+Thomas’s new sword was finally ready.
+
+Silver traces ran down the blade. They branched at diamond-shaped rune nodes and came together again farther on. A few fine traces curved around other nodes to make neat closed loops.
+
+Thomas turned the sword over and over, looking at it for a long time.
+
+“How many trigger runes do I have to remember this time?”
+
+“One.”
+
+“One?”
+
+“You only have to tell it you’re ready. The rest works the way we discussed.”
+
+The sword couldn’t tell what an opponent meant to do or decide when Thomas should attack. It would cast spells according to the weapon’s motion, any impacts, and the conditions they’d defined in advance.
+
+Thomas still had to watch his opponent, look for an opening, and make up his own mind, the way he always had.
+
+The next afternoon Chen Yuan and Sofia sat in the stands again.
+
+Thomas’s opponent carried a heavy two-handed battle-axe. Early in the match he used its weight and reach to force Thomas to one side of the arena.
+
+When the axe came down again, Thomas raised the sword to meet it.
+
+A few traces on the blade lit up at once. Power ran along two different paths.
+
+At the moment of impact a pale-blue barrier spread out from the blade, canceling the damage the parry couldn’t absorb.
+
+Thomas stepped to one side.
+
+The blue runes went out in sequence. A different set of traces lit up by the guard, the light running quickly up the blade.
+
+He swung his sword.
+
+The moment the system registered a hit, orange-red flames burst out.
+
+The scoreboard above the arena changed.
+
+It had taken less than a second.
+
+Sofia grabbed Chen Yuan’s arm.
+
+“It worked!”
+
+Chen Yuan stood up too.
+
+They cheered with everyone else until Thomas waved proudly to the stands.
+
+That day Thomas finally won the match.
+
+That evening he rushed into the smithy and emptied a little bag of gold onto the bench.
+
+“What’s this?” Chen Yuan asked.
+
+“The prize for today’s match.”
+
+Thomas divided the coins into three piles.
+
+“Mine, yours, and Sofia’s.”
+
+Sofia looked at her pile.
+
+“How come you get the most?”
+
+“I was the one getting hit.”
+
+All three laughed.
+
+---
+
+Some knights, though, didn’t care for rune weapons.
+
+One afternoon Thomas came into the smithy fuming.
+
+“They said I’m not a knight!”
+
+Chen Yuan looked up.
+
+“Who?”
+
+“Those guys from the arena. They said it takes no skill to win with a magic weapon. Told me to get lost and go duel with the mages.”
+
+Edmund looked up from his book.
+
+“We might not want you either.”
+
+Thomas glared at him.
+
+“I nearly got in a fight with them.”
+
+“At the arena?”
+
+“At the tavern.”
+
+Sofia couldn’t help laughing.
+
+The other knights said a traditional tournament ought to test swordsmanship, strength, speed, and split-second judgment. Rune weapons were changing the nature of the contest. A middling swordsman could beat a better one simply by having a well-designed magic weapon.
+
+Thomas thought knowing one’s equipment, choosing suitable spells, and using them well in battle were skills a knight ought to learn too.
+
+They argued for weeks.
+
+In the end the knights split the tournaments into two divisions.
+
+The traditional division banned enchanted weapons with combat effects. The open division allowed magic equipment that met the safety requirements.
+
+Both divisions had plenty of supporters.
+
+Curiously, even the knights most firmly opposed to using magic weapons in the arena seldom objected to taking them on an adventure.
+
+As rune technology developed, enchanted weapons became favorites with explorers.
+
+They went into dark caves, explored ancient ruins, or fought monsters the AR system conjured in the forest. An arena match was over quickly. These outings could last for hours or mean spending a night outside.
+
+Lighting, early warning, reserves of magical power, and the ability to work as a team became as important as being able to attack.
+
+One day a knight came to the smithy with his longsword.
+
+Chen Yuan recognized him. He’d been one of the knights who’d insisted on banning rune weapons from tournaments.
+
+“Can you enchant my sword?”
+
+“Don’t you compete in the traditional division?”
+
+“I do.”
+
+The knight laid the sword on the table.
+
+“We’re going into the woods up north tomorrow. I heard a bunch of trolls turned up there.”
+
+He thought about it a moment.
+
+“Better give it a light spell too. I nearly fell in a hole the last time I went in there.”
+
+Chen Yuan took out his notebook.
+
+---
+
+In the fall, the first shop devoted to rune modules opened in town.
+
+The owner had been a staff maker. He was single-minded about cutting power consumption. After repeated experiments he came up with a more efficient barrier module. Because it used the common interface, it quickly found its way into many existing weapon designs.
+
+Another blacksmith began making weapons with grooves ready for someone else to fill with enchantment material. He could machine all sorts of intricate, delicate grooves into blades from drawings other artisans gave him.
+
+Rune technology made its way into shields, armor, and all sorts of tools for exploring.
+
+Students at the magic academy started studying rune networks. Edmund was particularly interested in their geometry. He wanted a way to prove mathematically that a complicated network would do what it was supposed to under every possible condition.
+
+One day he came to the smithy in his loose white robes, holding a thick stack of parchment covered in equations.
+
+“I think we can start with a fairly simple case.”
+
+Chen Yuan took the parchment and leafed through the first few sheets.
+
+“Didn’t you say you were taking a break from math?”
+
+Edmund stroked his long white beard with the utmost seriousness.
+
+“I’m studying magic now.”
+
+As more artisans took up rune research, they applied together for a small arena dedicated to testing enchanted weapons and a materials lab with more precise instruments.
+
+Buildings began to go up on the empty ground near the smithy.
+
+Chen Yuan asked to expand the smithy as well and took on two apprentices. One of them, a young man, had worked in electronics engineering in the real world. He soon proposed several ways to machine grooves that Chen Yuan had never tried.
+
+Sofia moved her staff shop next door.
+
+They put a small door between the two shops.
+
+Sometimes while Chen Yuan was explaining a rune structure to an apprentice, Sofia poked her head through the doorway and called him over to look at a spell module she’d just finished.
+
+Sometimes while Sofia was with a customer, Chen Yuan came in with two cups of tea and set one of them on her workbench.
+
+They rarely ate dinner alone anymore.
+
+---
+
+That evening Chen Yuan video-called his parents.
+
+His mother asked him about work, as usual.
+
+“Busy lately?”
+
+“Pretty busy.”
+
+Chen Yuan hesitated.
+
+“Mom, I actually changed jobs.”
+
+“You changed companies?”
+
+“No. I don’t work as a programmer anymore.”
+
+His father leaned closer to the camera.
+
+Chen Yuan turned the camera toward the shop behind him. The forge hadn’t quite gone out. A few newly finished longswords hung on the wall. Tools and drawings covered in runes lay scattered across the bench.
+
+“I’m a blacksmith now.”
+
+His parents were quiet for a long moment.
+
+“Working with iron?” his father asked.
+
+“Yeah.”
+
+“Like your grandpa used to?”
+
+“More or less. The tools are a lot better now, though.”
+
+Chen Yuan waited nervously for his father’s reaction.
+
+He remembered his grandfather always sending him inside to study. His parents had scrimped on everything to put him through school and send him all the way to America. More than twenty years of hard study, and here he was picking up the hammer his grandfather had put down.
+
+His father studied the smithy on the screen.
+
+“You made all those swords?”
+
+“Yeah. Some I made with a friend.”
+
+“Well, you’ve got your grandpa beat there. He worked iron all his life and never made swords.”
+
+His father laughed.
+
+His mother kept looking at Chen Yuan’s face.
+
+“Turn it back around. Let me see you.”
+
+Chen Yuan turned the camera back.
+
+“You’ve put on a little weight,” his mother said happily. “And you’ve got some color back.”
+
+“He does look better,” his father agreed. “For a while there, we could see it in your face on those calls, but we didn’t dare ask too many questions.”
+
+Chen Yuan was taken aback.
+
+He’d always thought he’d done a good job of hiding what the last two years had been like.
+
+“Do you like the work?” his father asked.
+
+“I do.”
+
+“Then keep at it. Don’t wear yourself out.”
+
+Sofia passed the bench just then and asked Chen Yuan what he wanted for dinner. When she noticed he was on a call, she bent down and waved to the two people on the screen.
+
+His mother’s eyes lit up.
+
+“Who’s this young woman?”
+
+For the next ten minutes or so, his parents didn’t ask him a thing about work.
+
+---
+
+One evening the two of them finished for the day and walked slowly home along the stone street.
+
+The shops on either side had turned on their lights. Outside Bella’s candy shop, a few children were seeing who could breathe the biggest flame. Their parents stood nearby laughing and talking.
+
+A few young knights who’d just finished training passed Chen Yuan. One wore a longsword with pale green runes at his waist.
+
+Far away Duskstar Tower gave off a soft purple glow in the dark.
+
+“I’ve got someone coming to see me in the morning,” Sofia said.
+
+“What about?”
+
+“He wants his bow enchanted.”
+
+“His bow?”
+
+“Yeah. He wants the magic on the bow to keep affecting the arrow after it’s left the string.”
+
+Chen Yuan thought about that.
+
+“That’s an interesting problem.”
+
+“I knew you’d say that.”
+
+As they crossed the square, Sofia took his hand.
+
+The touch surprised him.
+
+He turned to her, but she was still looking straight ahead, with a small smile at the corner of her mouth.
+
+Chen Yuan squeezed her hand.
+
+They went on talking about the bow.

@@ -1,0 +1,1433 @@
+# Chapter Nine: The Town Blacksmith
+
+It took Chen Yuan three weeks to learn how to make a decent sword.
+
+By then he’d made twenty-seven iron hooks, fourteen small knives, and six axes. There were some other things he couldn’t have named himself. Those went back into the furnace.
+
+The robot blacksmith was an exceptionally patient teacher. It never got tired of seeing Chen Yuan make the same mistake, and it never hurried him on to the next skill as soon as he’d mastered one. Sometimes he spent a whole afternoon hammering a piece of iron, and it just stood by, occasionally reminding him to watch the temperature of the metal.
+
+After he passed the basic skills and safety tests, Chen Yuan began to get customers of his own.
+
+Residents could get standard weapons and tools from the robot, of course. The quality was dependable and there was hardly anything to fault. But there were always people who wanted something different.
+
+One young knight wanted a lion carved into his sword hilt. He brought a picture of his orange cat and asked Chen Yuan to give the lion the same expression. A slight young man insisted on a two-meter greatsword until the robot showed him what might happen when he tried to draw it. He reluctantly agreed to a meter and forty centimeters.
+
+Someone wanted his wife’s name engraved on a shield. Someone else wanted a sword like no other for a son who was coming of age.
+
+Some custom orders were about more than making a weapon look nice.
+
+Chen Yuan’s first repeat customer was a young knight.
+
+Two weeks earlier he’d commissioned a longsword. He held a sword in both hands and often changed the angle of the blade midfight. The standard longsword didn’t feel quite right to him.
+
+Chen Yuan went to the arena to watch him practice a few times and asked the robot blacksmith about weapon balance and body mechanics.
+
+They tried a few designs, let the knight test each one, and eventually made a sword that suited him better.
+
+The knight took his new sword to the weekend tournament.
+
+On Monday morning he came rushing into the smithy.
+
+“I won!”
+
+Chen Yuan looked up.
+
+“Won what?”
+
+“Yesterday’s match! That guy beat me three times before.”
+
+He opened the match record and showed Chen Yuan footage of the final bout.
+
+Two knights traded blows in the middle of the arena. On the last scoring blow the other knight lit up red. The system called the match then and there.
+
+“Right there!” the knight said. “I could never have brought the old sword around in time.”
+
+Chen Yuan played the clip again.
+
+And again.
+
+Before he left, the knight took a few gold coins from the purse at his belt and put them on the workbench.
+
+“These are for you.”
+
+“You don’t have to pay.”
+
+“I know.”
+
+The knight patted the sword at his side.
+
+“There’s another match next week. You have to come.”
+
+After the knight left, Chen Yuan picked up the coins and looked at them for a while.
+
+He found a little wooden box and put the coins in it, apart from the rest.
+
+That afternoon two more knights came to the smithy. They’d both been in the crowd the day before.
+
+Chen Yuan spent more and more time watching the knights practice. Some were stronger on offense, others on defense. Some liked heavy weapons. Others relied on speed and agility. Even two people using the same weapon might need completely different things from it.
+
+He liked figuring this out.
+
+In Silicon Valley, the software he’d developed served hundreds of millions of people every day. He knew how many there were, how long they spent on each page, how much money a tiny change could make the company.
+
+He’d met almost none of them.
+
+Now he knew the orange cat’s name was Pudding. He knew why the young man was so determined to have a greatsword. He knew a sword he’d made had helped a knight win a match.
+
+On Sunday afternoon he closed the shop for half a day and went to the arena.
+
+The young knight won again.
+
+Chen Yuan cheered with everyone else in the stands.
+
+---
+
+One Saturday morning a knight came into the smithy carrying a broken sword.
+
+His name was Thomas. He was about forty, with broad shoulders and a thick brown beard. He laid the two pieces of his sword on the counter and gave Chen Yuan a sheepish look.
+
+“Can you fix it?”
+
+Chen Yuan picked it up.
+
+“What kind of monster did you run into?”
+
+“A tree.”
+
+“What?”
+
+“I wanted to see if I could cut it down with one blow.”
+
+Chen Yuan looked at him, then at the sword.
+
+“How’s the tree?”
+
+“It’s fine.”
+
+The robot blacksmith came over, examined the blade, and advised Thomas to use an axe next time.
+
+Thomas accepted the advice.
+
+While the robot checked the hilt, Chen Yuan noticed a gold badge pinned to Thomas’s chest. It had a pyramid engraved on it and glinted in the sun.
+
+“What’s that?”
+
+“Oh, this.”
+
+Thomas glanced down and smiled.
+
+“I built a pyramid.”
+
+Chen Yuan thought he was joking.
+
+Thomas tapped the badge. A three-dimensional image opened up in front of them.
+
+Desert as far as the eye could see.
+
+The Nile ran slowly in the distance. Thousands of people were at work in the blazing sun. Huge blocks of stone rode on wooden sledges across dampened sand. An unfinished pyramid stood in the middle of the desert, surrounded by work sheds, roads, and heaps of building materials.
+
+Thomas, in a linen cloth wrapped around his waist, was dragging an enormous stone with a dozen or so other workers.
+
+“Ancient Egypt,” he said. “I lived there a little over a year.”
+
+Chen Yuan enlarged the image.
+
+“Those buildings all really exist?”
+
+“Of course.”
+
+“No augmented reality?”
+
+“You don’t need glasses at all in Egypt. In all the time I lived there, I hardly touched mine except to get hold of somebody outside.”
+
+Thomas held out his hands.
+
+“The stone’s real, the sand’s real, and the sun’s real. The sun especially.”
+
+He rolled up a sleeve to show a faint scar on his arm.
+
+“Burned myself when I was a baker.”
+
+“You were a baker too?”
+
+“That was my first job in Egypt. The first bread I made was hard as a rock, though.”
+
+Thomas brought up some more photos.
+
+In the first he stood beside a mud-brick oven, holding a blackened loaf.
+
+In the second he stood among huge clay jars while a brewer explained something to him.
+
+By the third he was a construction worker.
+
+“I did get pretty good at baking bread in the end.”
+
+“Why did you quit, then?”
+
+“Because the brewery next door looked more interesting.”
+
+“Then what?”
+
+“Then I heard they were about to start building a pyramid.”
+
+Thomas spread his hands.
+
+“How many chances do you get to build a pyramid?”
+
+He spent a few months doing hard labor at the site, then went to the temple to learn ancient Egyptian writing and became a scribe.
+
+“You can write ancient Egyptian?”
+
+“Some. Enough to keep accounts, anyway.”
+
+Thomas picked up a piece of charcoal from the counter and drew a few crooked hieroglyphs on a scrap of paper.
+
+“That’s my name.”
+
+Chen Yuan looked at it for a long time and couldn’t make out a thing.
+
+“As a scribe I mostly kept track of the stone and grain that came in every day, and how many people were on each crew. I was pretty good at it. Then they found out I was good at organizing people, so they put me in charge of coordinating a few crews.”
+
+Thomas kept going through the photos.
+
+Chen Yuan saw villages, fields, pastures, and busy ports along the Nile. There were temples and schools in the city, workshops and taverns. Market vendors in simple linen clothes sold pottery, jewelry, fruit, and spices under awnings.
+
+By the river a few young people were trying to build a reed boat that could cross the Nile. In a temple courtyard, a former linguistics professor was teaching a dozen or so children how to recognize hieroglyphs.
+
+Some residents were trying to recreate ancient Egyptian perfume. Some were trying to make glass. One spent half a year investigating recipes for pigments for murals and eventually opened a painting workshop.
+
+A few residents took historical reconstruction so seriously that they deliberately limited themselves to ancient tools. They’d spend months trying to make something with materials and techniques the ancient Egyptians had had, when a modern factory could turn one out in seconds.
+
+Of course, not everyone took historical accuracy quite as seriously.
+
+Thomas knew a guy who made fake mummies.
+
+He made them from linen, straw, and artificial bones, put them in elaborately decorated coffins, and gave them to residents who wanted a mummy for the house. Sometimes he took orders from visitors, too.
+
+He even had a range of models.
+
+A garden-variety noble, a temple priest, a member of the royal family, and, most splendid of all, a pharaoh.
+
+“Business was unbelievable,” Thomas said. “Eventually people were asking him to make their own mummies.”
+
+“Their own?”
+
+“Yeah. While they were still alive. In their own likeness.”
+
+“Why?”
+
+“How should I know? He made one of himself too. It’s right outside the shop.”
+
+Thomas found a picture of the place.
+
+A brightly painted sarcophagus stood by the door next to a wooden sign.
+
+It read:
+
+**NO MUMMIES IN THIS SHOP WERE SUBJECTED TO DEATH DURING MANUFACTURE.**
+
+Chen Yuan laughed out loud.
+
+“What did you do before this?”
+
+“Assembled cars. Nineteen years.”
+
+“What happened?”
+
+“The robots came.”
+
+Thomas said it calmly.
+
+“They did a pretty good job, actually. Built better cars than we did.”
+
+He looked down at his hands.
+
+“I did the same thing every day on the line. Nineteen years. I could have picked out the next tool with my eyes shut.
+
+“It wasn’t like that in Egypt. One day we’d be trying to get a stone across the river, and the next we’d have to get it a dozen meters up in the air. There was a new problem every day.”
+
+The pyramid wasn’t a replica of any existing one.
+
+The people building it had to design the project themselves, solve problems as they came up, and finish it with limited resources.
+
+Robots did some quarrying and hauling and some of the dangerous work. They also helped keep people safe. The residents on the project made their own decisions about the building plan, the crews, and many of the technical details.
+
+They’d spent two whole weeks arguing about the ramp design at the start.
+
+Some people wanted one long, straight ramp. Others wanted it to wind up around the outside of the pyramid. Another group proposed a transport passage inside the structure.
+
+The architects, historians, and engineers argued furiously.
+
+Thomas knew nothing about any of it at first.
+
+But he’d spent nineteen years at a car factory. He knew a great deal about production processes and how to get crews and equipment working together.
+
+Once the crews got out of sync and so much stone backed up that it blocked the road to the site. Thomas spent an afternoon working out a new delivery order and discussing changes with the people who maintained the road. Work went much more smoothly the next day.
+
+Eventually they put him in charge of coordinating several crews.
+
+It took three hundred and twenty-seven days to finish the pyramid.
+
+Thomas played one last clip.
+
+Thousands of people had gathered in front of the pyramid in the setting sun. Some were cheering, some hugging. Some sat on the ground crying.
+
+When the last stone went in at the top, a deafening cheer went up across the site.
+
+Thomas was there too.
+
+He stood looking up, his face covered in sweat and sand, grinning like a child.
+
+“That’s the greatest thing I’ve ever done,” he said.
+
+Chen Yuan glanced at the badge.
+
+The public record detailed how long Thomas had been on the project, what his responsibilities had been, and how the other builders had verified his work.
+
+No amount of gold could buy that badge. It was only for people who had done the work.
+
+“Could you stay there as long as you wanted?”
+
+“Of course. We know people who’ve been there since the day the Egyptian World opened. They don’t plan on leaving.”
+
+“Then why did you leave?”
+
+Thomas patted his armor.
+
+“Because I wanted to be a knight too.”
+
+He thought for a moment.
+
+“And my wife had had enough of the desert.”
+
+---
+
+Thomas became a regular at the smithy.
+
+He always found something that needed fixing or improving. Sometimes it was a longsword, sometimes a suit of armor. Once he even brought in a horse and asked whether Chen Yuan could make it a grander set of armor.
+
+Chen Yuan got to know Thomas’s family, too.
+
+One Sunday evening Thomas invited him over for dinner.
+
+They lived on the east side of town in a two-story stone house with a red roof. There were fruit trees in the yard and two old-fashioned copper lamps by the door.
+
+Inside, the house looked unmistakably Egyptian.
+
+Woven hangings with lotuses and suns covered the walls. A black statue of a cat god stood on the windowsill. The pottery on the table had ancient Egyptian patterns.
+
+Chen Yuan even spotted a little mummy by the stairs.
+
+“That’s a fake,” Thomas explained.
+
+“I figured.”
+
+Thomas’s wife, Martha, was a tailor.
+
+She’d learned to make linen clothes in the Egyptian World. Here she’d started working with medieval woolens and embroidery.
+
+Lately she’d been working traditional Egyptian patterns into knights’ dress clothes, and several people had asked her to design clothes for them.
+
+The town also had a bakery that made Egyptian bread, a shop that sold Eastern-style pottery, and a garden designed by a few residents from the Mathematics World.
+
+None of those things had been in the original plans for the Medieval World.
+
+Thomas and Martha’s nine-year-old daughter, Lucy, went to the town’s magic academy.
+
+Before dinner she was eager to show Chen Yuan the spell she’d just learned.
+
+She raised a short staff and very carefully drew a circle in the air.
+
+A blue butterfly flew from the tip.
+
+It circled Chen Yuan and landed on the end of his nose.
+
+Lucy giggled.
+
+“Pretty good, huh?”
+
+“Very good.”
+
+“I can make fire, too!”
+
+“Finish your math homework first,” Martha called from the kitchen.
+
+Lucy lowered her staff at once.
+
+Chen Yuan was curious.
+
+“They teach math at the magic academy?”
+
+“Of course,” Thomas said. “She’s learning how to draw spell circles.”
+
+Lucy ran to her room and came back with a thick workbook.
+
+Chen Yuan leafed through it. Along with strange runes of every kind, there were plenty of geometric figures.
+
+She had to calculate the circumference of a circle, work out the angles between runes, and put simple shapes together into elaborate spell circles. A few problems even reminded him of the math olympiad problems he’d done as a child.
+
+“She learned some of this in Egypt,” Martha said as she brought the food over. “Their teacher took them out to survey the land and work out how high the buildings were. Here the school picked up where they left off.”
+
+Lucy’s learning records moved with her, so her education continued without a break.
+
+Each world had its own setting for learning. The schools could see what she’d already learned, what she was good at, and what she was interested in, and plan her next lessons accordingly.
+
+In Egypt, Lucy had learned geometry by surveying land.
+
+Here she learned it by drawing spell circles.
+
+“A few friends of ours have moved to the Ocean World,” Martha said. “They say there’s an undersea observatory going up. We might go have a look next year.”
+
+“I’m going to learn to dive!” Lucy cried.
+
+“So is your dad.”
+
+“Dad can’t even swim!”
+
+“That’s why I’ve got to learn,” Thomas said.
+
+The family laughed.
+
+Chen Yuan sat at the table and listened to them talk about life in the Ocean World.
+
+He’d moved plenty of times himself.
+
+From the village to the county seat, from the county seat to the city, from China to America, from university to Silicon Valley.
+
+Each move had had a clear purpose.
+
+A better school, a better job, more money.
+
+He’d never decided to spend a few years by the sea just because he wanted to see what the seafloor looked like.
+
+After dinner Lucy kept asking him to make her a little dagger.
+
+Martha insisted it couldn’t have an edge.
+
+Lucy reluctantly agreed.
+
+She did insist on having a blue butterfly engraved on it, though.
+
+---
+
+There was a well-respected mage in town who wore white robes.
+
+His name was Edmund.
+
+He had long, silver-white hair and a thick beard that reached his chest. He wore loose white robes and carried a wooden staff taller than Chen Yuan.
+
+He walked without haste, stopping now and then to study the sky as though the shifting clouds might warn him of some coming disaster.
+
+The first time Chen Yuan saw him, he thought of Gandalf immediately.
+
+Edmund liked the fire in the smithy.
+
+He often brought a book and sat there all afternoon. Chen Yuan would ask him questions about the world now and then. Edmund was always glad to answer.
+
+One day Chen Yuan noticed a silver badge pinned to his robe.
+
+It bore a single number.
+
+Six.
+
+“What’s that?”
+
+“A badge from the Mathematics World.”
+
+“Sixth place?”
+
+“Sixth person to open the third door.”
+
+“What’s the Mathematics World like?”
+
+Edmund thought for a moment.
+
+“Put a medieval monastery, a magic academy, and a math department together, and you’d get something like it.”
+
+He played a clip.
+
+A lake ringed by mountains appeared in front of Chen Yuan.
+
+On the shore stood a vast complex of white buildings, with spires, arches, galleries, and courtyards opening onto one another. A huge bell tower stood at the highest point. Separate stone houses dotted the hillside.
+
+People in robes were walking in the courtyards.
+
+Some sat reading by a fountain. Others stood between the stone columns of a gallery, arguing hotly. Still others drew shifting geometric figures in the air.
+
+Inside a tall tower, countless glowing mathematical symbols hung in the air in intricate three-dimensional arrangements. At the motion of a finger, the arrangements slowly rotated, opened out, and came together again.
+
+Far out over the lake floated a huge, transparent polyhedron.
+
+“What’s that?”
+
+“Something a geometer made recently. I haven’t quite made sense of it myself.”
+
+The Mathematics World was nothing like the endless classroom Chen Yuan had imagined.
+
+There were libraries, lecture halls, observatories, and quiet rooms for anyone who wanted to be alone. There were kitchens and taverns too, gardens, orchards, and places where they made wine.
+
+The residents wore robes of every kind. Some dressed as ancient Greek philosophers. Others preferred the clothes of medieval monks. Plenty looked like mages straight out of a fantasy novel.
+
+With the augmented reality system they could put abstract mathematical structures into physical space.
+
+Geometric figures could float in the air. Functions could become surfaces that went on and on. Complicated transformations could happen before your eyes like magic.
+
+Some residents had even begun working out how to turn mathematical structures into a kind of performance art.
+
+But not everyone who lived there liked math.
+
+“We’ve got a wonderful cook,” Edmund said. “He hasn’t got the faintest interest in math.”
+
+“Why’d he go to the Mathematics World, then?”
+
+“He said it was pretty there and he liked the monastery kitchen.”
+
+Edmund showed him another picture.
+
+It was a wine cellar under the monastery. Enormous barrels stood in rows along a stone wall. A plump man was pouring wine for several people in robes.
+
+“My favorite place. They grow their own grapes and make their own wine.”
+
+“You drink while you do math?”
+
+“Sometimes the ideas don’t come until after a drink.”
+
+“Does it help?”
+
+“In the morning it usually turns out it didn’t.”
+
+Chen Yuan laughed.
+
+The Mathematics World had many small communities.
+
+Some people studied number theory. Some loved geometry. Some liked teaching math. Others cataloged and preserved people’s findings.
+
+A former university professor ran a bakery there. He got up early to bake bread and spent his afternoons at the library discussing mathematics.
+
+A young mathematician spent months learning to grow grapes. He said he needed some time away from the blackboard.
+
+Even the world itself had changed a great deal since it opened.
+
+At first there had only been a monastery and a few buildings for residents beside the lake. Residents had later proposed the vineyards, the cellar, the gardens, and many of the towers.
+
+A few musicians were trying to turn mathematical structures into music and planning to build a concert hall by the lake.
+
+Others wanted an academy devoted to geometric art.
+
+“Before I left they were still talking about putting up a theater,” Edmund said.
+
+“A math theater?”
+
+“I don’t know. Apparently the first show is about infinity.”
+
+“Sounds long.”
+
+Edmund burst out laughing.
+
+Deep in the complex stood an old, solemn palace.
+
+Inside was one closed door after another.
+
+Each door had different mathematical symbols carved on it. The farther into the palace a door was, the harder the problem behind it.
+
+The only thing that would open a door was a correct proof.
+
+Challengers could work alone or in teams. They could ask other residents for help, look things up in the library, or ask the AI to explain math they hadn’t learned yet.
+
+The AI wouldn’t give them the proof the door required.
+
+Whenever a door opened, bells rang throughout the complex.
+
+The cooks making dinner in the kitchen could hear them, as could the gardeners pruning their plants and the winemakers checking their barrels in the cellar.
+
+Over time it had become a tradition to hold a feast in the hall that evening.
+
+Whoever opened the door presented the discovery to the other residents.
+
+Most people, of course, couldn’t follow it.
+
+They raised their glasses all the same.
+
+It had taken Edmund four months to become the sixth person to open the third door.
+
+“We drank two whole barrels of wine that night,” he said.
+
+Chen Yuan looked at the silver badge and brought up the problem for the third door in his glasses.
+
+He’d expected an elaborate brainteaser. A few lines in, he realized that even with a PhD in computer science, he didn’t recognize some of the notation.
+
+“Were you a math professor?”
+
+“Almost.”
+
+“Which university were you at before you retired?”
+
+Edmund looked up.
+
+“Retired?”
+
+“Yes.”
+
+“How old do you think I am?”
+
+Chen Yuan studied his white hair and beard.
+
+“Seventy?”
+
+Edmund laughed.
+
+“Take your glasses off.”
+
+Chen Yuan took them off.
+
+Sitting in front of him was a young man with short brown hair, a clean-shaven face, and fair skin. He looked like he could still be in college.
+
+He looked younger than Chen Yuan.
+
+Chen Yuan stared at him for several seconds.
+
+He put his glasses back on.
+
+The white-haired mage was back.
+
+“Well?” Edmund stroked his beard proudly. “It took me a whole afternoon to settle on the look.”
+
+“How old are you really?”
+
+“Twenty-eight.”
+
+Chen Yuan couldn’t think what to say.
+
+“I’ve wanted to be Gandalf since I was a kid.”
+
+---
+
+That afternoon Chen Yuan heard Edmund talk about his past for the first time.
+
+Edmund had been a genuine mathematical prodigy.
+
+While other children were learning fractions and decimals, he was already reading calculus textbooks. At sixteen he went to one of the most prestigious universities in the world. Four years later he graduated at the top of his class in math.
+
+His doctoral adviser was one of the leading mathematicians of his day.
+
+Those were the happiest days of Edmund’s life.
+
+Every day he talked about the hardest mathematics human minds could follow with some of the smartest people alive. They often stood at the blackboard for hours arguing over a tiny corollary. Sometimes a seemingly unimportant discovery kept the whole group excited for days.
+
+His adviser once told him that mathematics was a building humanity had been putting up for thousands of years.
+
+Each generation added some bricks and stones to what the last one had left them. Some people built a whole floor. Some only filled a tiny crack. All that work over all those generations had let people stand a little higher and look out on things no one had seen before.
+
+Edmund hoped to be one of them.
+
+He’d even imagined his name appearing in textbooks someday, attached to a theorem.
+
+The year Edmund was due to finish his dissertation, Deepence released a new scientific research model.
+
+To show what the model could do, the researchers chose one of the most famous problems in mathematics.
+
+The Riemann hypothesis.
+
+It had baffled people for more than a century, ever since it was proposed in 1859. Countless brilliant mathematicians had devoted their working lives to it. The work around it had given rise to whole new areas of mathematics.
+
+Edmund’s adviser had made a career of it, too.
+
+The old man had worked on the Riemann hypothesis for more than twenty years. He’d published many papers on it, advised a dozen or so doctoral students, and was widely considered one of the field’s leading experts.
+
+Even so, he’d admitted that he probably wouldn’t see it proved in his lifetime.
+
+Deepence gave the problem to the AI.
+
+Six weeks later the AI turned in a complete proof.
+
+The whole math department was abuzz the day they heard. Edmund and a few classmates downloaded the paper and eagerly began to talk about techniques none of them had seen before.
+
+They made plans to go out to a bar and celebrate that evening.
+
+When Edmund ran into his adviser’s office with the paper, the old man was already at his computer.
+
+A cup of coffee had gone cold beside his glasses. Several notebooks lay open on his desk. Edmund knew one of them well. His adviser had spent years recording ideas for proofs in it. Page after page was thick with notes and crossings-out.
+
+“Professor, have you seen it?”
+
+The old man nodded.
+
+“Do you see a problem with the proof?”
+
+“So far, no.”
+
+“It’s incredible! Have you read section seven? I can’t believe they did it that way!”
+
+“I read it.”
+
+Edmund pulled up a chair, eager to go through it with him. He soon realized the old man didn’t seem to have much to say.
+
+“Aren’t you happy?”
+
+His adviser took off his glasses and rubbed his eyes.
+
+“Of course I am. It’s an important day in the history of mathematics.”
+
+He looked down at the notebook and closed it slowly.
+
+“Twenty-three years, Edmund.
+
+“I’ve worked on this problem for twenty-three years.”
+
+Edmund didn’t know what to say.
+
+The old man put his glasses back on and returned to the first page of the paper.
+
+“Six weeks.”
+
+Edmund went to the bar with his classmates that night all the same.
+
+They drank a great deal and talked excitedly about the new era that was coming to mathematics.
+
+Peaks that had once been out of reach could finally be climbed, they thought. They were young enough to be part of whatever came next.
+
+Over the next few months, review teams around the world finished checking the proof.
+
+Nobody found an error that would invalidate it.
+
+The Riemann hypothesis was finally a theorem.
+
+Then things started going in a direction Edmund and his classmates hadn’t expected.
+
+Problems that had baffled people for decades or even a century began to fall one after another. The AI went beyond answering questions people put to it. It posed conjectures of its own, built new mathematical structures, and found links between branches of mathematics that no one had noticed.
+
+One day Edmund gave the latest model an open problem from his dissertation.
+
+He only wanted to see if it might suggest an approach he hadn’t tried.
+
+It came back with a complete proof in less than ten minutes.
+
+Edmund spent two whole days checking it.
+
+He found no errors.
+
+What discouraged him even more was that the model’s approach was cleaner than anything he’d tried in the past few months.
+
+He sat at his computer and thought of the closed notebook in his adviser’s office.
+
+He was finally beginning to understand.
+
+Mathematics went on advancing faster than it ever had. New theorems, proofs, and whole theories appeared all the time. AI could produce more new mathematics in a month than people once had in decades.
+
+Universities started cutting funding for mathematical research.
+
+One research institute after another canceled its hiring plans. AI took over more and more of the research. The few people kept on were mainly there to understand and verify what the AI produced.
+
+Edmund applied for more than a dozen postdocs.
+
+He didn’t get one.
+
+One project was canceled before the search even closed.
+
+Some of his classmates went into other fields. Some moved back in with their parents. Others stayed at the university and worked on what little funding was left.
+
+Edmund didn’t open a math book for nearly a year.
+
+“You know, Chen, I used to wake up every morning thinking about the problem I hadn’t solved the day before.”
+
+Edmund looked into the fire.
+
+“Sometimes I’d think of a proof in the shower and run out naked to find a pen and paper. I fell once doing that.”
+
+Chen Yuan laughed.
+
+“I really loved math then.”
+
+Edmund turned the cup in his hands.
+
+“Later, whenever I came across an interesting problem, I couldn’t help thinking: how long would it take the AI?
+
+“A minute? Ten seconds?
+
+“It might take me six months to find an answer. It might already know before I finished asking the question.
+
+“I don’t know quite why, but after a while I didn’t even want to do the thing I loved most.”
+
+Chen Yuan said nothing.
+
+“Then I went to the Mathematics World.”
+
+There Edmund met plenty of people who’d had much the same experience.
+
+Unemployed researchers, retired professors, young students forced out of academic careers, ordinary people who had other jobs and had come simply because they loved math.
+
+They gathered around the blackboard again.
+
+At first Edmund had no plans to try any of the palace challenges. He went for walks by the lake every day, read a few pages at the library now and then, and drank with his new friends in the evenings.
+
+Then a friend invited him to come look at the problem on the second door.
+
+He took one look and was intrigued.
+
+That night he stayed at the library until the early hours.
+
+His old habits came back, one by one.
+
+Tossing and turning over a problem he couldn’t figure out. Thinking of a different approach over dinner. Moping for days over a corollary that turned out to be wrong, or lying awake all night after some small breakthrough.
+
+Sometimes he stood at the blackboard all afternoon. At dinnertime the cook who knew nothing about math would come and chase him out of the library.
+
+The day the third door opened, the bells rang through the palace.
+
+The cook roasted an enormous chicken for him, and a few friends brought two barrels of wine up from the cellar.
+
+Late into the night, people were still discussing his proof at the blackboard in the hall.
+
+“I asked the system afterward,” Edmund said, “how long it would take to solve the problem behind the third door.”
+
+“What did it say?”
+
+“Less than a minute.”
+
+Chen Yuan looked at him.
+
+“That doesn’t bother you?”
+
+Edmund shook his head.
+
+“They were the happiest four months I’d had since finishing my PhD.”
+
+He smiled.
+
+“The AI needed a minute. It didn’t live those four months.”
+
+Chen Yuan looked at the silver badge again.
+
+“So you didn’t go on to the fourth door?”
+
+“No.”
+
+“Why not?”
+
+Edmund got up and took his staff.
+
+Several bright stars rose from its tip, turned slowly over the fire, and formed a little constellation.
+
+He looked up at it, pleased with himself.
+
+“I’m a mage now, that’s why.”
+
+---
+
+There was an enchantment shop on the other side of town.
+
+Unlike the smithy, it always smelled faintly of wood. Staves of all sorts hung on the walls. In the display case were crystals, ores, tablets with runes carved into them, and glass bottles of stardust.
+
+The shop belonged to a young woman named Sofia.
+
+Chen Yuan first met her when she came in to order a few custom metal fittings to hold a crystal on the end of a staff.
+
+Her drawings were extraordinarily precise. She’d marked the tolerances for every part.
+
+Chen Yuan studied them for a while.
+
+“Were you an engineer before?”
+
+“No. I studied under a third-class examiner from the Bern Patent Office.”
+
+“A patent examiner?”
+
+“Over a hundred years ago. His name was Einstein.”
+
+Chen Yuan took a moment to catch on, then laughed.
+
+“Theoretical physics?”
+
+“PhD. Quantum gravity.”
+
+Sofia pointed to the staff in the drawing.
+
+“I used to work on unifying the fundamental laws of the universe. These days I mostly make a stick glow.”
+
+“And you?” she asked.
+
+“Computer science PhD.”
+
+Sofia looked around the smithy and then at the roaring furnace.
+
+“Your computer could use better cooling.”
+
+Chen Yuan burst out laughing.
+
+Sofia had been curious about the universe since she was a child.
+
+Why did time only go in one direction? What was it actually like inside a black hole? Was space continuous or built from something more fundamental?
+
+She’d thought there was nothing more romantic in the world than giving her life to those questions.
+
+Her dissertation was on unifying general relativity and quantum mechanics.
+
+Not long after AI proved the Riemann hypothesis, theoretical physics had an upheaval of its own.
+
+New scientific models began systematically exploring mathematical structures, building physical theories, deriving their consequences under different conditions, and looking for evidence in the experimental data people had collected.
+
+Theoretical work that had taken a team years could now be done in hours.
+
+AI even began developing entirely new mathematical tools to describe physical phenomena people still didn’t fully understand.
+
+“The trouble used to be that we couldn’t find good enough theories,” Sofia said. “Then all of a sudden we had too many, and we couldn’t test them fast enough.”
+
+Experimental physics still had to deal with the limits of the physical world. People needed bigger particle accelerators, more sensitive detectors, and more precise space telescopes.
+
+Theoretical physics just didn’t need so many theoretical physicists anymore.
+
+Eventually Sofia’s group was disbanded.
+
+“The funny thing is, as a kid I always wanted to live through the greatest age of physics. Like the people at the beginning of the twentieth century. To see old theories overturned and new ones born.”
+
+“And you got your wish?”
+
+“I did. They just didn’t need me for it.”
+
+She shrugged and took a small bottle of stardust out of her pocket.
+
+“So I decided to study a different universe.”
+
+“This one?”
+
+“Yes. There are still quite a few laws here I haven’t figured out.”
+
+Chen Yuan learned later that enchantment was much more complicated than he’d imagined.
+
+Magic in this world followed a strict set of rules.
+
+Different materials conducted magical power differently. Crystals could store it. Stardust could change its properties, and runes determined how it was released.
+
+A simple light spell needed only a few runes. If the light was to adjust its brightness as its surroundings changed, it needed a more complicated combination.
+
+If it had to recognize different people, change color, or go out under certain conditions, the whole structure became more complicated still.
+
+Augmented reality produced most of the effects, but the objects that carried the magic were real. A staff’s material, shape, internal structure, and arrangement of runes all had to follow the rules of the world.
+
+Sofia was hooked on those rules.
+
+Her workshop was full of notebooks and experimental records. She’d made data tables for different materials and studied how runes interacted. She even tried to describe with equations how magical power moved through different media.
+
+Once when Chen Yuan took her some parts, he found her at a blackboard covered in equations.
+
+“You need all this to make a staff?”
+
+“Other people don’t.”
+
+“Then why do you do it?”
+
+“Because I want to know why it does what it does.”
+
+Sofia picked up a crystal.
+
+“The same amount of stardust gives you completely different results in different rune structures. I keep wondering whether there’s some more basic law behind all of it.”
+
+“But didn’t the AI design all these laws?”
+
+“So what?”
+
+Sofia turned around.
+
+“If we found out one day the laws of physics in the real universe were designed by some more advanced civilization, would we stop doing physics?”
+
+Chen Yuan had no answer to that.
+
+Sofia laughed.
+
+“All right, Mr. Blacksmith. Let’s see those parts.”
+
+---
+
+Sofia gradually became a regular at the smithy.
+
+She needed all kinds of metal fittings. Some held crystals in place, some joined different materials, and some were for experiments she wasn’t sure would work.
+
+Chen Yuan made her three versions of a crystal mount.
+
+In return Sofia gave him a magic lamp.
+
+It was an old-fashioned copper lamp with a pale yellow crystal set in the middle. When Chen Yuan came near it, a soft light appeared around the crystal.
+
+He hung it in the doorway of the smithy.
+
+Sometimes Sofia brought her notebooks and spent the whole afternoon at the shop. Edmund came by too and sat nearby, working on spells of his own.
+
+The three often argued about strange questions.
+
+Once they spent almost an hour on whether silver or copper was better at conducting magical power.
+
+Edmund proposed a mathematical model. Sofia thought it overlooked how the materials interacted. Chen Yuan suggested changing the design of the metal parts.
+
+At last the robot blacksmith quietly took two pieces of metal from the storeroom.
+
+“We could try both,” it said.
+
+That ended the argument.
+
+Sometimes Sofia dropped by without an order.
+
+She lived alone in a little room above the enchantment shop, with only one wooden door between the workshop and her bedroom. As she put it, if she didn’t get out for a walk, she could easily spend all day at the blackboard.
+
+The smithy was warm, and there was tea.
+
+Sofia had never thought much of the way Chen Yuan made it, though.
+
+“You’re supposed to boil the water first.”
+
+“It did boil.”
+
+“Are you sure? Don’t you have a PhD in computer science?”
+
+“We don’t study that.”
+
+“Too bad. A man with a doctorate and he can’t even manage a kettle.”
+
+The next day Sofia brought a tin of tea.
+
+From then on, whenever she walked into the shop, Chen Yuan took out two cups without thinking.
+
+As he got more custom orders, Chen Yuan began to want a place where he could work on designs with customers.
+
+The original smithy had just a workroom and a little storeroom. He asked the system about adding another room alongside.
+
+The system generated several designs to fit what he needed, assessed the effect on nearby roads and buildings, and asked the neighbors what they thought.
+
+The leatherworker next door asked him not to block the shop window.
+
+Chen Yuan changed the design, replacing the roof that had faced the street with a different arrangement.
+
+A few days later construction robots appeared beside the smithy.
+
+Soon there was a new workroom.
+
+It had a wide wooden table, a few chairs, and augmented reality equipment that could show designs in three dimensions. Customers could sit with Chen Yuan and change the shape, dimensions, or decoration of a weapon.
+
+Before long Edmund had claimed the end of the table nearest the fireplace.
+
+Sofia put a wooden box full of notes and experimental materials under the table. Thomas brought in a bigger chair from somewhere because the old ones weren’t comfortable for him.
+
+Sometimes Martha brought her sewing and Lucy leaned over the table to do her homework.
+
+Edmund occasionally taught her math.
+
+He couldn’t help making simple geometry problems so complicated that Sofia eventually had to stop him.
+
+It wasn’t long before Chen Yuan put in a separate little table just for his customers.
+
+Other parts of town were changing, too.
+
+Martha had added a showroom to her tailor shop. More and more people were getting interested in riding, so the stables built a new training ground. The tavern owner had dug out a cellar and was trying to brew different kinds of beer.
+
+Some residents proposed building public baths. Others wanted a square in the middle of town where children could practice magic.
+
+Thomas and a few knights were planning a larger tournament.
+
+Martha was going to design a range of clothes for it. The tavern owner wanted to brew a new beer for the occasion.
+
+A few residents from the Mathematics World proposed a magic show during the tournament. They wanted to use intricate geometry to make a palace of light that would keep changing shape over the town.
+
+Edmund volunteered to join them.
+
+Others proposed team matches between orders of knights and new rules for different kinds of weapons.
+
+Chen Yuan soon had several new orders.
+
+One day Martha showed them a design for a new building.
+
+Residents from the Egyptian World wanted to build a temple in an ancient Egyptian style outside the town walls. It would display works they’d brought from Egypt and serve as a place for weddings and feasts.
+
+“Isn’t this the Medieval World?” Chen Yuan asked.
+
+“I asked that too,” Martha said. “The system said it was fine, as long as the people living nearby agreed.”
+
+“What’s this place going to turn into, then?”
+
+“Who knows.”
+
+Thomas was trying on a new cloak Martha had designed for him.
+
+It was a typical medieval cut, but the border was embroidered with golden Egyptian lotuses.
+
+“I think this looks pretty good.”
+
+---
+
+One evening Chen Yuan got a call from Silicon Valley.
+
+It was a former coworker.
+
+They hadn’t spoken in six months.
+
+He’d finally found a job at a small company maintaining systems that hadn’t been fully automated yet. He made a third of what he used to, but in that market he was doing pretty well.
+
+Chen Yuan congratulated him.
+
+They talked about the people they used to work with.
+
+Some had moved back home, some had sold their houses, some were trying to start companies. A few still hadn’t found work.
+
+“What about you?” the man asked. “Still looking for a job?”
+
+Chen Yuan glanced at the orders piled up on his table.
+
+“I’ve been a little busy lately.”
+
+“Something came up?”
+
+“Something like that.”
+
+“Still software?”
+
+“No. I’m a blacksmith now.”
+
+There was silence on the other end for a few seconds.
+
+“A blacksmith?”
+
+“Yeah.”
+
+“You mean … a real blacksmith?”
+
+Chen Yuan turned the phone toward the anvil and the forge, then showed him a few unfinished longswords on the wall.
+
+“A real one.”
+
+His old coworker stared at the screen for a while.
+
+“That’s pretty cool.”
+
+“It’s not bad.”
+
+“So what’s next?”
+
+“I haven’t thought that far ahead.”
+
+When the call ended, Chen Yuan opened his computer and found the job site he used to check every day.
+
+It still had his old search saved.
+
+Senior software engineer, distributed systems, AI infrastructure.
+
+He took one look and closed the page.
+
+On the table were designs for two swords, an unfinished suit of armor, and orders for several new parts Sofia had brought in that morning.
+
+He’d also promised Lucy a little dagger with a blue butterfly engraved on it.
+
+It was nearly done.
+
+That evening his mother video-called again.
+
+“Busy at work lately?”
+
+“Pretty busy.”
+
+“What’s all that soot on your face?”
+
+Chen Yuan touched his cheek.
+
+“I made a few things today.”
+
+“Have you eaten?”
+
+“I’m having dinner with some friends in a bit.”
+
+His mother sounded pleased.
+
+“I’m glad you’ve got friends there. You’re all alone so far away. See people when you can. Don’t stay home by yourself all the time.”
+
+“I know, Mom.”
+
+She told him what had been going on in the village. Whose child had gotten married, who’d fixed up their house, how his father had planted a few fruit trees in the yard.
+
+Chen Yuan listened while he straightened up his workbench.
+
+Before she hung up, she reminded him to eat soon.
+
+This time, once his mother hung up, he wouldn’t have to sit alone in an empty room staring at nothing.
+
+Thomas was already outside calling for him.
+
+---
+
+It happened to be an open day in town.
+
+The streets had been busier than usual since morning.
+
+A few visitors stood outside the smithy taking pictures, and some asked if they could try forging something themselves. Two children at the window watched the robot blacksmith hammer a piece of red-hot steel, their eyes fixed on it.
+
+Sometimes Chen Yuan was glad to tell them about his work.
+
+That afternoon, though, he had several things to finish. He put up a sign on the door that said he was closed to visitors for the afternoon.
+
+Toward evening a visitor pointed to a shield on the wall and asked how much gold it cost.
+
+“Someone ordered that,” Chen Yuan said.
+
+“I could pay more.”
+
+“Sorry. It already belongs to someone.”
+
+The visitor left looking disappointed.
+
+Chen Yuan took the shield off the wall and went back to finishing the decoration.
+
+After sunset Thomas, Edmund, and Sofia arrived one after another.
+
+Thomas brought a barrel of beer, Sofia got fresh bread from the bakery, and a robot delivered the dinner they’d ordered to the workroom.
+
+Edmund was trying to make a few tiny stars orbit the drinking glasses.
+
+Thomas looked at them all, then started counting on his fingers.
+
+“PhD in computer science, PhD in math, PhD in theoretical physics.”
+
+“What is it?” Chen Yuan asked.
+
+“How many years did the three of you spend in school, all told?”
+
+“Don’t add it up,” Sofia said.
+
+“So now one of you bangs on iron, one sells staves, and one does tricks all day?”
+
+“I’m a mage,” Edmund corrected him gravely.
+
+Thomas raised his glass.
+
+“I finished high school. Now I’m a knight.”
+
+They all laughed.
+
+Just then a woman in a pointed hat came in with two containers of food.
+
+“Make some room.”
+
+Edmund moved over.
+
+“Oak and Barley full again?”
+
+“Not an empty seat! I waited in line for twenty minutes and had to get it to go.”
+
+The woman took off her hat and set the containers on the table.
+
+Chen Yuan recognized her.
+
+She was the witch who’d brought the cook his purple mushrooms.
+
+Her name was Bella. She had a garden outside the walls where she grew magical plants.
+
+That was the evening Chen Yuan learned she’d once worked for a well-known pharmaceutical company, mostly developing drugs.
+
+After she lost her job, she’d tried growing all kinds of things in her backyard. Once she came to the Medieval World she soon expanded her garden and began experimenting with ways to combine real plants and magical effects.
+
+She supplied the tavern with special ingredients and ran a magic candy shop in town.
+
+“The street was packed today,” Bella complained. “Some visitor stood in my flower bed to take pictures and crushed several plants. And children were running everywhere.”
+
+“Wasn’t there a long line outside your candy shop today?” Sofia asked.
+
+Bella brightened at once.
+
+“I sold every piece I made yesterday. Six whole boxes!”
+
+She grabbed a handful of gold coins from the pouch at her belt and poured them onto the table.
+
+“Look at that.”
+
+Thomas looked at the pile.
+
+“So do you like open days or don’t you?”
+
+“I don’t.”
+
+Bella counted her gold with obvious satisfaction.
+
+“It’d be perfect if they took their candy and went home instead of wandering around town.”
+
+“They probably didn’t come just to buy candy,” Edmund said.
+
+“That’s their problem.”
+
+Bella finished counting and took an ornate little tin out of a cloth bag.
+
+“By the way, try my new candy.”
+
+Inside were dark red candies dusted with gold powder.
+
+Thomas took one without hesitation and popped it into his mouth.
+
+“What’s it taste like?” Chen Yuan asked.
+
+“A little like cinnamon.”
+
+Bella watched him.
+
+“Now blow.”
+
+Thomas puffed out his cheeks.
+
+A ball of orange-red flame burst from his mouth.
+
+Chen Yuan jerked back in his seat.
+
+Sofia quickly lifted her glass.
+
+Thomas himself was stunned.
+
+Then he blew again eagerly.
+
+This time the fire was a little smaller.
+
+Chen Yuan took off his glasses.
+
+The flame was gone, but a thin wisp of white mist really was coming out of Thomas’s mouth.
+
+“The fire’s fake, the smoke is real, and it’s passed the safety checks,” Bella said proudly. “I call it Dragon’s Breath Candy.”
+
+Edmund picked up a piece.
+
+“That’ll go with my look.”
+
+“Gandalf doesn’t breathe fire,” Sofia said.
+
+“How do you know?”
+
+Edmund ate the candy, stood up, and straightened his white robe.
+
+He raised his staff, summoned a swarm of stars around himself, and breathed a ball of fire with great solemnity.
+
+Thomas laughed so hard he nearly spilled his beer on the table.
+
+Chen Yuan tried one too.
+
+The candy smelled faintly of cinnamon and left a cool feeling in his mouth. When he blew, a little flame came out.
+
+“Can you make it in other colors?” Sofia asked.
+
+“Of course. I’m working on a blue one.”
+
+“What about lightning?”
+
+“Haven’t tried that yet.”
+
+Bella took out her notebook and wrote down the suggestion.
+
+Thomas tried a few more times until he couldn’t breathe any more fire.
+
+He looked at the longsword hanging on the back of his chair and suddenly had an idea.
+
+“Chen, could you put that on my sword?”
+
+“What?”
+
+“The fire!”
+
+Thomas picked up his longsword.
+
+“It would look like a normal sword most of the time, but when I drew it the whole blade would catch fire. When I swung it, the flames could move with the blade.”
+
+He gestured eagerly.
+
+“What would you want that for?”
+
+“Because it’d be cool!”
+
+Thomas thought for a moment.
+
+“And if it could really give the sword an extra attack effect in a match, like a fire spell, even better.”
+
+Sofia took the sword from him and looked it over.
+
+“It’s not impossible, actually.”
+
+Chen Yuan turned to her.
+
+“You could do it?”
+
+“We know how to do fire magic with staves. Metal’s another matter.”
+
+Bella watched them as she ate her dinner.
+
+“You’re not seriously going to make a sword that’s on fire, are you?”
+
+“Of course,” Thomas said.
+
+“You couldn’t even beat a tree last time.”
+
+“That was the sword’s fault.”
+
+Sofia took a charcoal pencil and drew a sword on a piece of paper.
+
+“A staff can release magical power through the crystal and rune structure inside it. A sword is different. It has to take blows and there’s much less room inside.”
+
+“We could put the crystal in the hilt,” Chen Yuan said.
+
+“How would the power get to the blade?”
+
+“Maybe we could design a new enchantment structure on the blade itself.”
+
+Sofia thought for a while and drew a few more lines.
+
+Edmund leaned in, too.
+
+Thomas watched the three of them huddle over the scrap of paper and talk about things he didn’t understand at all.
+
+He took a satisfied sip of beer.
+
+Bella put away the remaining candy.
+
+“When you have one, let me see it.”
+
+It was quite a while before Sofia looked up.
+
+“Chen, are you free tomorrow?”
+
+“Yes.”
+
+“I’ll bring some materials. We can try it.”
+
+“Okay.”
+
+Sofia folded the scrap of paper covered in runes and put it in her pocket.
+
+“We might actually be able to make one.”
+
+---
+
+It was late.
+
+Chen Yuan walked home alone.
+
+The town had quieted down. Lights along the paved street glowed softly in the dark. Far away, a few knights on night watch walked slowly along the walls.
+
+The sky was full of stars.
+
+He passed Martha’s tailor shop, the stables with the new extension underway, and the enchantment shop full of staves.
+
+There was still a light on in Sofia’s workshop.
+
+Chen Yuan stopped and looked in the window.
+
+She was bent over the table, writing something.
+
+She must have noticed movement outside. She looked up.
+
+When she saw Chen Yuan, she held up the paper in her hand and waved it at him.
+
+Chen Yuan smiled and waved back.
+
+At his cottage he took off his coat and hung it on the iron hook inside the porch.
+
+The hook was still a little crooked, its surface covered in hammer marks of different depths.
+
+He could make much better-looking things now.
+
+But it had always done the job.
+
+After showering, Chen Yuan lay in bed still thinking about the flaming sword.
+
+After a while he rolled over, picked up his phone, and jotted down a design that had just occurred to him.
+
+Sofia was bringing materials in the morning.
+
+He’d have to get up early.

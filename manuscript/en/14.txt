@@ -1,0 +1,821 @@
+# Chapter Fourteen: What Kind of Success Do We Need?
+
+“We think something’s wrong with the evaluations.”
+
+The head of research set a report in front of Daniel.
+
+“What’s wrong?”
+
+“The results are too good.”
+
+For several quarters the new Deepence models had made fairly small gains on almost every benchmark. In the latest round, scores in aerospace engineering, complex systems control, and fault diagnosis had risen unusually sharply.
+
+“Data contamination?”
+
+“We ruled it out. We also asked NASA and another independent research institution to redesign the test tasks. The results were much the same.”
+
+“Training scale?”
+
+“Hardly any change.”
+
+Daniel pulled up a chair.
+
+“What did you do, then?”
+
+The head of research changed the display. A silver-white base appeared in the middle of a reddish-brown desert.
+
+“The Mars World?”
+
+“Yes. For the past few months we’ve been trying some of its experimental data in our training runs.”
+
+Records filled the screen. Energy management, agriculture in enclosed environments, mechanical design for low gravity, life support systems, and all sorts of complicated equipment failures.
+
+“The data is quite different from what we get from conventional aerospace research institutions.”
+
+“How so?”
+
+“Conventional researchers design experiments around specific technical goals. The Mars residents have goals of their own. They want to improve the place they live, make new equipment, do things they’re interested in. In the process they keep coming up with new technical requirements.”
+
+The head of research opened one of the records.
+
+“For example, someone tried to heat other modules with waste heat from the agricultural module. The project exposed dependencies between several systems and led to a whole series of new studies.
+
+“Other residents brought techniques from their own industries into aerospace engineering. Power grids, marine engineering, construction, chemical process equipment. Our models knew about those things already. They rarely had to put them together in an environment like this.”
+
+Daniel paged through the records.
+
+Many projects began with a resident’s curiosity, then went through round after round of design, testing, failure, and revision.
+
+That process produced much richer data than a question-and-answer pair.
+
+“We’ve been trying to get models to generate harder training tasks,” the research chief said. “But whether a problem is worth solving usually depends on whether anyone actually needs a solution.
+
+“A model can generate a million ways for equipment to fail. We find out which problems we’ve never thought of when people actually start using the equipment and trying new things.”
+
+Daniel turned to the last page.
+
+“What about the other worlds?”
+
+“We’re seeing similar signs in construction, materials, robot collaboration, and some areas of basic science. Aerospace is the only one we’ve been able to verify rigorously so far.”
+
+The head of research picked up his coffee.
+
+“For two years we’ve been looking for intelligence that can answer harder questions.
+
+“Maybe what we’re short on is people who can ask new ones.”
+
+
+---
+
+
+Two weeks later the CFO came to Daniel’s office.
+
+“Remember at the last board meeting when I said it would be hard to make back the cost of building Worlds?”
+
+“I remember it quite well.”
+
+“I may have missed something.”
+
+He handed Daniel a report on the company’s customers.
+
+Deepence’s industrial business had been flat for the past few quarters, but several customers had substantially increased their purchases.
+
+A construction company had ordered more than a thousand construction robots. A robot manufacturer had expanded a production line and bought more Deepence control systems. Several energy and infrastructure companies had started investing again.
+
+“We traced the new orders from those companies.”
+
+The CFO opened a construction contract.
+
+The Worlds logo was on the first page.
+
+“So it’s my money,” Daniel said.
+
+“Some of it.”
+
+The CFO went on. Worlds bought construction services. Contractors bought robots. Robot makers bought models and control systems from Deepence. The same thing was happening in energy, transportation, and materials.
+
+What caught his attention was that as the worlds went into operation one by one, the new demand didn’t disappear when the initial construction was complete.
+
+Residents asked for new labs, fabrication equipment, sports facilities, and specialized materials of all kinds. Many orders came from companies that hadn’t had anything to do with Worlds before.
+
+“We counted the initial construction orders separately from the ones residents generated later. The second group is growing much faster than we expected.”
+
+Daniel looked over the figures.
+
+“How much of the construction costs would that revenue cover?”
+
+“Very little so far. And you’re still ultimately paying for most of it. If you plan to use this report to prove Worlds is profitable, I’ll be the first to object.”
+
+“I don’t.”
+
+The CFO put away his tablet.
+
+“But do you know why we noticed these particular companies?”
+
+Daniel shook his head.
+
+“Because it’s getting very hard to find any other customers who are expanding production.”
+
+Daniel looked down at the report again.
+
+“Would you present the figures at the next board meeting?”
+
+“I can present the figures.”
+
+“That’s enough.”
+
+
+---
+
+
+On the morning of the board meeting, Daniel’s car stopped at the entrance to the headquarters campus.
+
+Two years earlier there’d been just an automatic barrier.
+
+Now heavy blast walls stood on both sides of the road. Armed guards in body armor waited by the gatehouse with automatic rifles slung across their chests. A few armored patrol vehicles were parked inside the grounds. Drones circled over the buildings.
+
+Even Daniel’s car had to go through a security check.
+
+There’d once been a lawn open to the public outside the campus. Neighbors had walked their dogs there. On weekends there were often families having picnics with their children.
+
+Now it was a restricted area.
+
+Deepence had an intelligence analysis department, an emergency command center, armored vehicles, and a large private security force. Its equipment and annual security budget surpassed what many small countries had for their armed forces.
+
+Sometimes Daniel felt he was entering a military base.
+
+The car cleared security and went on to the headquarters building.
+
+The first item on the board’s agenda that morning happened to be next year’s security budget.
+
+The head of security described the threats the company’s facilities and executives had received over the past year and proposed spending more on personnel, equipment, and security infrastructure.
+
+Several directors asked about home security and protection for family members.
+
+The budget passed unanimously in short order.
+
+Next the strategy team presented Deepence’s growth plan for the next three years.
+
+Cut prices for model services further and grow market share. Speed up the adoption of enterprise AI agents and lower the cost of making industrial robots. Cut some research projects with uncertain returns and stabilize the share price with buybacks.
+
+The forecasts showed that even if market growth kept slowing, Deepence could maintain double-digit profit growth for the next three years.
+
+Several directors said they were satisfied with the plan.
+
+“I’m against it.”
+
+The head of strategy stopped.
+
+“Which part?”
+
+“The whole thing.”
+
+Daniel opened a report.
+
+“Remember that global retailer?”
+
+He looked at the CFO.
+
+“How have they been doing lately?”
+
+“Last quarter alone, they closed over two hundred additional stores.”
+
+“And the automation?”
+
+“It’s working very well.”
+
+“Of course it is. It’s one of our best systems.”
+
+Daniel put the retailer’s operating figures on the screen.
+
+“We helped them cut their costs by a great deal. They’re still losing customers. Now what are we going to sell them?”
+
+A director answered.
+
+“A better system. Or we sell to other customers.”
+
+“The other customers have the same problem.”
+
+The figures on the screen showed that AI adoption around the world was still rising rapidly. Household spending and capital expenditure in traditional industries kept falling.
+
+“All the more reason to grab market share,” the director said.
+
+“So we can lead a shrinking market?”
+
+The director frowned.
+
+“Are we back to Worlds, Daniel?”
+
+“Yes.”
+
+Several directors exchanged looks.
+
+“We went over this in detail last time.”
+
+“Last time, you said I didn’t have enough evidence to make the business case.”
+
+Daniel opened the research report.
+
+“Now I do.”
+
+
+---
+
+
+The aerospace results drew the directors’ attention.
+
+The head of research joined by video, walked them through the experiments, and answered questions about training data and evaluation methods.
+
+A director with a technical background read the report carefully.
+
+“If these results are reproducible, I think we have every reason to put more money into the Mars World.”
+
+“Thank you.”
+
+“I still don’t see what it has to do with pyramids in Ancient Egypt or a medieval magic academy. Why don’t we just build more dedicated research facilities?”
+
+Daniel answered.
+
+“Because we don’t know where the next breakthrough will come from.”
+
+“The residents on Mars aren’t running experiments to train our models. They have goals independent of ours. That’s where they get the questions our researchers haven’t thought of.
+
+“If we decide what they should study in advance, we’ll probably get only the data we already know we need.”
+
+The director nodded, still looking unconvinced.
+
+“So far the results still don’t show the other worlds have the same value.”
+
+“I agree. That’s why we have a second report.”
+
+Daniel looked at the CFO.
+
+A little over ten minutes later there was a supply-chain diagram up on the screen. It showed construction, energy, robot manufacturing, materials production, and AI services companies.
+
+A director interrupted.
+
+“Did Worlds provide these figures?”
+
+“No.”
+
+“Did Daniel ask you to look into it?”
+
+“No.”
+
+The CFO looked up.
+
+“My department found it while analyzing the company’s revenue.”
+
+The director glanced at Daniel and said nothing more.
+
+The CFO didn’t hide Worlds’ losses or try to claim the project was profitable. But building the worlds and what residents did in them had generated new orders for a number of businesses. Those orders had in turn increased demand for AI products.
+
+“That’s an ordinary investment multiplier,” an older director said. “If we spent hundreds of billions of dollars on highways, we’d stimulate construction and manufacturing too.”
+
+“If the construction was the only thing about Worlds that had any value, you’d be quite right.”
+
+Daniel opened an internal operations record.
+
+“This is the original construction plan.”
+
+Then he opened another file.
+
+“These are the new projects and equipment requests from residents over the past year.”
+
+New workshops, new labs, new sports facilities, new materials and fabrication equipment.
+
+There was very little overlap.
+
+“We built a smithy. We didn’t plan to do research on new materials-processing techniques there. We built a Mars base. We didn’t plan to invent a sport there.
+
+“The demand only appeared after we’d built the worlds.
+
+“When you build a highway, of course you hope it’ll lead to economic activity. With Worlds, we’re trying to create places where new kinds of activity can keep emerging on their own.”
+
+Daniel picked up the report.
+
+“We used to sell AI to help customers bring down the cost of what they already did. Now we can help them do business in areas that didn’t exist before.
+
+“And those new businesses need AI too.”
+
+A director looked through the list of resident projects.
+
+“All of this still needs a lot of funding.”
+
+“Yes,” Daniel said. “We haven’t shown that the cycle can sustain itself economically. That’s what we need to test in the next phase.
+
+“But at least we’re seeing room for growth that wasn’t there before.”
+
+
+---
+
+
+“In that case, I think we can take another look at tourism.”
+
+It was one of the directors.
+
+“If Worlds is valuable for research and industry, that’s all the more reason to use the revenue streams we already have to offset operating costs.”
+
+Daniel knew what he was going to say next.
+
+At the last meeting this director had pushed hardest for more open days and more visitors.
+
+“There’s still more demand than tickets?”
+
+“Yes.”
+
+“And the extra gold coins are selling well?”
+
+“Yes.”
+
+“Then I still don’t understand why we can’t open more often. Even a few extra days would bring in quite a bit of money.”
+
+“I’m actually planning to cut back on tourism further.”
+
+Several directors looked up at the same time.
+
+“What?”
+
+“Fewer open days, fewer visitors. If the new investment plan is approved, we may even close some worlds to visitors for a while.”
+
+The director stared at him.
+
+“Daniel, do you know what you’re saying?”
+
+“Of course.”
+
+Daniel opened Worlds’ latest report on resident feedback.
+
+On open days, taverns and shops got crowded. Shared facilities were harder to use. Some residents had to change their usual plans. Some experiments and projects had to stop while the visitors were there.
+
+The operations team had already tried several fixes, and the complaints kept coming.
+
+“Better management can help with these problems,” the director said.
+
+“It can. First we have to decide who these worlds are for.”
+
+Daniel put the research and finance reports side by side on the screen.
+
+“We’ve just spent over an hour talking about what Worlds does for Deepence AI.
+
+“How many of the new technical problems, the experimental data, and the new industrial demand came from visitors?”
+
+No one answered.
+
+“A visitor pays ten thousand dollars to go to the Mars World, tour the base, try low gravity, and take home some souvenirs. Sure, that’s good business.
+
+“Somebody who lives there for two years might design a new power system, come up with a new kind of building, or start a research project with other residents that we’ve never considered.
+
+“Now, to sell a few more tickets, we’re thinking of asking that person to stop what they’re doing and look after the people who bought them.”
+
+Daniel looked at the director.
+
+“Do you really think that’s a good deal?”
+
+The director looked down at the report in his hands.
+
+“I’ve never said residents should have to serve visitors.”
+
+“I know. But if tourism revenue becomes the main measure of how well Worlds is doing, the operations team will end up designing the worlds around the visitors.
+
+“We’ll build the things visitors like, organize activities visitors like, maybe even start picking residents visitors like.
+
+“By then all we’ll have is a very well-run theme park.”
+
+Daniel closed the feedback report.
+
+“I took on tourism as a business compromise when I was short of funding. It has value now, and I’m not planning to drop it right away.
+
+“But if Deepence invests in Worlds, I’d like us to rely on it less and less.
+
+“Eventually I’d like people to be able to enter any world they like without buying a ticket.”
+
+A director asked:
+
+“For free?”
+
+“The way you don’t need a ticket to enter a city,” Daniel said.
+
+“They could stay for a few days, or they could live there all their lives.
+
+“Of course, we’re a long way from that.”
+
+This time nobody suggested bringing in more visitors.
+
+
+---
+
+
+“Daniel, I think I see what you mean.”
+
+One of Deepence’s earliest investors finally spoke.
+
+He’d supported Daniel at a number of decisive moments in the company’s history.
+
+“These figures are more persuasive than the business plan you brought us last time. I’ll also grant that there might be a fundamental problem with the way we’re going about things.
+
+“But what about our competitors?”
+
+He pushed the papers in front of him aside.
+
+“If we put hundreds of billions into Worlds and our competitors put the same amount into their next models, who’s going to have the best AI in the world in five years?
+
+“The unemployment you’re worried about is still going to happen. The social problems will still be there. The only difference is that by then we could have lost the industry.”
+
+Several directors agreed.
+
+Daniel opened the research report again.
+
+“Two years ago the cost of training our next model tripled. Our overall evaluation score only went up five percent.
+
+“This time we barely changed the scale of training.”
+
+He pointed to the results in aerospace.
+
+“If our competitors keep buying more chips and we find new sources of data, new applications, and technical problems that have never come up before …
+
+“Who’s more likely to be ahead in five years?”
+
+The director considered that for a moment.
+
+“You can’t guarantee the gains will continue.”
+
+“Of course I can’t. Just as you can’t guarantee another data center will get us anywhere near the gains we need.”
+
+Daniel closed the report.
+
+“I’ve never asked Deepence to give up competing in AI.
+
+“I’m telling you the way we compete may have changed.”
+
+
+---
+
+
+That afternoon several directors put forward a compromise.
+
+Keep investing in Worlds at the current level. Expand partnerships with governments and research institutions. Put more company money into social welfare, government affairs, and public relations.
+
+Deepence itself would still devote the vast majority of its resources to AI.
+
+Daniel listened to their proposal.
+
+“Do you remember the first budget we approved this morning?”
+
+A director looked through the meeting record.
+
+“The security budget?”
+
+“Right.”
+
+Daniel got up and went to the window.
+
+“Come take a look.”
+
+Several directors looked down at the grounds.
+
+Armored patrol vehicles were driving around the perimeter. At the entrance armed guards were checking a delivery truck. Across the artificial lake, sunlight caught the metal of the new surveillance equipment on the roof.
+
+“We’re a software company,” Daniel said.
+
+“At least, we used to be a software company.
+
+“Now our private security force has more resources than the armed forces of many small countries. This morning we unanimously agreed to spend even more on it.”
+
+He turned around.
+
+“Nobody asked me when we’d see a return on that investment.”
+
+“Security is a necessary expense,” a director said.
+
+“Of course. Have we given much thought to why it’s becoming more and more necessary?”
+
+Daniel went back to the table.
+
+“Two years ago someone attacked my car. Security told me to get a new one, add bodyguards, and limit my public appearances. I approved every expense.
+
+“Then I found out I could spend ten times as much and still couldn’t buy my old life back.”
+
+He looked at a director at the far end of the table.
+
+“You moved last year, didn’t you?”
+
+The director nodded.
+
+“Why?”
+
+“It’s safer where I am now.”
+
+Daniel didn’t ask anything else.
+
+“Thirty years ago I was a programmer without much money. I could walk into a bar alone late at night. I could decide on the spur of the moment to spend the weekend at the coast.
+
+“Now I’m one of the richest people on the planet. If I want to take a walk in San Francisco, I have to tell security in advance.”
+
+He picked up the growth plan from that morning.
+
+“According to this, our profits could double in five years.
+
+“How many armored cars will we need by then?”
+
+A director set down his pen.
+
+Daniel went on.
+
+“Our models get better, we have more robots, our profits go up. Meanwhile more people lose their jobs, more businesses close, and more people believe their misfortune is a consequence of our success.
+
+“What kind of success do we actually need?”
+
+“We can’t be responsible for every person who loses a job,” a director said.
+
+“Of course we can’t. We can’t pretend we live in a different society, either.
+
+“Our shares, our bank accounts, our land, even this company, all depend on a society that works. If it stops being stable, what makes us think our wealth will be safe forever?”
+
+Daniel opened the global economic report again.
+
+“We can sell models to robot companies. They sell robots to us. We use those robots to build data centers and buy more chips from the chip companies.
+
+“We can even make the whole industry look as if it’s booming on paper.
+
+“But if the world outside keeps contracting, if fewer and fewer people have an income and fewer and fewer companies have any business, how long can that go on?”
+
+He spread his hands.
+
+“We can’t step on our own feet and launch ourselves into the air.”
+
+Someone let out a laugh.
+
+Daniel smiled a little too.
+
+“I’m not asking any of you to sacrifice your interests.
+
+“I’d like us to find a way to grow that gives other people a reason to want us to succeed.”
+
+
+---
+
+
+At four in the afternoon Daniel sent the new investment proposal to all the directors.
+
+A few seconds later a voice broke the silence.
+
+“Six hundred billion?”
+
+A director was staring at his screen.
+
+“Wasn’t it five hundred billion last time?”
+
+“Yes.”
+
+“We didn’t even approve five hundred billion and now you want six hundred?”
+
+“Last time I only had preliminary results. Now we have more evidence of both commercial and technical value.”
+
+“That’s why you’ve added a hundred billion dollars?”
+
+“Worlds has kept growing over the last few months. We’ve learned more about what it can do.”
+
+Daniel said it without missing a beat.
+
+In fact, when they drew up the proposal, his team still thought five hundred billion dollars was a reasonable investment.
+
+But Daniel knew this board too well.
+
+Whatever number he gave them, they’d try to cut it.
+
+“Six hundred billion is out of the question. The most I’d support is a hundred.”
+
+“A hundred billion will buy more test facilities. It won’t be enough to test a new economic model.”
+
+“How many people are you hoping Worlds will have, exactly?”
+
+“I haven’t set a limit.”
+
+“A million? Ten million?”
+
+“If it works, why set a limit?”
+
+The director took off his glasses.
+
+“Daniel, we’re talking about an investment. We’re not drawing up a plan for human civilization.”
+
+“I know. That’s why I’ve brought a phased construction plan.”
+
+Another director interrupted.
+
+“Before we discuss how much to invest, shouldn’t we settle the ownership question?”
+
+He turned to the last few pages of the proposal.
+
+“Worlds is still your private company. There’s no reason to use our shareholders’ money to build a company you control personally.”
+
+“I agree.”
+
+Daniel answered without hesitation.
+
+“I’m prepared to transfer most of my own stake in Worlds. Deepence AI will become its controlling shareholder.”
+
+The director looked surprised.
+
+“Control comes with it?”
+
+“Control comes with it.”
+
+“How big a stake do you plan to keep?”
+
+“The independent directors and outside advisers can decide the percentages and terms.”
+
+“If you’re right, you could be giving up control of a company that will be worth trillions of dollars.”
+
+Daniel smiled.
+
+“I’m still the largest individual shareholder in Deepence AI.”
+
+A few people laughed.
+
+“I do have one condition, though.”
+
+Daniel opened the investment proposal again.
+
+“Worlds has to keep its current residency system.
+
+“Residents have no obligation to serve visitors. They don’t have to work to have their basic needs met. They’re free to do what they want, including nothing at all.
+
+“Those principles have to go into the company’s governing documents.”
+
+A director asked:
+
+“Even if we find that some residents create no value at all for the company?”
+
+“You can judge the return on the project as a whole, but you can’t ask each resident to prove they deserve to live there,” Daniel said.
+
+“We’re investing in the value these worlds generate as a whole. If we set an economic target for every person there, they become our employees.
+
+“In that case we might as well just build some research centers.”
+
+The CFO read the relevant terms carefully.
+
+“That doesn’t mean Worlds can spend company money without limits.”
+
+“Of course. The board can oversee budgets, construction schedules, operating costs, and the scale of expansion.”
+
+The CFO nodded.
+
+Over the next hour the argument shifted from whether to invest in Worlds to how much.
+
+When a director once again proposed a cap of a hundred billion dollars, the CFO finally spoke.
+
+“Three hundred billion.”
+
+Everyone looked at him.
+
+“We put in three hundred billion dollars to start, released in installments as construction progresses. The other three hundred billion would be conditional.”
+
+He got up and wrote a few things on the whiteboard.
+
+Technical progress.
+
+Independent revenue.
+
+New demand from industry.
+
+Operating costs.
+
+“We need an independent way to measure Worlds’ actual contribution to our research and commercial growth. We also need to see how much economic activity the worlds can sustain with less money coming in from outside.
+
+“The second phase will need a new review. If Worlds can’t make the case for itself, we stop expanding.”
+
+A director asked:
+
+“So we might spend three hundred billion dollars to prove Daniel wrong?”
+
+“Yes,” the CFO said.
+
+“Under the plan we were shown this morning, we’ll also spend hundreds of billions over the next few years. We haven’t even seriously discussed whether that’s the right course.”
+
+Daniel looked at him.
+
+It was the first time all day the CFO had taken a clear position.
+
+“Daniel, can you agree to those terms?”
+
+Daniel didn’t answer at once.
+
+He flipped through the papers in front of him, opened a calculator, and entered a few numbers.
+
+Several directors waited patiently.
+
+After a moment he shut his laptop.
+
+“Yes.”
+
+
+---
+
+
+At seven that evening Daniel left the boardroom to let the independent directors vote.
+
+He sat down on a couch in the hallway and opened the Worlds operations dashboard.
+
+The Medieval World had put in a request to expand the artisans’ quarter.
+
+A group in the Ancient Egyptian World wanted to build a new temple.
+
+The Mars base had just completed another round of safety tests.
+
+Someone in the Mathematics World had proposed a new kind of teaching facility.
+
+He browsed the files. Some of the technical work was already beyond him altogether.
+
+At last the boardroom door opened.
+
+The CFO came out.
+
+“It passed.”
+
+Daniel stood up.
+
+“Three hundred billion?”
+
+“Three hundred. The other three hundred has conditional approval. Legal will be in touch tomorrow about the equity and governance arrangements.”
+
+Daniel let out a long breath.
+
+They started down the hall toward the elevator.
+
+“There’s something I’ve been wanting to ask you,” the CFO said.
+
+“What?”
+
+“Did you really need six hundred billion dollars?”
+
+Daniel laughed.
+
+The CFO stopped and looked at him.
+
+“You never expected us to approve six hundred, did you?”
+
+“You wouldn’t even give me five hundred last time.”
+
+The CFO stared at him for a few seconds.
+
+“You bastard.”
+
+The elevator doors opened.
+
+They got in.
+
+“One more thing, Daniel.”
+
+“Yeah?”
+
+“If Worlds really works, what do you think it’ll turn into?”
+
+Daniel thought for a moment.
+
+“I don’t know.”
+
+“You just cost us three hundred billion dollars and you’re telling me you don’t know?”
+
+“Remember that game I worked on in college?”
+
+The CFO sighed.
+
+“Dream Park. I know. You’ve told me about it plenty of times.”
+
+“Back then my favorite thing after work was to check the forum and see what strange thing the players had made that day.”
+
+The elevator reached the ground floor.
+
+“I hope it’s like that this time, too.”
+
+
+---
+
+
+The car pulled out of Deepence’s headquarters.
+
+Heavily armed guards checked the vehicle’s identification. The heavy barriers opened slowly.
+
+“Good evening, Mr. Walker,” said the car’s AI.
+
+“Security has cleared the route home.”
+
+Daniel looked out the window.
+
+There were still anti-AI signs along the road outside the campus. Many of the once-busy restaurants had closed. The ground-floor storefronts of several office buildings had been vacant for a long time.
+
+The car passed the former headquarters of a software company.
+
+Years ago Daniel had gone to the party for its IPO. He remembered a lovely courtyard in the middle of the building and a tiered auditorium that held hundreds of people.
+
+The whole building was dark now.
+
+A FOR SALE sign stood out front.
+
+Daniel looked back at the building as the car moved away.
+
+It was a good site.
+
+He started thinking about what sort of world he could build there.

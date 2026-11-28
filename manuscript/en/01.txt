@@ -1,0 +1,131 @@
+# Chapter One: Two Molotov Cocktails
+
+It was a bright July day in Silicon Valley.
+
+Driverless cars moved in orderly lines along the wide highways. Now and then a delivery drone passed over the city. In the distance, construction robots swarmed over an unfinished tower. Work had begun three months earlier, and the tower was already nearing its full height.
+
+This was the richest region in the world and the birthplace of the largest technological revolution in human history.
+
+The headquarters of Deepence AI stood on a campus of several hundred acres on the southern shore of San Francisco Bay. Silver-white buildings ringed an artificial lake whose banks were planted with trees from all over the world. There were rarely any people on foot. Robots did almost all the work of mowing the lawns, sweeping the roads, and maintaining the buildings.
+
+In a conference room on the top floor of the headquarters building, Daniel Walker, the founder and CEO of Deepence AI, was having his worst board meeting since taking the company public.
+
+This despite the $184 billion the company had just booked in quarterly revenue.
+
+Deepence commanded most of the global AI market. Finance, medicine, manufacturing, personal assistants, driverless cars: hardly a sector of the modern economy went without its technology.
+
+But revenue was up just seven percent year over year. Net income had risen four percent.
+
+For a company that had once grown severalfold every year, this was close to standing still. Within hours of the earnings release, it had lost more in market value than many countries produced in a year.
+
+The board wanted an explanation.
+
+The CFO said more and more businesses had finished automating their operations. There was less new demand for AI services. Some of their biggest customers had even started to downsize.
+
+One international retailer with tens of thousands of stores had cut operating costs by nearly seventy percent after adopting AI across the business. It had still closed a quarter of its stores in the past year.
+
+“Was there a problem with the automation?”
+
+“No. It works very well.”
+
+“Then why close the stores?”
+
+“Fewer customers.”
+
+The board was even more concerned about the technology.
+
+Deepence had just finished training a new foundation model. It had cost three times as much to train as its predecessor and scored only five percent higher on the overall evaluation.
+
+“And the next one? Are we going to spend three times as much again for another five percent?”
+
+Daniel told the board he still believed in the long-term potential of AI. He had no clear answer to the question.
+
+He understood the technical bind the company was in better than anyone else in the room.
+
+It used to be that if you gave researchers more training data and more compute, you could count on getting a better model. By now, researchers had used most of the valuable knowledge humanity had accumulated to train model after model. The research team was devoting more and more resources to generating new training data with the models it already had.
+
+Even measuring progress had become a problem.
+
+The models could perform the vast majority of real-world tasks almost perfectly. The researchers had taken to devising ever more elaborate math problems and logic puzzles just to tell the models apart.
+
+How much more could a model that solved harder math puzzles actually do for a retailer or a carmaker?
+
+Nobody knew.
+
+The meeting ran for four hours. The board never settled on a budget for the next model.
+
+Daniel went back to his office, exhausted. At that day’s share price, he was worth more than twenty billion dollars less than he’d been before.
+
+A few years ago that might have stung for a while. Now he couldn’t be bothered to check his accounts.
+
+Faint shouts reached him through the window.
+
+Thousands of protesters had gathered on the road outside the campus.
+
+There had been plenty of demonstrations over the past year. This one was especially large.
+
+Some people carried signs demanding a ban on replacing employees with AI. Others wanted a tax on robots or called on the government to redistribute the wealth AI companies had created.
+
+One banner caught Daniel’s eye.
+
+YOU OWN THE WHOLE WORLD. WHAT’S LEFT FOR US?
+
+He sighed.
+
+He understood what these people were up against. Over the past few years he had repeatedly called on the government to strengthen the social safety net. He had given substantial sums to unemployment relief and job training programs.
+
+He still believed AI was one of the greatest inventions in human history. It had cured diseases once thought incurable and brought down the cost of producing nearly every manufactured good. It had also made professional services, once within reach only of the rich, available to ordinary people for next to nothing.
+
+Society would adapt, he believed, as it had with every technological revolution before this one.
+
+His secretary said security was advising him to clear the rest of his schedule and go home early.
+
+“Do you want an escort?”
+
+“No. Have the car come around.”
+
+Daniel had never liked having people follow him when he went out.
+
+Toward evening he got into his driverless car. It was quiet inside. He pulled up the financial reports again to take another look at the operating figures for some of the customers they’d discussed that afternoon.
+
+Outside, the protesters were still there.
+
+He saw middle-aged men in factory uniforms, young people in button-down shirts, and people about his own age whose hair was starting to go gray.
+
+There was a tremendous bang.
+
+Daniel looked up. Fire.
+
+The car shot forward. He heard glass shatter, and a second ball of fire appeared outside the window.
+
+“External attack detected. Leaving the danger zone.”
+
+The car’s AI sounded as calm as ever.
+
+Daniel gripped the armrests until the familiar streets came back into view, with cars going by as usual.
+
+“The danger has passed. The passenger compartment is undamaged. Police and security have been notified.”
+
+He looked down. His hands were still trembling slightly.
+
+“What was that?”
+
+“Preliminary assessment: two Molotov cocktails.”
+
+Daniel stared at the black smears on the window.
+
+When he and some friends had founded Deepence ten years earlier, it had never occurred to him that one day someone might want to kill him for what they’d done.
+
+His phone rang. Once the head of security had made sure he was safe, he offered to arrange round-the-clock bodyguards.
+
+This time Daniel agreed.
+
+“Daniel, your heart rate is still elevated. Would you like to go to the hospital?”
+
+“No. Take me home.”
+
+“All right.”
+
+The car merged smoothly onto the highway.
+
+Daniel closed the financial reports.

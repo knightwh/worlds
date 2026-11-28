@@ -1,0 +1,555 @@
+# Chapter Eleven: Emergency
+
+Emily could name most of the people who lived at the base now.
+
+For several months she’d spent every day at ground control, watching their lives through sensors and cameras all over the base. She knew who liked getting up before dawn, who always forgot to charge the rover, and who liked to go outside alone after dinner and spend hours in the desert. Even in spacesuits, with their faces hidden behind their visors, she could tell people apart by the way they walked.
+
+Lately she’d been keeping a close eye on Frank.
+
+He’d once run a heating and cooling company and seemed to have an endless list of things to fix. The ventilation in the agricultural modules, the hot water in the living quarters, the cooling equipment at the rover charging station: he always found something he could improve.
+
+Whenever someone proposed changing the base’s shared facilities, Emily got a safety review request.
+
+They’d never met in person. They’d already had plenty of arguments on the research platform.
+
+One afternoon Frank walked into an agricultural module with his tablet.
+
+“Carter’s added three more tests.”
+
+Lily looked up from the plants she was tending.
+
+“Have you met her?”
+
+“No. I don’t think they hired a safety observer at all. Carter’s just another AI whose job is to give me a hard time.”
+
+Emily happened to hear it.
+
+She looked down at the review she’d just written and decided to keep all three tests.
+
+Lily had troubles of her own.
+
+She’d been arguing with the cook lately. He wanted her to grow more tomatoes, and Lily thought the yield per unit of energy was far too low.
+
+They argued for a whole week. In the end they each set aside some growing resources and agreed to a three-month competition.
+
+The cook insisted that agricultural efficiency ought to take taste into account as well as weight and calories.
+
+Lily told him he’d have to find a way to measure taste first.
+
+Sometimes Emily checked in on the school too.
+
+The month before, the school had organized a geology field trip. A dozen or so children in specially designed, child-size spacesuits rode a rover out to a canyon north of the base. They collected rock samples and surveyed the terrain, then tried to work out what had happened there in the past from the way the rocks were distributed.
+
+Back at school they compared what they’d found with data from real Mars missions.
+
+One of them was a nine-year-old boy named Oliver.
+
+His mother worked in the medical module, and his father maintained the rovers.
+
+Oliver had been building an exploration rover of his own.
+
+It was a school engineering project. The children could apply to the AI for a certain amount of parts and materials, design their own exploration equipment, and send it out on a mission beyond the base.
+
+Oliver’s first rover went only twenty meters before it tipped over.
+
+The second went much farther, but the battery ran out and a robot had to go pick it up in the desert.
+
+The third finally completed its mission and brought back a little rock Oliver prized.
+
+That day Oliver announced on the school’s public channel that he was going to be a real astronaut when he grew up.
+
+Emily overheard him.
+
+She’d said exactly the same thing at his age.
+
+---
+
+Emily knew life on the base so well by now, but she’d never actually been inside.
+
+Ground control and the Mars base were connected. At the back of the control center a staff-only passage led to an airlock. The hatch on the far side opened onto the base’s corridors.
+
+To keep up the illusion of being on Mars, residents couldn’t see the control center from their side and didn’t use that passage in their daily lives.
+
+Michael went in once or twice almost every day, sometimes to check equipment, sometimes just to have dinner with friends there.
+
+He’d asked Emily to come along.
+
+“There’s a good restaurant inside. Almost everything on the menu is potatoes lately, though.”
+
+Emily said no.
+
+Later he asked again.
+
+After that he didn’t bring it up.
+
+---
+
+On Thursday morning, a new round of energy recovery trials began in the agricultural module.
+
+They’d been preparing for the experiment for a long time.
+
+The lights in the agricultural module used a great deal of electricity every day and gave off plenty of heat. In a Martian environment that heat was valuable in its own right. Frank wanted to improve the heat exchange system so the waste heat could be stored in the central water loop and used to heat other modules at night.
+
+If it worked, the base could use less energy to heat the modules.
+
+At Emily’s request the team added a series of tests with multiple failures. They simulated circulation pumps stopping, faulty sensors, power outages, and certain valves failing. The AI also simulated many combinations of failures and adjusted the operating limits for the experiment accordingly.
+
+All the tests had passed.
+
+The trial began at nine twenty in the morning.
+
+The agricultural module held at twenty-four degrees Celsius. The temperature in the central water tank was rising slowly. As the heat exchangers began to work more efficiently, electricity use for heating in other modules started to drop.
+
+Frank stood in the equipment module, checking his tablet now and then.
+
+Lily was tending her plants in the agricultural module.
+
+Michael came over with a cup of coffee and sat beside Emily.
+
+“How’s it going?”
+
+“No problems so far.”
+
+“Frank told me yesterday that if this works, he’s going to redesign thermal management for the whole base.”
+
+Emily glanced at him.
+
+“Let him finish this one first.”
+
+The trial ran for more than an hour. The readings were broadly in line with expectations.
+
+The children at the school were following it too. Their teacher put the module’s power readings on the classroom screen so they could calculate how much electricity the base might save in a day.
+
+At ten forty-seven, a yellow notice appeared on Emily’s screen.
+
+Abnormal flow in equipment cooling loop.
+
+The base AI started the backup circulation pump at once and reduced the power to some of the heat exchange equipment.
+
+Flow recovered briefly, then dropped again.
+
+Abnormal pressure in central water loop.
+
+Emily put down her water and opened the detailed readings.
+
+A newly installed heat exchange component had developed an internal leak. Pressure was transferring between two loops that were meant to be isolated from each other. The system was closing the relevant valves to cut the experimental equipment off from the base’s main water network.
+
+Before isolation was complete, flow in the cooling loop had already dropped briefly below what was needed.
+
+In the equipment module, temperatures in a bank of power converters quickly exceeded their normal operating range.
+
+The AI cut power to the equipment.
+
+Then the smoke sensor tripped.
+
+An alarm went off at ground control.
+
+“Smoke detected in equipment module. Independent safety system has taken control of affected area.
+
+“Emergency isolation in progress.
+
+“Affected power circuits disconnected.
+
+“Personnel evacuating.”
+
+The equipment module changed from yellow to red on the screen.
+
+In the camera feed, pale gray smoke was coming out through gaps in an electrical cabinet. The lights switched to emergency power. Red warning lights flashed along the walls.
+
+“Personnel status?” Emily asked.
+
+“Two personnel in equipment module. One has reached adjacent corridor. One evacuating.”
+
+Someone in gray work clothes appeared at the edge of the frame.
+
+It was Frank.
+
+Bent over, one hand on the wall, he stumbled a few steps and fell.
+
+“Where’s Frank?”
+
+“Position tracking shows Frank is still near the equipment module exit. The emergency rescue robot is—”
+
+Emily shot to her feet.
+
+The chair hit the console behind her. Before Michael could turn around, she was through the door of the emergency equipment room.
+
+Open the locker, get into the suit, connect the air supply, check the seals.
+
+One motion after another, hardly a pause between them.
+
+She locked the rings on her gloves, turned on her independent air supply, and checked the gauges on her chest. The familiar rush of air began inside the helmet.
+
+Years of rigorous training had made those movements automatic.
+
+By the time Michael caught up, she’d finished the last check.
+
+“Emily!”
+
+“Give me a route into the base.”
+
+“The rescue robots are already on their way.”
+
+“A route!”
+
+“Staff airlock unlocked,” the AI replied. “Safe route marked. Stay out of the isolated area.”
+
+Emily rushed out of the equipment room.
+
+She ran through the passage behind the control center and rounded the corner.
+
+The airlock was right in front of her.
+
+The outer hatch opened slowly.
+
+She stopped short.
+
+The narrow metal compartment, the heavy pressure door, the lights blinking on the walls.
+
+She glanced at the pressure gauge.
+
+Pressure normal on both sides.
+
+Air supply normal.
+
+All indicators green.
+
+She knew there was ordinary Earth atmosphere on the other side. Even if every piece of simulation equipment went down at once, she couldn’t die of decompression.
+
+She couldn’t move her legs.
+
+Her fingers began to shake uncontrollably inside her gloves. The steady sound of air in her helmet was drowned out by her own breathing.
+
+She could almost hear the alarms in the accident recording, hear the ground team calling her father’s name over and over.
+
+“Emily?” Michael’s voice came over the radio.
+
+She clenched her fists, closed her eyes, and rushed inside.
+
+The outer hatch closed behind her.
+
+The seal engaged with a dull thud.
+
+She shuddered.
+
+“Airlock cycle started.”
+
+She kept her eyes closed and gulped air.
+
+Those few seconds seemed to go on forever.
+
+“Pressure equalization complete.”
+
+She heard the inner hatch open.
+
+She opened her eyes and ran into the base.
+
+“Where’s Frank?”
+
+“The fire in the equipment module has been extinguished. Both personnel have evacuated and are being examined in the medical module.”
+
+Emily was still running.
+
+“Say again.”
+
+“Both personnel evacuated safely. No one is missing.”
+
+She slowed.
+
+“… They’re alive?”
+
+“Confirmed.”
+
+She stopped at last.
+
+---
+
+In the medical module, Frank sat on an exam table. There was some dust on his work clothes and clear oxygen tubing under his nose.
+
+Lily stood beside him, looking none too pleased.
+
+“Are you hurt?” Emily asked, coming up to him.
+
+Frank looked at her in all her gear, a little confused.
+
+“No. I don’t think so.”
+
+The medical robot added:
+
+“Minor smoke exposure. Scrape on the right knee. Vital signs stable.”
+
+“What happened?”
+
+“I was about to get out when I tripped over something. Before I could get up, the robot came along. It dragged me into the corridor.”
+
+He looked down at his knee.
+
+“I could’ve walked.”
+
+Lily gave him a look.
+
+“You should stop talking.”
+
+Frank did.
+
+Emily checked the readings on the medical terminal again.
+
+The other participant was unhurt too.
+
+While she was putting on the suit, the AI had already isolated the damaged equipment and the rescue robot had gone into the module. By the time she ran down the passage, both people were out of danger.
+
+She slowly unclenched her hands.
+
+“Are you new here?” Frank asked.
+
+“What?”
+
+“I don’t think I’ve seen you around the base before.”
+
+“I’m Emily Carter. Safety observer.”
+
+Frank’s eyes widened.
+
+“Carter?”
+
+She nodded.
+
+“The Carter who keeps asking us for more failure tests?”
+
+“Yes.”
+
+Frank turned to Lily.
+
+“I told you she might be real.”
+
+“That’s not what you said.”
+
+Emily couldn’t help laughing.
+
+Frank scratched his head, looking embarrassed.
+
+“I guess we’ll need to add a few more tests.”
+
+“I’m afraid so.”
+
+---
+
+Emily left the medical module and walked slowly back along the corridor.
+
+The alarm had cleared. People were making their way back to their work areas.
+
+When the AI confirmed it was safe along her route, she took off her helmet.
+
+She caught the smell of baking bread.
+
+She knew the dining hall was just ahead. For months she’d watched people eat there countless times, without knowing the smell from the kitchen could travel so far.
+
+The corridor didn’t feel as cold as it looked on camera. The walls were full of decorations people had made themselves: photos, drawings, slips of paper with odd slogans on them.
+
+She slowed as she passed the agricultural module.
+
+Behind the clear wall were rows of plants spreading their leaves under the lights. A few residents checked the irrigation equipment, and a robot went past pushing a crate full of vegetables.
+
+When the door opened she smelled wet soil and plants.
+
+Farther on was the place where people often played basketball.
+
+Cheers came from the court. Somebody had sunk a shot from a long way out, and people sitting on the sidelines were arguing loudly over whether the play had been a foul.
+
+She stood and watched a while.
+
+She hadn’t realized how lively it was here.
+
+The school had just ended its shelter procedure.
+
+A teacher led a group of children from a safe area back to the classroom. They didn’t seem all that frightened. They were excitedly talking about what had happened.
+
+One boy was explaining to the others why the fire in the equipment module hadn’t spread.
+
+Emily recognized him.
+
+“Oliver?”
+
+The boy turned.
+
+“You know me?”
+
+“I’ve seen your rover.”
+
+“Which one?”
+
+“The third one.”
+
+Oliver brightened.
+
+“That one’s the best! But I’m making a fourth one now. It can go around rocks by itself.”
+
+“Did you fix the battery problem?”
+
+“Yeah. I changed the motor and made it lighter.”
+
+He took a good look at her spacesuit.
+
+“Are you an astronaut too?”
+
+Emily hesitated.
+
+“Yes.”
+
+“A real astronaut?”
+
+“Yes.”
+
+“Have you been to space?”
+
+Emily nodded.
+
+His eyes went wide.
+
+He turned and called to his friends, who’d already gone on ahead.
+
+“Hey! There’s a real astronaut here!”
+
+Some of the children ran back.
+
+They crowded around her, asking questions all at once.
+
+“Is the food in space good?”
+
+“Do you float away when you sleep?”
+
+“Have you seen a shooting star?”
+
+“Can you see your house from the space station?”
+
+“Can you fly a spaceship?”
+
+When people found out she was Robert Carter’s daughter, they’d been careful to avoid talking about space. Her coworkers had learned to leave new flight assignments out of the conversation when she was around.
+
+The children didn’t know any of that.
+
+Holding her helmet, Emily answered the questions one at a time. Somebody asked whether she could play basketball in space. She thought about it and said they’d probably need to find a way to stop the ball first.
+
+The children immediately began talking about how to design a basketball court for space.
+
+The teacher finally had to remind them they still had half a math lesson left.
+
+“Could you come teach at our school sometime?” Oliver asked.
+
+“I’ll consider it.”
+
+“We have astronomy on Friday afternoons!”
+
+Emily remembered her father coming to her school in his spacesuit when she was little. That day the whole class had gathered around him and asked him all sorts of strange questions.
+
+She remembered how proud she’d been.
+
+“What time on Friday?”
+
+“Two!”
+
+“Okay. I’ll see if I can make it.”
+
+Oliver waved excitedly and ran back to class.
+
+Emily stood there, still smiling.
+
+---
+
+The investigation began that afternoon.
+
+The affected equipment module was offline. Robots were removing the damaged equipment, and the agricultural module had temporarily gone back to the independent temperature control it had used before the experiment.
+
+Emily returned to ground control.
+
+The complete incident record was ready.
+
+From the leak in the heat exchange component to the drop in coolant flow to the overheating power converters, every sensor reading, every command, and every valve movement had been recorded precisely.
+
+There was no obvious problem with the AI’s emergency response. The isolation measures they’d added after the combined-failure tests had kept the abnormal pressure from reaching the other water circuits at the base.
+
+But as Emily went through the records, she found something worth looking into.
+
+The earlier tests had covered pump failures and valve malfunctions. They’d also covered a loss of cooling and overheating in the power equipment. This failure hadn’t come from several independent events happening at the same time.
+
+Each failure had caused the next.
+
+She laid out the logs from the different systems in time order on the screen.
+
+The change in pressure had reduced coolant flow, which had led to the power equipment overheating. Each system was following its own protective procedure. Those procedures didn’t work together well enough.
+
+In the end, safety equipment independent of the experiment had kept the damage from spreading.
+
+On a real base on Mars, people might still be rescued. But they could lose equipment they couldn’t spare and resources they’d need to survive the next few months.
+
+There’d be no storeroom of spare parts waiting for them on the real Mars.
+
+Emily attached the incident record to her report.
+
+She asked that the damaged component be retained, that the state of the systems at the time of failure be reconstructed, and that the current combined-failure testing plan be reviewed in full.
+
+Halfway through, she noticed her hands were still shaking a little.
+
+She stopped and rested them in her lap.
+
+After a while she went on working.
+
+---
+
+By evening there were only a few people left at ground control.
+
+Michael came over and set a cup of hot coffee on her desk.
+
+“Frank’s back in the living quarters. The doctor told him to rest for two days.”
+
+“Will he listen?”
+
+“I have my doubts.”
+
+Emily smiled a little.
+
+Michael pulled up a chair and sat beside her.
+
+“How did today feel?”
+
+“The experimental system needs to be redesigned.”
+
+“I’m not asking about the experiment.”
+
+Emily held the coffee cup in both hands.
+
+“I was still scared.”
+
+Michael nodded.
+
+“I saw.”
+
+“I almost couldn’t make myself go through the airlock.”
+
+“But you did.”
+
+Emily took a sip of coffee.
+
+“By the way, the teacher just sent me a message,” Michael said. “I hear an astronaut agreed to talk to the kids on Friday?”
+
+“I only said I’d see if I could make it.”
+
+“I’m afraid they’re already thinking up questions.”
+
+On the big screen at ground control, the lights in the agricultural module were back on. Lily was checking the plants that had been affected by the interruption. The dining hall was filling up. A few children at the school leaned against the window, waiting for nightfall.
+
+“Want to go in for dinner?” Michael asked.
+
+Emily looked at the door to the base.
+
+“Not today.”
+
+“All right.”
+
+Michael got up.
+
+“Michael.”
+
+“Yeah?”
+
+“When’s the next safety drill?”

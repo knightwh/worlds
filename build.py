@@ -1,4 +1,4 @@
-"""Rebuild the GitHub Pages files from the Chinese manuscript."""
+"""Rebuild the GitHub Pages files from the Chinese and English manuscripts."""
 from base64 import b64encode
 from html import escape
 from pathlib import Path
@@ -10,6 +10,11 @@ SUMMARY = (
     '当人工智能接管越来越多的工作，一位科技公司创始人、一位失业的程序员'
     '和一位停飞的宇航员，在一座中世纪小镇与一处火星模拟基地之间，'
     '各自寻找重新开始的可能。'
+)
+ENGLISH_SUMMARY = (
+    'As artificial intelligence takes over more and more jobs, a tech founder, an unemployed '
+    'programmer, and a grounded astronaut look for a way to begin again in a medieval town '
+    'and a simulated Mars base.'
 )
 SLUGS = [f'{number:02}' for number in range(1, 15)] + ['epilogue']
 ILLUSTRATION_DESCRIPTIONS = {
@@ -31,37 +36,80 @@ ILLUSTRATION_DESCRIPTIONS = {
 }
 
 
-def load_chapter(slug):
-    manuscript = (ROOT / 'manuscript' / f'{slug}.txt').read_text(encoding='utf-8-sig')
+ENGLISH_ILLUSTRATIONS = {
+    '01': "Daniel's eyes are reflected in a cracked car window as flames rise through thick smoke.",
+    '02': 'Chen Yuan leaves the office carrying a box of personal belongings.',
+    '03': 'Emily holds her head in her hands. Beside her, a space station explodes in orbit.',
+    '04': 'Daniel sits at a screen, playing an old simulation game.',
+    '05': 'A worn-out Chen Yuan stares at a screen. Beside him is a job posting.',
+    '06': 'Emily answers the phone in a dim room.',
+    '07': 'Chen Yuan walks down a road toward a sunlit castle.',
+    '08': 'People smile inside the Mars base. Beyond the windows, the Martian landscape stretches into the distance.',
+    '09': 'Chen Yuan hammers at the anvil with his friends gathered around the forge.',
+    '10': 'Board members argue across a long table. One stands to speak.',
+    '11': 'Emily rushes into a sealed chamber in her spacesuit.',
+    '12': 'A sword engraved with runes beside a scene of Chen Yuan and his friends around a table.',
+    '13': 'Emily studies a chamber redesign. The new control panel is in the foreground.',
+    '14': 'Daniel speaks passionately.',
+    'epilogue': 'A castle on one side and a spacecraft lifting off on the other.',
+}
+
+
+def load_chapter(slug, english=False):
+    directory = ROOT / 'manuscript'
+    if english:
+        directory /= 'en'
+    manuscript = (directory / f'{slug}.txt').read_text(encoding='utf-8-sig')
     heading, _, body = manuscript.strip().partition('\n')
-    number, _, title = heading.partition('　')
+    heading = heading.removeprefix('# ')
+    separator = ': ' if english else '　'
+    number, _, title = heading.partition(separator)
     return slug, number, title, body.strip()
-
-
-CHAPTERS = [load_chapter(slug) for slug in SLUGS]
 
 
 def url(slug, preview=False, prefix=''):
     return f'#chapter-{slug}' if preview else f'{prefix}chapters/{slug}/'
 
 
-def chapter_navigation(index, preview, *, top=False):
+def language_link(english, slug=None):
+    if slug:
+        target = f'../../../chapters/{slug}/' if english else f'../../en/chapters/{slug}/'
+    else:
+        target = '../' if english else 'en/'
+    label, lang = ('中文', 'zh-Hans') if english else ('English', 'en')
+    return f'<a href="{target}" lang="{lang}" hreflang="{lang}">{label}</a>'
+
+
+def chapter_navigation(index, preview, *, top=False, english=False, bilingual=False):
+    previous, contents, following = (
+        ('Previous', 'Contents', 'Next') if english else ('上一章', '目录', '下一章')
+    )
     links = []
     if index:
-        links.append(f'<a rel="prev" href="{url(SLUGS[index - 1], preview, "../../")}">上一章</a>')
+        previous_url = url(SLUGS[index - 1], preview, '../../')
+        links.append(f'<a rel="prev" href="{previous_url}">{previous}</a>')
     toc = '#contents' if preview else '../../#contents'
-    links.append(f'<a href="{toc}">目录</a>')
+    links.append(f'<a href="{toc}">{contents}</a>')
     if index + 1 < len(SLUGS):
-        links.append(f'<a rel="next" href="{url(SLUGS[index + 1], preview, "../../")}">下一章</a>')
+        next_url = url(SLUGS[index + 1], preview, '../../')
+        links.append(f'<a rel="next" href="{next_url}">{following}</a>')
+    if bilingual and top:
+        links.append(language_link(english, SLUGS[index]))
     css_class = 'navigation navigation-top' if top else 'navigation'
     label = '页首章节导航' if top else '章末章节导航'
+    if english:
+        label = 'Chapter navigation'
     return f'<nav class="{css_class}" aria-label="{label}">' + ''.join(links) + '</nav>'
 
 
-def chapter_discussion(slug):
+def chapter_discussion(slug, english=False):
+    title = 'Chapter discussion' if english else '本章讨论'
+    description = ('Contains spoilers for this chapter. Use a GitHub account to comment or react.'
+                   if english else '含本章剧透。使用 GitHub 账号评论或点赞。')
+    lang = 'en' if english else 'zh-CN'
     return f'''<section class="chapter-discussion" aria-labelledby="discussion-title">
-      <h2 id="discussion-title">本章讨论</h2>
-      <p>含本章剧透。使用 GitHub 账号评论或点赞。</p>
+      <h2 id="discussion-title">{title}</h2>
+      <p>{description}</p>
       <script src="https://giscus.app/client.js"
         data-repo="knightwh/worlds"
         data-repo-id="R_kgDOV9yxnA"
@@ -72,21 +120,27 @@ def chapter_discussion(slug):
         data-strict="1"
         data-reactions-enabled="1"
         data-theme="preferred_color_scheme"
-        data-lang="zh-CN"
+        data-lang="{lang}"
         data-loading="lazy"
         crossorigin="anonymous" async></script>
     </section>'''
 
 
-def download_link(prefix=''):
-    return f'<a class="download-link" href="{prefix}assets/worlds-full.txt" download="世界之外.txt">下载全文 TXT</a>'
+def download_link(prefix='', english=False):
+    filename, label, target = (
+        ('Worlds.txt', 'Download the novel (TXT)', 'worlds-full-en.txt') if english
+        else ('世界之外.txt', '下载全文 TXT', 'worlds-full.txt')
+    )
+    return f'<a class="download-link" href="{prefix}assets/{target}" download="{filename}">{label}</a>'
 
 
-def epilogue_appendix():
+def epilogue_appendix(asset_prefix, english=False):
+    heading = 'Appendix' if english else '附录'
+    format_label = ' (PDF)' if english else '（英文 PDF）'
     return f'''<aside class="book-appendix" aria-labelledby="appendix-title">
-      <h2 id="appendix-title">附录</h2>
-      <p><a href="../../assets/beyond-replacement.pdf"><cite lang="en">Beyond Replacement: An Expansion Economy for Human–AI Co-evolution</cite>（英文 PDF）</a></p>
-      <p>{download_link('../../')}</p>
+      <h2 id="appendix-title">{heading}</h2>
+      <p><a href="{asset_prefix}assets/beyond-replacement.pdf"><cite lang="en">Beyond Replacement: An Expansion Economy for Human–AI Co-evolution</cite>{format_label}</a></p>
+      <p>{download_link(asset_prefix, english)}</p>
     </aside>'''
 
 
@@ -95,67 +149,79 @@ def embedded_image(filename):
     return f'data:image/webp;base64,{data}'
 
 
-def chapter(index, preview=False):
-    slug, number, title, body = CHAPTERS[index]
+def chapter(entry, index, preview=False, english=False):
+    slug, number, title, body = entry
+    asset_prefix = '../../../' if english else '../../'
     label = f'<div class="chapter-number">{escape(number)}</div>' if title else ''
     paragraphs = []
     for paragraph in re.split(r'\n[ \t]*\n(?:[ \t]*\n)*', body):
         separator = ' class="break"' if re.fullmatch(r'[⸻—–＊*·\-\s]+', paragraph) else ''
         paragraphs.append(f'<p{separator}>{escape(paragraph)}</p>')
     filename = f'chapter-{slug}.webp'
-    image = embedded_image(filename) if preview else f'../../assets/{filename}'
+    image = embedded_image(filename) if preview else f'{asset_prefix}assets/{filename}'
+    description = ENGLISH_ILLUSTRATIONS[slug] if english else ILLUSTRATION_DESCRIPTIONS[slug]
     illustration = (
         f'<figure class="chapter-illustration"><img src="{image}" width="1536" height="1024" '
-        f'alt="{escape(ILLUSTRATION_DESCRIPTIONS[slug])}"></figure>'
+        f'alt="{escape(description)}"></figure>'
     )
     visibility = ' hidden' if preview else ''
     return f'''<article class="reader" id="chapter-{slug}"{visibility}>
       <header>{label}<h1 tabindex="-1">{escape(title or number)}</h1></header>
       {illustration}
       <div class="prose">{''.join(paragraphs)}</div>
-      {epilogue_appendix() if slug == 'epilogue' and not preview else ''}
-      {chapter_navigation(index, preview)}
-      {'' if preview else chapter_discussion(slug)}
+      {epilogue_appendix(asset_prefix, english) if slug == 'epilogue' and not preview else ''}
+      {chapter_navigation(index, preview, english=english)}
+      {'' if preview else chapter_discussion(slug, english)}
     </article>'''
 
 
-def homepage(cover, preview=False):
+def homepage(cover, chapters, preview=False, english=False):
+    summary = ENGLISH_SUMMARY if english else SUMMARY
+    title = 'Worlds' if english else '世界之外'
+    subtitle = '<div class="english" lang="en">Worlds</div>' if not english else ''
+    start = 'Start reading' if english else '开始阅读'
+    contents = 'Contents' if english else '目录'
+    asset_prefix = '../' if english else ''
     entries = []
-    for slug, number, title, _ in CHAPTERS:
-        chapter_label = f'<span>{escape(number)}</span>{escape(title)}' if title else escape(number)
+    for slug, number, chapter_title, _ in chapters:
+        chapter_label = f'<span>{escape(number)}</span>{escape(chapter_title)}' if chapter_title else escape(number)
         entries.append(f'<li><a href="{url(slug, preview)}">{chapter_label}</a></li>')
     return f'''<div id="home">
       <section class="hero">
         <img src="{cover}" alt="" width="1672" height="941">
         <div class="hero-copy">
-          <div class="english" lang="en">Worlds</div>
-          <h1>世界之外</h1>
-          <p class="summary">{SUMMARY}</p>
-          <a class="start" href="{url(SLUGS[0], preview)}">开始阅读</a>
+          {subtitle}
+          <h1>{title}</h1>
+          <p class="summary">{summary}</p>
+          <a class="start" href="{url(SLUGS[0], preview)}">{start}</a>
         </div>
       </section>
       <section class="contents" id="contents">
-        <h2>目录</h2>
+        <h2>{contents}</h2>
         <ol>{''.join(entries)}</ol>
-        {'' if preview else download_link()}
+        {'' if preview else download_link(asset_prefix, english)}
       </section>
     </div>'''
 
 
-def document(title, body, styles, home='./', tail='', header_navigation=''):
-    navigation = header_navigation or '<a href="#contents">目录</a>'
+def document(title, body, styles, home='./', tail='', header_navigation='', english=False):
+    contents = 'Contents' if english else '目录'
+    navigation = header_navigation or f'<a href="#contents">{contents}</a>'
+    lang = 'en' if english else 'zh-Hans'
+    brand = 'Worlds' if english else '世界之外'
+    summary = ENGLISH_SUMMARY if english else SUMMARY
     return f'''<!doctype html>
-<html lang="zh-Hans">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{SUMMARY}">
+<meta name="description" content="{summary}">
 <title>{escape(title)}</title>
 {styles}
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="{home}">世界之外</a>
+  <a class="brand" href="{home}">{brand}</a>
   {navigation}
 </header>
 <main>{body}</main>
@@ -165,29 +231,56 @@ def document(title, body, styles, home='./', tail='', header_navigation=''):
 '''
 
 
-def build_site():
+def build_edition(english, bilingual):
+    directory = ROOT / 'en' if english else ROOT
+    directory.mkdir(exist_ok=True)
+    chapters = [load_chapter(slug, english) for slug in SLUGS]
+    manuscript_dir = ROOT / 'manuscript' / 'en' if english else ROOT / 'manuscript'
     full_text = '\n\n'.join(
-        (ROOT / 'manuscript' / f'{slug}.txt').read_text(encoding='utf-8-sig').strip()
+        (manuscript_dir / f'{slug}.txt').read_text(encoding='utf-8-sig').strip()
         for slug in SLUGS
     )
-    (ROOT / 'assets' / 'worlds-full.txt').write_text(full_text + '\n', encoding='utf-8')
-    home = document('世界之外 · Worlds', homepage('assets/cover.webp'),
-                    '<link rel="stylesheet" href="assets/style.css">')
-    (ROOT / 'index.html').write_text(home, encoding='utf-8')
-    for index, (slug, number, title, _) in enumerate(CHAPTERS):
-        directory = ROOT / 'chapters' / slug
-        directory.mkdir(parents=True, exist_ok=True)
-        page = document(f'{title or number} · 世界之外', chapter(index),
-                        '<link rel="stylesheet" href="../../assets/style.css">',
-                        '../../', header_navigation=chapter_navigation(index, False, top=True))
-        (directory / 'index.html').write_text(page, encoding='utf-8')
+    filename = 'worlds-full-en.txt' if english else 'worlds-full.txt'
+    (ROOT / 'assets' / filename).write_text(full_text + '\n', encoding='utf-8')
+
+    asset_prefix = '../' if english else ''
+    site_title = 'Worlds' if english else '世界之外'
+    home_title = site_title if english else '世界之外 · Worlds'
+    contents = 'Contents' if english else '目录'
+    navigation = f'<nav class="navigation navigation-top"><a href="#contents">{contents}</a>'
+    if bilingual:
+        navigation += language_link(english)
+    navigation += '</nav>'
+    home = document(home_title, homepage(f'{asset_prefix}assets/cover.webp', chapters, english=english),
+                    f'<link rel="stylesheet" href="{asset_prefix}assets/style.css">',
+                    header_navigation=navigation, english=english)
+    (directory / 'index.html').write_text(home, encoding='utf-8')
+    for index, entry in enumerate(chapters):
+        slug, number, title, _ = entry
+        chapter_dir = directory / 'chapters' / slug
+        chapter_dir.mkdir(parents=True, exist_ok=True)
+        page = document(f'{title or number} · {site_title}', chapter(entry, index, english=english),
+                        f'<link rel="stylesheet" href="../../{asset_prefix}assets/style.css">',
+                        '../../', english=english,
+                        header_navigation=chapter_navigation(index, False, top=True,
+                                                             english=english, bilingual=bilingual))
+        (chapter_dir / 'index.html').write_text(page, encoding='utf-8')
+
+
+def build_site():
+    english_dir = ROOT / 'manuscript' / 'en'
+    bilingual = english_dir.is_dir()
+    build_edition(False, bilingual)
+    if bilingual:
+        build_edition(True, bilingual)
 
 
 def build_preview(path):
     cover = embedded_image('cover.webp')
     css = (ROOT / 'assets/style.css').read_text(encoding='utf-8')
-    body = homepage(cover, preview=True)
-    body += ''.join(chapter(index, preview=True) for index in range(len(CHAPTERS)))
+    chapters = [load_chapter(slug) for slug in SLUGS]
+    body = homepage(cover, chapters, preview=True)
+    body += ''.join(chapter(entry, index, preview=True) for index, entry in enumerate(chapters))
     script = '''<script>
 const home = document.querySelector('#home');
 const chapters = [...document.querySelectorAll('.reader')];

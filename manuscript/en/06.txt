@@ -1,0 +1,219 @@
+# Chapter Six: A Phone Call
+
+“I still think June would be better.”
+
+Her father sat across the table, a cup of coffee in his hand.
+
+“It won’t be too hot. The flowers in the garden will all be out. Your mother’s always wanted you two to have the wedding there.”
+
+“But we might have training in June,” Emily said.
+
+“Then tell NASA to change the schedule.”
+
+Her fiancé, sitting next to her, laughed.
+
+“Think you could abuse your authority one last time before you retire?”
+
+“I’ll consider it.”
+
+Her father gave a solemn nod.
+
+All three of them laughed.
+
+Her fiancé took Emily’s hand.
+
+“Don’t worry. We’ve got plenty of time.”
+
+Emily looked at him, then at her father. Sunlight came through the window onto the table. Her father’s hair was already going gray.
+
+She was about to say something when she heard an alarm shriek.
+
+The table was gone.
+
+She was standing in a long, narrow metal passage. Pipes and instruments crowded both walls. Red emergency lights flashed.
+
+Her father and her fiancé were up ahead.
+
+They were in spacesuits, working at the control panel.
+
+“Control, the hatch won’t open.”
+
+The alarm almost drowned out her father’s voice.
+
+Emily tried to run to them to help.
+
+No matter how hard she ran, they stayed a dozen or so meters ahead of her. The walls stretched back on either side. The passage seemed to go on forever.
+
+“Dad!”
+
+Her father didn’t turn around.
+
+Her fiancé was trying to restart a piece of equipment. He switched from screen to screen, and more warnings kept appearing.
+
+Emily knew what they were doing.
+
+She wanted to tell them what to do and which pieces of equipment were about to go down.
+
+She couldn’t make a sound.
+
+All the lights went out.
+
+After a moment in the dark, a blinding wall of flame swept down the passage.
+
+Her father turned.
+
+A moment later they both vanished in the flames.
+
+Emily jerked upright in bed.
+
+The bedroom was silent.
+
+She was gasping, her pajamas stuck to her sweaty back. Without thinking, she reached across the bed. There was only a cold pillow.
+
+The clock beside the bed read 3:17 a.m.
+
+She turned on the lamp and sat on the edge of the bed for a long time, until her hands stopped shaking.
+
+She didn’t go back to sleep.
+
+---
+
+At seven that morning Emily washed up, dressed, and drove to the space center as usual.
+
+Ever since her flight status was suspended she’d been transferred to a ground engineering group, reviewing the safety design of the next generation of crewed spacecraft.
+
+NASA was one of the few government agencies that hadn’t been hit hard by the spread of AI. AI was widely used in designing, building, and operating spacecraft, but NASA still kept a substantial number of human experts because it took the safety of crewed missions so seriously. Emily’s own record was excellent. She’d lost family in the line of duty, too. The agency was willing to keep a position for her on the ground.
+
+The work mattered. She could still give her full attention to a technical report, analyze experimental data, and talk through complicated engineering problems with her coworkers.
+
+She just hadn’t done any flight training since the suspension.
+
+Sometimes she ran into her old crewmates in the hall. They talked about upcoming missions and new training schedules, or complained about how hard the underwater sessions were. Whenever they noticed Emily was there, they all changed the subject.
+
+She knew they meant well.
+
+She wished they wouldn’t do it.
+
+She still went to therapy regularly. Her doctor told her she was slowly getting better. The nightmares were much less frequent than they had been a few months before.
+
+She’d gotten used to living alone, too.
+
+She drove to the space center every morning and came home in the afternoon. Occasionally she had dinner with her mother. On weekends she went swimming or walked alone along the coast.
+
+The wedding dress was still hanging in the closet.
+
+Several times she’d thought about getting rid of it. In the end she never did.
+
+---
+
+One evening she was making dinner when her phone rang.
+
+It was Michael.
+
+“How’ve you been?”
+
+“Not too bad. You?”
+
+“I left the space center.”
+
+Emily was surprised.
+
+“When?”
+
+“Last month. I joined a new project. We’re building a Mars base in the Nevada desert.”
+
+“A Mars base?”
+
+“A simulated one. It’s bigger than any training facility we ever used. They’ve built proper living quarters, labs, a power system, and rovers that can go out on the surface. The whole base will run as though it’s on Mars.”
+
+“To prepare for the next crewed Mars mission?”
+
+“Not exactly. The project belongs to a company called Worlds. They want ordinary people to have a chance to see what it’s like to live on Mars.”
+
+Emily put down her knife.
+
+“A theme park?”
+
+“In a way. They seem to be taking it seriously, though. We’ve got quite a big engineering team. A lot of them worked for space agencies before.”
+
+“Sounds good.”
+
+“We need a safety observer. I recommended you.”
+
+Emily was quiet for a moment.
+
+“Michael, you know how things are with me.”
+
+“I know.”
+
+“I don’t think I’d be a good fit.”
+
+“You wouldn’t have to do any training or set foot in a simulator. We have a separate ground control center. All you’d have to do is watch what the residents do, assess the risks, and make recommendations when necessary.”
+
+“Don’t you have an AI safety system?”
+
+“Of course. It’s quite advanced. But they want to keep human observers, especially people with hands-on spaceflight experience.”
+
+Emily looked at the kitchen window.
+
+It was dark out now. She could see her own face in the glass.
+
+“Thanks for thinking of me. But I think I’ll pass.”
+
+Michael didn’t answer right away.
+
+“Emily, do you remember our first underwater training session?”
+
+“I do.”
+
+“After it was over, everyone was too tired to talk. You were the only one still going on about how we ought to design the living quarters if we ever really built a base on the Moon.”
+
+Emily smiled.
+
+She hadn’t thought about it in a long time.
+
+“You said our design was too conservative. Astronauts were people too, you said. You couldn’t make them live in a lab their whole lives.”
+
+“We were young then.”
+
+“It wasn’t that long ago.”
+
+Neither said anything for a moment.
+
+“How about you come out and have a look?” Michael said. “You don’t have to commit to anything. Just think of it as visiting an old friend.”
+
+This time Emily didn’t say no.
+
+“All right. Send me the address.”
+
+---
+
+After dinner Michael sent her a project overview and a formal invitation to visit.
+
+There were a few photos of the base attached.
+
+Silver-white buildings stood in a barren valley of reddish-brown rock, joined by enclosed passageways. Neat rows of solar panels stretched out in the distance. A six-wheeled rover was parked outside an airlock.
+
+She zoomed in for a closer look at the layout.
+
+The distance from the living quarters to the labs. The location of the power equipment. The design of the rover and the passageways that linked the buildings.
+
+She caught herself thinking through the design and wondering whether it made sense.
+
+She even had a few questions she wanted to ask Michael.
+
+Emily opened the invitation.
+
+A line beneath the description of the safety observer position had been set in bold.
+
+**You will not be required to take part in any flight missions.**
+
+She let out a breath of relief.
+
+She felt sad almost at once, too.
+
+Once, she’d have given anything for a chance to fly.
+
+Now the best part of the job was that she wouldn’t have to.
+
+She stared at the line for a long time, then accepted the invitation.

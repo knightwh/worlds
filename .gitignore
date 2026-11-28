@@ -4,3 +4,5 @@
 __pycache__/
 
 /assets/worlds-full.txt
+/en/
+/assets/worlds-full-en.txt
